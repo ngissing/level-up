@@ -15,7 +15,7 @@ const caches = {};
 function stamp(dir) {
   // Cheap change detection so edited content shows up without a restart.
   let t = 0;
-  for (const f of ['map.json', 'curriculum.json']) t = Math.max(t, statSync(path.join(dir, f)).mtimeMs);
+  for (const f of readdirSync(dir).filter((f) => f === 'map.json' || /^curriculum.*\.json$/.test(f))) t = Math.max(t, statSync(path.join(dir, f)).mtimeMs);
   const skills = path.join(dir, 'skills');
   if (existsSync(skills)) for (const f of readdirSync(skills)) t = Math.max(t, statSync(path.join(skills, f)).mtimeMs);
   return t;
@@ -28,8 +28,13 @@ export function content(program = DEFAULT_PROGRAM) {
   const s = stamp(dir);
   if (caches[program]?.stamp === s) return caches[program];
   const map = JSON.parse(readFileSync(path.join(dir, 'map.json'), 'utf8'));
-  const curriculum = JSON.parse(readFileSync(path.join(dir, 'curriculum.json'), 'utf8'));
-  const vc = Object.fromEntries(curriculum.entries.map((e) => [e.id, e]));
+  // A program's curricula: the main one (curriculum.json) plus any extra study designs it lists
+  // (VCE VM: Work Related Skills, Personal Development Skills). Every id is unique.
+  const studies = (PROGRAMS[program].studies || [{ id: 'main', file: 'curriculum.json' }])
+    .filter((st) => existsSync(path.join(dir, st.file)))
+    .map((st) => ({ ...st, curriculum: JSON.parse(readFileSync(path.join(dir, st.file), 'utf8')) }));
+  const curriculum = studies[0].curriculum;
+  const vc = Object.fromEntries(studies.flatMap((st) => st.curriculum.entries.map((e) => [e.id, { ...e, study: st.id, studyName: st.name || null }])));
   const zones = Object.fromEntries(map.zones.map((z) => [z.id, z]));
   const skills = {};
   for (const sk of map.skills) {
@@ -38,7 +43,7 @@ export function content(program = DEFAULT_PROGRAM) {
     skills[sk.id] = { ...sk, program, zoneObj: zones[sk.zone], course, ready: sk.status === 'ready' && !!course };
   }
   caches[program] = {
-    program, programObj: PROGRAMS[program], map, curriculum, vc, zones, skills, milestones: map.milestones,
+    program, programObj: PROGRAMS[program], map, curriculum, studies, vc, zones, skills, milestones: map.milestones,
     baseZone: map.baseZone || 'basecamp', crossZone: map.crossZone || 'crossroads', stamp: s,
   };
   levelCache?.clear();
@@ -46,6 +51,11 @@ export function content(program = DEFAULT_PROGRAM) {
 }
 
 export const allPrograms = () => PROGRAM_IDS.map((p) => content(p));
+// The study designs a program actually uses: the main one, plus any that a skill links to.
+export function usedStudies(c) {
+  const ids = new Set(Object.values(c.skills).flatMap((s) => [...(s.vc?.core || []), ...(s.vc?.extend || [])]).map((id) => c.vc[id]?.study));
+  return c.studies.filter((st, i) => i === 0 || ids.has(st.id));
+}
 // Skill, zone and badge ids are unique across programs, so lookups can search them all.
 export const skillList = (program) => (program ? Object.values(content(program).skills) : allPrograms().flatMap((c) => Object.values(c.skills)));
 export const getSkill = (id) => allPrograms().find((c) => c.skills[id])?.skills[id];

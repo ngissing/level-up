@@ -91,6 +91,11 @@ The app turns it into the student pages, the explainer, the quiz, the teacher gu
 
 Leave out `vc.support`. Reading levels still change the wording and scaffolds.
 
+**VM Work Related Skills and Personal Development Skills.** The VM programs also carry the **VCE VM Work Related Skills (WRS)** and **Personal Development Skills (PDS)** study designs, imported word for word with `npm run import-wrs -- <study-design.docx>` and `npm run import-pds -- <study-design.docx>` into `content/vm12/curriculum-wrs.json` / `curriculum-pds.json` (Units 1 & 2) and the same files in `content/vm34/` (Units 3 & 4). Their ids look like `WRS-U3O2-KK4` and `PDS-U4O1-KS2`. They work exactly like Literacy codes in `vc.core`, `vc.extend` and `lookFors`, and show on their own tab of the curriculum map.
+
+- **One task, one VM unit.** VCAA rules say an assessment task used for an outcome in one VM unit can't be used for an outcome in another VM unit or study. So a WRS or PDS course needs its **own final task**, and should link to WRS or PDS codes only. Don't add WRS/PDS codes to an existing Literacy course just because the topics overlap; mention the overlap in the teacher guide instead.
+- Sub-points in the study design (its "level 2" bullets) are kept with their parent point, e.g. "…relating to: a; b; c".
+
 **VPC curriculum links** use the learning goals and applications of the **VPC Literacy Curriculum Design**, imported word for word with `npm run import-vpc` into `content/vpc/curriculum.json`. The ids look like `VPC-U1M1-AP3`, meaning Unit 1, Module 1, the 3rd application (`LG` for learning goals), in curriculum order. Like VM, use `vc.core` and `vc.extend` only. The curriculum design is built on applied learning, so every VPC course should include a real-world `do-it` task and give students a choice of how to show it (photo, recording, teacher observation).
 
 Read the exact wording (the teacher **Curriculum map** page lists everything for both programs) and choose items the workbook genuinely gives evidence for.

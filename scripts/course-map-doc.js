@@ -141,19 +141,25 @@ for (const program of ['vm12', 'vm34', 'vpc']) {
     }
     q();
   }
-  q(`## Coverage by ${P.part.toLowerCase()}`);
-  q();
-  q(`| ${P.part} | ${K1.plural} linked | ${K2.plural} linked |`);
-  q('|---|---|---|');
+  // Coverage for every study design the program carries (VCE VM: Literacy, Work Related Skills,
+  // Personal Development Skills), so gaps are visible as well as links.
   const used = new Set(allV.flatMap((s) => [...s.vc.core, ...s.vc.extend]));
-  for (const o of v.curriculum.outcomes) {
-    const es = v.curriculum.entries.filter((e) => e.focus === o.id);
-    const frac = (k) => { const x = es.filter((e) => e.kind === k); return `${x.filter((e) => used.has(e.id)).length}/${x.length}`; };
-    q(`| Unit ${o.unit}, ${P.part} ${o.outcome}: ${o.title} | ${frac(K1.kind)} | ${frac(K2.kind)} |`);
+  for (const st of v.studies) {
+    const cur = st.curriculum;
+    q(`## Coverage by ${P.part.toLowerCase()}${v.studies.length > 1 ? `: ${st.name}` : ''}`);
+    q();
+    q(`| ${P.part} | ${K1.plural} linked | ${K2.plural} linked | Mini courses |`);
+    q('|---|---|---|---|');
+    for (const o of cur.outcomes) {
+      const es = cur.entries.filter((e) => e.focus === o.id);
+      const frac = (k) => { const x = es.filter((e) => e.kind === k); return `${x.filter((e) => used.has(e.id)).length}/${x.length}`; };
+      const by = allV.filter((s) => [...s.vc.core, ...s.vc.extend].some((id) => v.vc[id]?.focus === o.id)).map((s) => s.title);
+      q(`| Unit ${o.unit}, ${P.part} ${o.outcome}: ${o.title} | ${frac(K1.kind)} | ${frac(K2.kind)} | ${by.join(', ') || '—'} |`);
+    }
+    q();
+    q(`Source: ${cur.source} Retrieved ${cur.retrieved} from ${cur.url}.`);
+    q();
   }
-  q();
-  q(`Source: ${v.curriculum.source} Retrieved ${v.curriculum.retrieved} from ${v.curriculum.url}.`);
-  q();
   const out = `COURSE-MAP-${program.toUpperCase()}.md`;
   writeFileSync(path.join(ROOT_DIR, 'docs', out), V.join('\n'));
   console.log(`wrote docs/${out}`);
