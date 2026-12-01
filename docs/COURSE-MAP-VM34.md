@@ -76,13 +76,38 @@ _Big real-world projects that mix two areas. Unlock by going deep in both._
 | **Workplace Explainer Video** | Capstones | Script and make a short explainer video about a task in a workplace you know. | Creating digital and instructional content for a workplace audience. | U3 O2 KS4 — create informative, procedural and instructional content for a chosen organisation or workplace taking into account the audience and purpose<br>U3 O2 KS1 — explain the purpose and intended audience of instructional, procedural and informational texts<br>U4 O2 KS1 — sequence and structure oral content to advocate or present advice to an audience | U4 O2 KS4 — use body language, eye-contact, gestures, pace and intonation appropriately | Director | ✅ built |
 | **Community Campaign** | Capstones | Run a mini campaign on a local issue: an argument, a post and a short speech. | Arguing a point of view with evidence; designing advocacy material. | U4 O1 KS4 — design and create influential or promotional material appropriate for context and audience<br>U4 O1 KK4 — the structures and features of different influential and advocational texts, including webpages, brochures and social media | U4 O2 KS2 — provide evidence to support advice or information presented | Campaigner | ✅ built |
 
-## Coverage by outcome
+## Coverage by outcome: Literacy
 
-| Outcome | Key knowledge linked | Key skills linked |
-|---|---|---|
-| Unit 3, Outcome 1: Accessing and understanding informational, organisational and procedural texts | 4/6 | 7/7 |
-| Unit 3, Outcome 2: Creating and responding to organisational, informational or procedural texts | 5/6 | 6/6 |
-| Unit 4, Outcome 1: Understanding and engaging with literacy for advocacy | 4/6 | 6/8 |
-| Unit 4, Outcome 2: Speaking to advise or to advocate | 5/6 | 8/8 |
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 3, Outcome 1: Accessing and understanding informational, organisational and procedural texts | 4/6 | 7/7 | Find It in the Manual, Tax Time, Speak Their Language, Insurance Decoded, Rules of the Club, Compare the Deals, Handle With Care, Adulting Admin |
+| Unit 3, Outcome 2: Creating and responding to organisational, informational or procedural texts | 5/6 | 6/6 | Workplace Messages, Rights at Work, Write an Incident Report, Handle With Care, Write the Procedure, Toolbox Talk, Make an Induction Pack, Job-Ready Kit, Workplace Explainer Video |
+| Unit 4, Outcome 1: Understanding and engaging with literacy for advocacy | 4/6 | 6/8 | Brand You, Why Ads Work, One Message, Many Platforms, Promote a Cause, Pitch It, Build a Brand, Job-Ready Kit, Community Campaign |
+| Unit 4, Outcome 2: Speaking to advise or to advocate | 5/6 | 8/8 | Pitch It, Know Your Audience, Plan Your Talk, Back Your Advice, Nail the Delivery, Speak Up: Your Presentation, Job-Ready Kit, Workplace Explainer Video, Community Campaign |
 
 Source: VCE Vocational Major Literacy Study Design (accredited 1 January 2023 – 31 December 2027). © VCAA. Copied word for word from the study design. Retrieved 2026-10-31 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-literacy.
+
+## Coverage by outcome: Work Related Skills
+
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 3, Outcome 1: Workplace wellbeing and personal accountability | 0/10 | 0/4 | — |
+| Unit 3, Outcome 2: Workplace responsibilities and rights | 0/12 | 0/4 | — |
+| Unit 3, Outcome 3: Communication and collaboration | 0/9 | 0/8 | — |
+| Unit 4, Outcome 1: Portfolio development | 0/11 | 0/7 | — |
+| Unit 4, Outcome 2: Portfolio presentation | 0/6 | 0/6 | — |
+
+Source: VCE Vocational Major Work Related Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-work-related-skills.
+
+## Coverage by outcome: Personal Development Skills
+
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 3, Outcome 1: Social awareness and interpersonal skills | 0/7 | 0/4 | — |
+| Unit 3, Outcome 2: Effective leadership | 0/8 | 0/4 | — |
+| Unit 3, Outcome 3: Effective teamwork | 5/5 | 5/5 | Community projects (PDS Unit 3 O3) |
+| Unit 4, Outcome 1: Planning a community project | 12/12 | 5/5 | Community projects (PDS Unit 4) |
+| Unit 4, Outcome 2: Implementing a community project | 10/10 | 3/3 | Community projects (PDS Unit 4) |
+| Unit 4, Outcome 3: Evaluating a community project | 5/5 | 3/3 | Community projects (PDS Unit 4) |
+
+Source: VCE Vocational Major Personal Development Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-personal-development-skills.

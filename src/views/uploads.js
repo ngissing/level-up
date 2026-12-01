@@ -26,10 +26,15 @@ export function uploadList(list, opts = {}) {
 
 // The student's "Add your work" box on the Show it step.
 export function uploadBox(skill, list) {
+  return uploadBoxFor({ uploadUrl: `/skill/${skill.id}/uploads`, linkUrl: `/skill/${skill.id}/uploads/link` }, list);
+}
+
+// The same box for anything else students send work for (e.g. a community project stage).
+export function uploadBoxFor({ uploadUrl, linkUrl, title = 'Add your work', intro = 'Take a photo of your workbook pages or your work, or add a file.' }, list) {
   const full = list.length >= MAX_FILES;
-  return html`<section class="up-box" id="work" data-uploads="${skill.id}" data-max="${MAX_FILES}">
-    <h3>${icon('lucide:upload')} Add your work</h3>
-    <p class="muted small">Take a photo of your workbook pages or your work, or add a file. Up to ${MAX_FILES} things. Only you and your teacher can see them.</p>
+  return html`<section class="up-box" id="work" data-uploads="${uploadUrl}" data-max="${MAX_FILES}">
+    <h3>${icon('lucide:upload')} ${title}</h3>
+    <p class="muted small">${intro} Up to ${MAX_FILES} things. Only you and your teacher can see them.</p>
     ${uploadList(list, { canDelete: true })}
     <div class="up-actions" ${full ? raw('hidden') : ''}>
       <label class="btn btn-zone up-btn">${icon('lucide:camera')} Take a photo
@@ -40,7 +45,7 @@ export function uploadBox(skill, list) {
     <p class="up-status" data-up-status role="status" aria-live="polite"></p>
     <details class="up-link" ${full ? raw('hidden') : ''}>
       <summary>${icon('lucide:video')} Made a video? Add a link instead</summary>
-      <form method="post" action="/skill/${skill.id}/uploads/link" class="up-link-form">
+      <form method="post" action="${linkUrl}" class="up-link-form">
         <p class="muted small">Upload your video to your school OneDrive or Google Drive, set it so your teacher can view it, then paste the share link here.</p>
         <label class="field"><span>Link</span><input type="url" name="url" required placeholder="https://" inputmode="url"></label>
         <label class="field"><span>What is it? (optional)</span><input name="label" maxlength="80" placeholder="My toolbox talk video"></label>

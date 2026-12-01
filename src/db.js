@@ -32,6 +32,47 @@ CREATE TABLE IF NOT EXISTS uploads (
 );
 CREATE INDEX IF NOT EXISTS uploads_by_skill ON uploads (user_id, skill_id);
 
+-- Community projects (content/projects.json). A teacher offers a project to a class, on one
+-- curriculum track; students join it and work through its stages, which the teacher signs off.
+CREATE TABLE IF NOT EXISTS project_offers (
+  id INTEGER PRIMARY KEY,
+  class_id INTEGER NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+  project_id TEXT NOT NULL,
+  track TEXT,
+  created_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  created_at TEXT DEFAULT (datetime('now')),
+  UNIQUE (class_id, project_id)
+);
+CREATE TABLE IF NOT EXISTS project_members (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  offer_id INTEGER NOT NULL REFERENCES project_offers(id) ON DELETE CASCADE,
+  team TEXT,
+  joined_at TEXT DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, offer_id)
+);
+CREATE TABLE IF NOT EXISTS project_work (
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  offer_id INTEGER NOT NULL REFERENCES project_offers(id) ON DELETE CASCADE,
+  stage TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'started' CHECK (status IN ('started','submitted','approved')),
+  answers TEXT NOT NULL DEFAULT '{}',
+  teacher_comment TEXT,
+  submitted_at TEXT,
+  approved_at TEXT,
+  approved_by INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  updated_at TEXT DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, offer_id, stage)
+);
+CREATE TABLE IF NOT EXISTS project_logs (
+  id INTEGER PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  offer_id INTEGER NOT NULL REFERENCES project_offers(id) ON DELETE CASCADE,
+  day TEXT NOT NULL,
+  minutes INTEGER NOT NULL DEFAULT 0,
+  text TEXT NOT NULL,
+  created_at TEXT DEFAULT (datetime('now'))
+);
+
 CREATE TABLE IF NOT EXISTS classes (
   id INTEGER PRIMARY KEY,
   name TEXT NOT NULL UNIQUE,
@@ -140,6 +181,8 @@ const cols = (t) => db.prepare(`PRAGMA table_info(${t})`).all().map((c) => c.nam
 if (!cols('users').includes('reading_level')) db.exec("ALTER TABLE users ADD COLUMN reading_level TEXT NOT NULL DEFAULT 'core'");
 // Trial accounts: every skill is unlocked (set per student on the Students page).
 if (!cols('users').includes('all_open')) db.exec('ALTER TABLE users ADD COLUMN all_open INTEGER NOT NULL DEFAULT 0');
+// Each class can be linked to a school site (Seymour, Wodonga, Shepparton, Benalla) for community projects.
+if (!cols('classes').includes('site')) db.exec('ALTER TABLE classes ADD COLUMN site TEXT');
 if (!cols('users').includes('program')) db.exec("ALTER TABLE users ADD COLUMN program TEXT NOT NULL DEFAULT 'f10'");
 // VM Literacy was split into Units 1 & 2 and Units 3 & 4: existing VM students start in Units 1 & 2.
 db.exec("UPDATE users SET program = 'vm12' WHERE program = 'vm'");

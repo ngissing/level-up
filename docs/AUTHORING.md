@@ -91,6 +91,11 @@ The app turns it into the student pages, the explainer, the quiz, the teacher gu
 
 Leave out `vc.support`. Reading levels still change the wording and scaffolds.
 
+**VM Work Related Skills and Personal Development Skills.** The VM programs also carry the **VCE VM Work Related Skills (WRS)** and **Personal Development Skills (PDS)** study designs, imported word for word with `npm run import-wrs -- <study-design.docx>` and `npm run import-pds -- <study-design.docx>` into `content/vm12/curriculum-wrs.json` / `curriculum-pds.json` (Units 1 & 2) and the same files in `content/vm34/` (Units 3 & 4). Their ids look like `WRS-U3O2-KK4` and `PDS-U4O1-KS2`. They work exactly like Literacy codes in `vc.core`, `vc.extend` and `lookFors`, and show on their own tab of the curriculum map.
+
+- **One task, one VM unit.** VCAA rules say an assessment task used for an outcome in one VM unit can't be used for an outcome in another VM unit or study. So a WRS or PDS course needs its **own final task**, and should link to WRS or PDS codes only. Don't add WRS/PDS codes to an existing Literacy course just because the topics overlap; mention the overlap in the teacher guide instead.
+- Sub-points in the study design (its "level 2" bullets) are kept with their parent point, e.g. "…relating to: a; b; c".
+
 **VPC curriculum links** use the learning goals and applications of the **VPC Literacy Curriculum Design**, imported word for word with `npm run import-vpc` into `content/vpc/curriculum.json`. The ids look like `VPC-U1M1-AP3`, meaning Unit 1, Module 1, the 3rd application (`LG` for learning goals), in curriculum order. Like VM, use `vc.core` and `vc.extend` only. The curriculum design is built on applied learning, so every VPC course should include a real-world `do-it` task and give students a choice of how to show it (photo, recording, teacher observation).
 
 Read the exact wording (the teacher **Curriculum map** page lists everything for both programs) and choose items the workbook genuinely gives evidence for.
@@ -197,6 +202,19 @@ You don't write anything extra for these:
 
 - **Warm-ups** (spaced review) are built from each finished course's **quiz questions** and **key words**. So write quiz questions that make sense on their own, weeks later, without the article in front of the student (avoid “in the story above…”).
 - The **Reading Room** lists every case study as a free-choice story. Give each new course a topic in `content/reads.json` → `tags` (`npm run check` warns if a course has no topic).
+
+### Community projects (`content/projects.json`)
+
+Community projects are not mini courses. They are real jobs students do in their town, in four stages (**Plan it**, **Do it** with an activity log, **Show it**, **Reflect and present**). Students upload photos and files at each stage and the teacher signs each stage off. `docs/PROJECTS.md` is generated from this file by `npm run map-doc`.
+
+- **`sites`**: the campuses (Seymour, Wodonga, Shepparton, Benalla). A teacher sets each class's site on the **Projects** page, which decides the local projects they see. Projects with `"site": "any"` show everywhere.
+- **`stages`**: the questions students answer at each stage (`fields`: `id`, `label`, optional `hint` and `rows`). `"log": true` adds the activity log. Keep labels short and plain.
+- **`tracks`**: which curriculum each stage evidences. A track names its `program` (`vm12` or `vm34`) and lists codes per stage, copied from the official `curriculum-pds.json` or `curriculum-wrs.json`. A teacher offers a project on **one** track, so the whole project is assessed for one VM unit. Never put Literacy codes on a track (one task, one unit).
+- **`projects`**: one per real local opportunity. Each needs `id`, `site`, `title`, `issue` (one of the four PDS issue types), `icon`, `tagline`, `summary`, `partner` (`name`, `about`, `url`, optional `more` links and `note`), `ideas`, `evidence`, `safety` and `tracks`.
+  - **Real partners only.** Every fact in `summary` and `partner.about` must be on the linked page. If you can't find a source, leave the fact out. Don't say an organisation has agreed to anything; the app tells students to contact them with their teacher first.
+  - First Nations organisations: add a `note` saying to approach them through the school's Koorie Engagement Support Officer and follow their protocols.
+  - Update `checked` (the date the links were last checked) when you recheck them.
+- `npm run check` checks every track code exists, every local project has a source link, and ids are unique.
 
 ### Explainer scene kinds
 
