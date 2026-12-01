@@ -59,7 +59,7 @@ function toggle(skills, done) {
   return html`<span class="zone-toggle"><span class="t-closed">${n === skills.length ? 'All done · show skills' : 'Show the pathway'}</span><span class="t-open">Hide</span>${icon('lucide:chevron-down')}</span>`;
 }
 
-export function mapPage(req, { progress, newBadges, unlocked, extras = null }) {
+export function mapPage(req, { progress, newBadges, unlocked, extras = null, project = null }) {
   const c = content(req.user.program);
   const done = doneSet(progress);
   const all = skillList(c.program);
@@ -112,6 +112,13 @@ export function mapPage(req, { progress, newBadges, unlocked, extras = null }) {
       <span class="daily-text"><strong>Reading Room</strong><small>${extras.reads.monthReads ? `${extras.reads.monthReads} read${extras.reads.monthReads === 1 ? '' : 's'} this month. ` : ''}Real stories, your choice. No questions, no marks.</small></span>
       <span class="daily-go">Browse ${icon('lucide:arrow-right')}</span></a>
   </section>` : ''}
+
+  ${project ? html`<a class="pj-mapcard" href="${project.choose ? '/projects' : `/projects/${project.offer.id}${project.next ? `?stage=${project.next.id}` : ''}`}">
+    <span class="daily-ico">${icon('lucide:map-pin')}</span>
+    <span class="daily-text">${project.choose
+      ? html`<strong>Choose your community project</strong><small>Your teacher has picked ${project.choose} project${project.choose === 1 ? '' : 's'} for your class.</small>`
+      : html`<strong>Your project: ${project.p.title}</strong><small>${project.status === 'done' ? 'Every stage signed off. Well done!' : project.status === 'submitted' ? `${project.next.title} is with your teacher.` : `Next: ${project.next.title}`}</small>`}</span>
+    <span class="daily-go">${project.choose ? 'Choose' : 'Open'} ${icon('lucide:arrow-right')}</span></a>` : ''}
 
   <details class="zone-band" style="--zone:${base.color};--zone-ink:${base.ink}" ${baseOpen ? raw('open') : ''}>
     <summary class="zone-head">
@@ -553,7 +560,7 @@ function outcomeGrid(cov, c) {
 
 export function myCurriculumPage(req, { progress, level, program = 'f10' }) {
   const c = content(program);
-  const cov = coverage(progress, level, program);
+  const cov = coverage(progress, level, program, req.user.id);
   const sd = c.curriculum.kind === 'study-design';
   // Students see sub-strands, not curriculum levels (levels would reveal their reading level).
   const bySub = {};
@@ -577,7 +584,7 @@ export function myCurriculumPage(req, { progress, level, program = 'f10' }) {
       return html`<div class="mc-card ${hits.length ? 'hit' : ''}">
         <span class="mc-tick">${icon(hits.length ? 'lucide:check' : 'lucide:circle-dashed')}</span>
         <strong>${fa.substrand}</strong>
-        <div class="vc-from">${hits.length ? hits.map((h) => html`<a href="/skill/${h.skill.id}" class="mini-skill" style="--zone:${h.skill.zoneObj.color};--zone-ink:${h.skill.zoneObj.ink}">${icon(h.skill.icon)} ${h.skill.title}${h.extend ? ' ★' : ''}</a>`) : html`<small class="muted">Not yet — keep going!</small>`}</div>
+        <div class="vc-from">${hits.length ? hits.map((h) => html`<a href="${h.skill.href || `/skill/${h.skill.id}`}" class="mini-skill" style="--zone:${h.skill.zoneObj.color};--zone-ink:${h.skill.zoneObj.ink}">${icon(h.skill.icon)} ${h.skill.title}${h.extend ? ' ★' : ''}</a>`) : html`<small class="muted">Not yet — keep going!</small>`}</div>
       </div>`;
     })}</div>`)}`;
   return page(req, { title: 'My Curriculum', body, active: '/my-curriculum', wide: true });

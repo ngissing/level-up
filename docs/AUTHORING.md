@@ -203,6 +203,19 @@ You don't write anything extra for these:
 - **Warm-ups** (spaced review) are built from each finished course's **quiz questions** and **key words**. So write quiz questions that make sense on their own, weeks later, without the article in front of the student (avoid “in the story above…”).
 - The **Reading Room** lists every case study as a free-choice story. Give each new course a topic in `content/reads.json` → `tags` (`npm run check` warns if a course has no topic).
 
+### Community projects (`content/projects.json`)
+
+Community projects are not mini courses. They are real jobs students do in their town, in four stages (**Plan it**, **Do it** with an activity log, **Show it**, **Reflect and present**). Students upload photos and files at each stage and the teacher signs each stage off. `docs/PROJECTS.md` is generated from this file by `npm run map-doc`.
+
+- **`sites`**: the campuses (Seymour, Wodonga, Shepparton, Benalla). A teacher sets each class's site on the **Projects** page, which decides the local projects they see. Projects with `"site": "any"` show everywhere.
+- **`stages`**: the questions students answer at each stage (`fields`: `id`, `label`, optional `hint` and `rows`). `"log": true` adds the activity log. Keep labels short and plain.
+- **`tracks`**: which curriculum each stage evidences. A track names its `program` (`vm12` or `vm34`) and lists codes per stage, copied from the official `curriculum-pds.json` or `curriculum-wrs.json`. A teacher offers a project on **one** track, so the whole project is assessed for one VM unit. Never put Literacy codes on a track (one task, one unit).
+- **`projects`**: one per real local opportunity. Each needs `id`, `site`, `title`, `issue` (one of the four PDS issue types), `icon`, `tagline`, `summary`, `partner` (`name`, `about`, `url`, optional `more` links and `note`), `ideas`, `evidence`, `safety` and `tracks`.
+  - **Real partners only.** Every fact in `summary` and `partner.about` must be on the linked page. If you can't find a source, leave the fact out. Don't say an organisation has agreed to anything; the app tells students to contact them with their teacher first.
+  - First Nations organisations: add a `note` saying to approach them through the school's Koorie Engagement Support Officer and follow their protocols.
+  - Update `checked` (the date the links were last checked) when you recheck them.
+- `npm run check` checks every track code exists, every local project has a source link, and ids are unique.
+
 ### Explainer scene kinds
 
 | kind | fields | use for |

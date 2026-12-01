@@ -4,6 +4,7 @@ import { listFor as uploadsFor } from '../uploads.js';
 import { page, sticker, vcChip, empty, initials, levelTag } from './layout.js';
 import { LEVELS, LEVEL_IDS, levelInfo } from '../levels.js';
 import { content, skillList, getSkill, skillState, doneSet, coverage, STEPS, courseFor, vcFor, evidenceFor } from '../content.js';
+import { catalogue as projectCatalogue } from '../projects.js';
 import { PROGRAMS, PROGRAM_IDS, familyOf } from '../programs.js';
 import { curriculumGrid } from './student.js';
 import { diagram } from './diagrams.js';
@@ -44,7 +45,7 @@ function workBlock(userId, skillId, { empty = '', compact = false } = {}) {
   return html`<div class="up-teacher ${compact ? 'compact' : ''}">${compact ? '' : html`<h4>${icon('lucide:paperclip')} Their work (${list.length})</h4>`}${uploadList(list)}</div>`;
 }
 
-export function dashboardPage(req, { students, queue, classes, classId, progressByUser, weekCount, program = 'f10', counts }) {
+export function dashboardPage(req, { students, queue, classes, classId, progressByUser, weekCount, program = 'f10', counts, projectWaiting = 0 }) {
   const skills = skillList(program);
   const body = html`<section class="page-head row">
     <div><p class="eyebrow">Teacher dashboard</p><h1>G’day, ${req.user.name.split(' ')[0]}</h1></div>
@@ -57,6 +58,7 @@ export function dashboardPage(req, { students, queue, classes, classId, progress
     <div class="tile hot">${icon('lucide:hourglass')}<b>${queue.length}</b><span>waiting for sign-off</span></div>
     <div class="tile">${icon('lucide:circle-check-big')}<b>${weekCount}</b><span>skills finished this week</span></div>
     <div class="tile">${icon('lucide:library')}<b>${skills.filter((s) => s.ready).length}/${skills.length}</b><span>mini courses built</span></div>
+    ${projectWaiting ? html`<a class="tile hot" href="/teacher/projects">${icon('lucide:map-pin')}<b>${projectWaiting}</b><span>project stage${projectWaiting === 1 ? '' : 's'} to sign off</span></a>` : ''}
   </div>
 
   <h2 class="section-title">${icon('lucide:inbox')} Sign-off queue</h2>
@@ -123,7 +125,7 @@ export function studentDetailPage(req, { student, progress, badges, warmups = nu
   </section>
 
   <h2 class="section-title">${icon('lucide:graduation-cap')} ${PROGRAMS[program].name} evidence</h2>
-  ${curriculumGrid(coverage(progress, student.reading_level, program), { program })}
+  ${curriculumGrid(coverage(progress, student.reading_level, program, student.id), { program })}
 
   <h2 class="section-title">${icon('lucide:list')} Skills</h2>
   <table class="table">
@@ -314,7 +316,7 @@ function meter(n, total) {
 }
 
 function chips(links) {
-  return html`<div class="cm-chips">${links.map(({ s, kind }) => html`<a class="chip-skill chip-${kind}" href="/teacher/skill/${s.id}" style="--zone:${s.zoneObj.color};--zone-ink:${s.zoneObj.ink}" title="${kind === 'ext' ? 'Level Up work' : kind === 'sup' ? 'Foundation readers' : 'Every student'}">${icon(s.icon)} ${s.title}${kind === 'ext' ? ' ★' : ''}${kind === 'sup' ? ` ${LEVELS.support.symbol}` : ''}</a>`)}</div>`;
+  return html`<div class="cm-chips">${links.map(({ s, kind }) => html`<a class="chip-skill chip-${kind}" href="${s.href || `/teacher/skill/${s.id}`}" style="--zone:${s.zoneObj.color};--zone-ink:${s.zoneObj.ink}" title="${kind === 'ext' ? 'Level Up work' : kind === 'sup' ? 'Foundation readers' : 'Every student'}">${icon(s.icon)} ${s.title}${kind === 'ext' ? ' ★' : ''}${kind === 'sup' ? ` ${LEVELS.support.symbol}` : ''}</a>`)}</div>`;
 }
 
 function cmItem(e, links, label, title = '', program = 'f10') {
@@ -381,7 +383,7 @@ function cmapHeader(c, { linked, total, noun, legend, jump, study = c.studies[0]
       <h1>Curriculum map${c.studies.length > 1 ? html` <span class="hl">${study.name}</span>` : ''}</h1>
       <p class="muted small">${cur.source} <a href="${cur.url}" target="_blank" rel="noopener">Source</a> · copied ${cur.retrieved}</p>
     </div>
-    <div class="cmap-stat"><b>${linked}<span>/${total}</span></b><small>${noun} linked to a mini course</small>${meter(linked, total)}</div>
+    <div class="cmap-stat"><b>${linked}<span>/${total}</span></b><small>${noun} linked to a mini course or project</small>${meter(linked, total)}</div>
   </section>
   <div class="cmap-tools">
     <p class="cmap-legend">${legend}</p>
@@ -404,7 +406,14 @@ function studyDesignMapPage(req, c, studyId) {
   const cur = study.curriculum;
   const entries = cur.entries;
   const skills = skillList(c.program);
-  const linksFor = (id) => skills.flatMap((s) => (s.vc.core.includes(id) ? [{ s, kind: 'core' }] : s.vc.extend.includes(id) ? [{ s, kind: 'ext' }] : []));
+  // Community project tracks (content/projects.json) link to PDS points too, stage by stage.
+  const tracks = Object.entries(projectCatalogue().tracks).filter(([, t]) => t.program === c.program);
+  const stageTitle = (id) => projectCatalogue().stages.find((x) => x.id === id)?.title;
+  const projectLinks = (id) => tracks.flatMap(([tid, t]) => {
+    const st = Object.entries(t.stages).filter(([, ids]) => ids.includes(id)).map(([k]) => stageTitle(k));
+    return st.length ? [{ s: { id: tid, title: `Projects · ${t.short}: ${st.join(', ')}`, icon: 'lucide:map-pin', href: '/teacher/projects', zoneObj: { color: '#7ad6c8', ink: '#111' } }, kind: 'core' }] : [];
+  });
+  const linksFor = (id) => [...skills.flatMap((s) => (s.vc.core.includes(id) ? [{ s, kind: 'core' }] : s.vc.extend.includes(id) ? [{ s, kind: 'ext' }] : [])), ...projectLinks(id)];
   const linked = entries.filter((e) => linksFor(e.id).length).length;
   const units = [...new Set(cur.outcomes.map((o) => o.unit))];
   const unitTitle = (u) => cur.unitInfo?.find((x) => x.unit === u)?.title;

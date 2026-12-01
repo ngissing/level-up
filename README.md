@@ -52,11 +52,14 @@ Change the admin password straight away, or set `ADMIN_PASSWORD` before the firs
 - **Read-aloud** on every text, a text-size toggle, and key words that read themselves out.
 - **Badges** for each skill, zone and milestone.
 - **My Curriculum** shows which parts of the VC they've shown.
+- **Community projects** (VM): when their teacher offers projects, students get a **Project** tab. They choose a local project, plan it, keep an activity log, upload photos and files from their phone, and reflect. Each stage is signed off by the teacher.
 
 **Teachers**
 - Sign-off queue (approve, or send back with a comment, and confirm Level Up work). Photos, files and links students attached show as thumbnails; tap to open full size.
 - **Students send work from their phones.** On a course's *Show it* step, students take a photo, choose a file (photo, PDF or Word, up to 5 per course, 10 MB each) or paste a video link. Photos are shrunk on the phone and their location data removed before upload. Every workbook's sign-off box has a QR code that opens the upload box. Only the student, their teachers and admins can see the files.
 - **All open** for trial accounts: tick it on the Students page and that student has every skill unlocked.
+- **Projects** page: set each class's site (Seymour, Wodonga, Shepparton or Benalla), then offer local community projects. Each project is assessed on one PDS track (VM Units 1 & 2 or 3 & 4). You see who has joined, open each stage's answers, log and files, and sign off or send back. The full list, with partners, sources and the curriculum for each stage, is in `docs/PROJECTS.md`.
+- VM curriculum maps cover Literacy, **Work Related Skills** and **Personal Development Skills**, word for word from the VCAA study designs.
 - Class progress grid, and per-student VC evidence.
 - “Sign off on paper” for students who worked from the booklet only.
 - A teacher guide for each skill: lesson sequence, explicit teaching points, differentiation, look-fors mapped to the VC, and answers.

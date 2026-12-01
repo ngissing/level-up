@@ -120,5 +120,26 @@ for (const s of Object.values(c.skills)) {
   }
 }
 }
+// ---------- Community projects (content/projects.json) ----------
+{
+  const { catalogue } = await import('../src/projects.js');
+  const cat = catalogue();
+  console.log(`\n===== Community projects: ${cat.projects.length} projects, ${cat.sites.length} sites =====`);
+  const ids = new Set();
+  for (const [tid, t] of Object.entries(cat.tracks)) {
+    const c = content(t.program);
+    for (const st of cat.stages) for (const id of t.stages[st.id] || []) if (!c.vc[id]) err(`track ${tid}`, `unknown curriculum code ${id} in ${st.id}`);
+  }
+  for (const p of cat.projects) {
+    if (ids.has(p.id)) err(p.id, 'duplicate project id'); ids.add(p.id);
+    if (p.site !== 'any' && !cat.siteById[p.site]) err(p.id, `unknown site ${p.site}`);
+    for (const t of p.tracks || []) if (!cat.tracks[t]) err(p.id, `unknown track ${t}`);
+    if (!p.partner?.name) err(p.id, 'no partner');
+    if (p.site !== 'any' && !p.partner?.url) err(p.id, 'local projects need a source link for the partner');
+    for (const k of ['title', 'tagline', 'summary', 'issue', 'icon']) if (!p[k]) err(p.id, `missing ${k}`);
+    if (!p.ideas?.length || !p.evidence?.length) err(p.id, 'needs ideas and evidence');
+  }
+  console.log(`  ${cat.projects.length} projects checked.`);
+}
 console.log(`\n${errors} error(s), ${warnings} warning(s).`);
 process.exit(errors ? 1 : 0);

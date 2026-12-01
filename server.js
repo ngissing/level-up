@@ -17,14 +17,17 @@ import { landingPage } from './src/views/landing.js';
 import * as review from './src/review.js';
 import * as reads from './src/reads.js';
 import * as uploads from './src/uploads.js';
+import * as projects from './src/projects.js';
 import { uploadItem } from './src/views/uploads.js';
+import { studentProjectsPage, studentProjectPage, teacherProjectsPage, teacherOfferPage, teacherWorkPage } from './src/views/projects.js';
 
 const app = express();
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
 // Forms are parsed everywhere except the file-upload route, which reads the raw file itself.
 const formParser = express.urlencoded({ extended: false });
-app.use((req, res, next) => (req.method === 'POST' && /^\/skill\/[^/]+\/uploads$/.test(req.path) ? next() : formParser(req, res, next)));
+const RAW_UPLOAD = /^\/(skill\/[^/]+|projects\/\d+\/\w+)\/uploads$/;
+app.use((req, res, next) => (req.method === 'POST' && RAW_UPLOAD.test(req.path) ? next() : formParser(req, res, next)));
 app.use(express.static(path.join(ROOT_DIR, 'public'), { maxAge: '1h' }));
 // Fonts come from npm packages and are served locally (fast, offline-friendly, no layout shift).
 app.use('/fonts/lexend', express.static(path.join(ROOT_DIR, 'node_modules/@fontsource-variable/lexend/files'), { maxAge: '30d', immutable: true }));
@@ -104,7 +107,17 @@ app.get('/map', student, (req, res) => {
     const count = review.dueCount(req.user), done = review.doneToday(req.user);
     extras = { warmup: { ready: !done && count >= WARMUP_MIN, count: Math.min(count, review.WARMUP_SIZE), done }, reads: reads.stats(req.user.id) };
   }
-  send(res, mapPage(req, { progress, newBadges: unseen.map((id) => badgeDefs[id]).filter(Boolean), unlocked, extras }));
+  // Community project card: the student's current project, or a nudge to choose one.
+  let project = null;
+  if (req.user.role === 'student') {
+    const mine = projects.myOffers(req.user.id).find((o) => projects.getProject(o.project_id));
+    if (mine) {
+      const work = projects.workFor(req.user.id, mine.id);
+      const next = projects.catalogue().stages.find((st) => work[st.id]?.status !== 'approved');
+      project = { offer: mine, p: projects.getProject(mine.project_id), next, status: next ? work[next.id]?.status || 'none' : 'done' };
+    } else if (req.user.class_id && projects.offersForClass(req.user.class_id).length) project = { choose: projects.offersForClass(req.user.class_id).length };
+  }
+  send(res, mapPage(req, { progress, newBadges: unseen.map((id) => badgeDefs[id]).filter(Boolean), unlocked, extras, project }));
 });
 
 function loadSkill(req, res) {
@@ -317,7 +330,8 @@ app.get('/teacher', teacher, (req, res) => {
   const weekCount = ids.length ? db.prepare(`SELECT COUNT(*) n FROM progress WHERE status = 'complete' AND completed_at > datetime('now', '-7 days')
     AND user_id IN (${ids.map(() => '?').join(',')})`).get(...ids).n : 0;
   const counts = Object.fromEntries(PROGRAM_IDS.map((p) => [p, studentsFor(req.user, req.query.class, p).length]));
-  send(res, dashboardPage(req, { students, queue, classes, classId: req.query.class, progressByUser, weekCount, program, counts }));
+  const projectWaiting = projects.waiting(classes.filter((c) => !req.query.class || String(c.id) === String(req.query.class)).map((c) => c.id)).length;
+  send(res, dashboardPage(req, { students, queue, classes, classId: req.query.class, progressByUser, weekCount, program, counts, projectWaiting }));
 });
 
 app.post('/teacher/signoff', teacher, (req, res) => {
@@ -480,11 +494,19 @@ app.post('/skill/:id/uploads/link', studentOnly, (req, res) => {
   res.redirect(back);
 });
 
+// Upload keys are a skill id, or proj-<offer>-<stage> for a community project stage.
+const editableKey = (req, key) => {
+  const pk = projects.parseUploadKey(key);
+  if (pk) return projects.isMember(req.user.id, pk.offerId) && projects.stageEditable(projects.workFor(req.user.id, pk.offerId)[pk.stage]);
+  return mayEditUploads(req, key);
+};
+const backForKey = (key) => { const pk = projects.parseUploadKey(key); return pk ? `/projects/${pk.offerId}?stage=${pk.stage}#work` : `/skill/${key}?step=show#work`; };
+
 app.post('/uploads/:id/delete', studentOnly, (req, res) => {
   const u = uploads.get(req.params.id);
   if (!u || u.user_id !== req.user.id) return res.status(404).send('Not found');
-  const back = `/skill/${u.skill_id}?step=show#work`;
-  if (!mayEditUploads(req, u.skill_id)) { res.flash('error', 'This work is with your teacher, so it can’t be changed right now.'); return res.redirect(back); }
+  const back = backForKey(u.skill_id);
+  if (!editableKey(req, u.skill_id)) { res.flash('error', 'This work is with your teacher, so it can’t be changed right now.'); return res.redirect(back); }
   uploads.remove(u);
   if ((req.get('accept') || '').includes('application/json')) return res.json({ ok: true, count: uploads.countFor(req.user.id, u.skill_id) });
   res.redirect(back);
@@ -502,6 +524,160 @@ app.get('/uploads/:id', student, (req, res) => {
     'Content-Disposition': `${u.kind === 'doc' ? 'attachment' : 'inline'}; filename="${u.name.replace(/"/g, '')}"`,
   });
   res.send(uploads.read(u));
+});
+
+// ---------- Community projects ----------
+// Teachers offer projects (content/projects.json) to a class on one curriculum track; students
+// join one and work through its stages on their phones; teachers sign off each stage.
+const classOf = (id) => (id ? db.prepare('SELECT * FROM classes WHERE id = ?').get(Number(id)) : null);
+const myOffer = (req, res) => {
+  const o = projects.offer(req.params.offerId);
+  if (!o || !projects.getProject(o.project_id) || (o.class_id !== req.user.class_id && !projects.isMember(req.user.id, o.id))) { res.status(404).send('Project not found'); return null; }
+  return o;
+};
+const stageBack = (o, stage) => `/projects/${o.id}?stage=${stage}`;
+
+app.get('/projects', studentOnly, (req, res) => {
+  const cls = classOf(req.user.class_id);
+  send(res, studentProjectsPage(req, { offers: cls ? projects.offersForClass(cls.id) : [], mine: projects.myOffers(req.user.id), site: cls?.site }));
+});
+app.get('/projects/:offerId', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  const member = projects.isMember(req.user.id, o.id);
+  const stageId = member && projects.stageIds().includes(req.query.stage) ? req.query.stage : null;
+  send(res, studentProjectPage(req, { o, work: projects.workFor(req.user.id, o.id), logs: projects.logsFor(req.user.id, o.id), member, stageId }));
+});
+app.post('/projects/:offerId/join', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  projects.join(req.user.id, o.id, String(req.body.team || '').replace(/\s+/g, ' ').trim().slice(0, 120));
+  res.flash('ok', `You’ve chosen ${projects.getProject(o.project_id).title}. Start by planning it.`);
+  res.redirect(stageBack(o, 'plan'));
+});
+app.post('/projects/:offerId/log', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  if (!projects.isMember(req.user.id, o.id) || !projects.stageEditable(projects.workFor(req.user.id, o.id).do)) { res.flash('error', 'This stage is with your teacher, so it can’t be changed right now.'); return res.redirect(stageBack(o, 'do')); }
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(req.body.day) ? req.body.day : new Date().toISOString().slice(0, 10);
+  const minutes = Math.max(0, Math.min(600, Number(req.body.minutes) || 0));
+  const text = String(req.body.text || '').trim().slice(0, 600);
+  if (!text) { res.flash('error', 'Write what you did.'); return res.redirect(stageBack(o, 'do')); }
+  projects.addLog(req.user.id, o.id, { day, minutes, text });
+  res.flash('ok', 'Session added.');
+  res.redirect(stageBack(o, 'do') + '#log');
+});
+app.post('/projects/:offerId/log/:id/delete', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  if (projects.stageEditable(projects.workFor(req.user.id, o.id).do)) projects.deleteLog(req.user.id, req.params.id);
+  res.redirect(stageBack(o, 'do'));
+});
+app.post('/projects/:offerId/:stage/uploads', studentOnly, express.raw({ type: () => true, limit: uploads.MAX_BYTES }), (req, res) => {
+  const o = projects.offer(req.params.offerId);
+  const key = o && projects.stageIds().includes(req.params.stage) ? projects.UPLOAD_KEY(o.id, req.params.stage) : null;
+  if (!key || !editableKey(req, key)) return res.status(409).json({ error: 'You can add photos while this stage is in progress.' });
+  if (uploads.countFor(req.user.id, key) >= uploads.MAX_FILES) return res.status(409).json({ error: `You can add up to ${uploads.MAX_FILES} things. Remove one first.` });
+  if (!Buffer.isBuffer(req.body) || !req.body.length) return res.status(400).json({ error: 'That file was empty. Try again.' });
+  let name = '';
+  try { name = decodeURIComponent(req.get('x-file-name') || ''); } catch { /* keep blank */ }
+  const r = uploads.saveFile(req.user.id, key, req.body, name);
+  if (r.error) return res.status(415).json(r);
+  res.json({ html: String(uploadItem(r.upload, { canDelete: true })), count: uploads.countFor(req.user.id, key) });
+});
+app.use('/projects/:offerId/:stage/uploads', (err, req, res, next) => {
+  if (!err) return next();
+  res.status(err.status || 500).json({ error: err.type === 'entity.too.large' ? 'That file is too big (10 MB is the limit).' : 'That didn’t upload. Check your connection and try again.' });
+});
+app.post('/projects/:offerId/:stage/uploads/link', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  if (!projects.stageIds().includes(req.params.stage)) return res.status(404).send('Not found');
+  const key = projects.UPLOAD_KEY(o.id, req.params.stage);
+  const back = stageBack(o, req.params.stage) + '#work';
+  if (!editableKey(req, key)) { res.flash('error', 'This stage is with your teacher, so it can’t be changed right now.'); return res.redirect(back); }
+  if (uploads.countFor(req.user.id, key) >= uploads.MAX_FILES) { res.flash('error', `You can add up to ${uploads.MAX_FILES} things. Remove one first.`); return res.redirect(back); }
+  const r = uploads.saveLink(req.user.id, key, req.body.url, req.body.label);
+  res.flash(r.error ? 'error' : 'ok', r.error || 'Link added.');
+  res.redirect(back);
+});
+app.post('/projects/:offerId/:stage', studentOnly, (req, res) => {
+  const o = myOffer(req, res); if (!o) return;
+  const stage = projects.getStage(req.params.stage);
+  if (!stage || !projects.isMember(req.user.id, o.id)) return res.status(404).send('Not found');
+  const w = projects.workFor(req.user.id, o.id)[stage.id];
+  if (!projects.stageEditable(w)) { res.flash('error', 'This stage is with your teacher, so it can’t be changed right now.'); return res.redirect(stageBack(o, stage.id)); }
+  const answers = Object.fromEntries(stage.fields.map((f) => [f.id, String(req.body[f.id] || '').trim().slice(0, 3000)]));
+  projects.saveAnswers(req.user.id, o.id, stage.id, answers);
+  if (req.body.action === 'submit') {
+    const filled = Object.values(answers).filter(Boolean).length;
+    const hasLog = stage.log && projects.logsFor(req.user.id, o.id).length;
+    if (stage.log && !hasLog) { res.flash('error', 'Add at least one session to your activity log first.'); return res.redirect(stageBack(o, stage.id)); }
+    if (!stage.log && !filled) { res.flash('error', 'Write something in this stage before you send it.'); return res.redirect(stageBack(o, stage.id)); }
+    projects.submitStage(req.user.id, o.id, stage.id);
+    res.flash('ok', `${stage.title} sent to your teacher. You can keep working on the next stage.`);
+    const next = projects.stageIds()[projects.stageIds().indexOf(stage.id) + 1];
+    return res.redirect(next ? stageBack(o, next) : `/projects/${o.id}`);
+  }
+  res.flash('ok', 'Saved.');
+  res.redirect(stageBack(o, stage.id));
+});
+
+const myClassOf = (req, classId) => teacherClasses(req.user).find((c) => c.id === Number(classId));
+app.get('/teacher/projects', teacher, (req, res) => {
+  const classes = teacherClasses(req.user);
+  const cls = classes.find((c) => String(c.id) === String(req.query.class)) || classes[0] || null;
+  const offers = cls ? projects.offersForClass(cls.id) : [];
+  const counts = Object.fromEntries(offers.map((o) => [o.id, {
+    members: db.prepare('SELECT COUNT(*) n FROM project_members WHERE offer_id = ?').get(o.id).n,
+    signed: db.prepare("SELECT COUNT(*) n FROM project_work WHERE offer_id = ? AND status = 'approved'").get(o.id).n,
+  }]));
+  // The class's VM program (most of its students), so its own tracks come first in the picker.
+  const classProgram = cls ? db.prepare("SELECT program, COUNT(*) n FROM users WHERE class_id = ? AND role = 'student' AND program IN ('vm12','vm34') GROUP BY program ORDER BY n DESC").get(cls.id)?.program : null;
+  send(res, teacherProjectsPage(req, { classes, cls, offers, waiting: cls ? projects.waiting([cls.id]) : [], counts, classProgram }));
+});
+app.post('/teacher/classes/:id/site', teacher, (req, res) => {
+  const cls = myClassOf(req, req.params.id);
+  if (!cls) return res.status(403).send('Not allowed');
+  const site = projects.catalogue().siteById[req.body.site] ? req.body.site : null;
+  db.prepare('UPDATE classes SET site = ? WHERE id = ?').run(site, cls.id);
+  res.flash('ok', site ? `${cls.name} is set to ${projects.catalogue().siteById[site].name}.` : 'Site cleared.');
+  res.redirect(`/teacher/projects?class=${cls.id}`);
+});
+app.post('/teacher/projects/offer', teacher, (req, res) => {
+  const cls = myClassOf(req, req.body.class_id);
+  const p = projects.getProject(req.body.project_id);
+  if (!cls || !p) return res.status(403).send('Not allowed');
+  const trackId = (p.tracks || []).includes(req.body.track) ? req.body.track : null;
+  projects.addOffer(cls.id, p.id, trackId, req.user.id);
+  res.flash('ok', `${p.title} offered to ${cls.name}.`);
+  res.redirect(`/teacher/projects?class=${cls.id}`);
+});
+app.post('/teacher/projects/offer/:id/remove', teacher, (req, res) => {
+  const o = projects.offer(req.params.id);
+  if (!o || !myClassOf(req, o.class_id)) return res.status(403).send('Not allowed');
+  const started = db.prepare('SELECT COUNT(*) n FROM project_work WHERE offer_id = ?').get(o.id).n;
+  if (started) { res.flash('error', 'Students have started this project, so it can’t be removed. Their work would be lost.'); return res.redirect(`/teacher/projects?class=${o.class_id}`); }
+  projects.removeOffer(o.id);
+  res.redirect(`/teacher/projects?class=${o.class_id}`);
+});
+app.get('/teacher/projects/offer/:id', teacher, (req, res) => {
+  const o = projects.offer(req.params.id);
+  if (!o || !myClassOf(req, o.class_id)) return res.status(404).send('Not found');
+  const members = projects.membersOf(o.id);
+  const workByUser = Object.fromEntries(members.map((m) => [m.id, projects.workFor(m.id, o.id)]));
+  send(res, teacherOfferPage(req, { o, cls: classOf(o.class_id), members, workByUser }));
+});
+app.get('/teacher/projects/offer/:id/student/:uid', teacher, (req, res) => {
+  const o = projects.offer(req.params.id);
+  const student = db.prepare("SELECT * FROM users WHERE id = ? AND role = 'student'").get(Number(req.params.uid));
+  if (!o || !myClassOf(req, o.class_id) || !student || !projects.isMember(student.id, o.id) || !canSee(req.user, student.id)) return res.status(404).send('Not found');
+  const filesByStage = Object.fromEntries(projects.stageIds().map((st) => [st, uploads.listFor(student.id, projects.UPLOAD_KEY(o.id, st))]));
+  send(res, teacherWorkPage(req, { o, student, work: projects.workFor(student.id, o.id), logs: projects.logsFor(student.id, o.id), filesByStage }));
+});
+app.post('/teacher/projects/review', teacher, (req, res) => {
+  const o = projects.offer(req.body.offer_id);
+  const uid = Number(req.body.user_id);
+  if (!o || !myClassOf(req, o.class_id) || !canSee(req.user, uid) || !projects.stageIds().includes(req.body.stage)) return res.status(403).send('Not allowed');
+  const approve = req.body.action === 'approve';
+  projects.review(uid, o.id, req.body.stage, { approve, comment: String(req.body.comment || '').trim().slice(0, 1000), teacherId: req.user.id });
+  res.flash('ok', approve ? 'Stage signed off.' : 'Sent back to the student.');
+  res.redirect(`/teacher/projects/offer/${o.id}/student/${uid}#${req.body.stage}`);
 });
 
 const admin = requireRole('admin');
