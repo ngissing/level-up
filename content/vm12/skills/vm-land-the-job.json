@@ -1,0 +1,312 @@
+{
+  "id": "vm-land-the-job",
+  "version": 1,
+  "duration": "4 lessons (about 3.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "You see a job ad. You want the job. What happens next? You apply. Then the boss picks who to talk to. Then there is an interview. Let’s get you ready for every step.",
+      "core": "You spot a job ad for a casual role at the local supermarket. Fifty other people see it too. What does the employer actually do with all those applications? And how do you make yours one of the few that get a call back? Learn the process, and you can beat it.",
+      "extend": "Recruitment is a filtering process. An employer designs a job, advertises it, screens applications, shortlists, interviews and makes an offer. At every stage they’re looking for evidence that you can do the job. Understand what they look for at each step and you can give it to them."
+    },
+    "why": {
+      "support": "Knowing the steps makes applying for jobs less scary.",
+      "core": "Most young people apply for jobs before they finish school. Knowing the process means fewer knock-backs and more interviews.",
+      "extend": "Every application is a chance to promote your skills with evidence. Doing it well is a skill you’ll use for your whole career."
+    },
+    "canDo": {
+      "support": [
+        "I can name the steps to get a job.",
+        "I can read a job ad.",
+        "I can write a short resume.",
+        "I can answer interview questions."
+      ],
+      "core": [
+        "I can explain the steps in recruitment and selection.",
+        "I can pick out what a job ad is asking for.",
+        "I can write a resume that matches the job.",
+        "I can prepare and give strong interview answers."
+      ],
+      "extend": [
+        "I can explain recruitment and selection, from job design to offer.",
+        "I can analyse a job ad and match my skills to it.",
+        "I can promote my skills and evidence in a resume.",
+        "I can use the STAR method in a mock interview."
+      ]
+    },
+    "showIt": "Apply for a real job ad: a resume, a short cover message, and a mock interview.",
+    "vocab": [
+      { "word": "recruitment", "meaning": "how an employer finds new workers", "example": "The recruitment process took two weeks." },
+      { "word": "job ad", "meaning": "a notice saying a job is free and who can apply", "example": "I saw the job ad on Seek." },
+      { "word": "resume", "meaning": "a short summary of your skills and experience", "example": "I sent my resume with my application." },
+      { "word": "shortlist", "meaning": "the few people picked for an interview", "example": "I made the shortlist!" },
+      { "word": "interview", "meaning": "a meeting where the employer asks you questions", "example": "My interview is on Tuesday." },
+      { "word": "referee", "meaning": "someone who can tell an employer what you’re like", "example": "My coach is my referee." },
+      { "word": "selection criteria", "meaning": "the skills and qualities the job needs", "example": "I wrote about each selection criterion.", "levels": ["core", "extend"] },
+      { "word": "STAR", "meaning": "Situation, Task, Action, Result: a way to answer questions", "example": "I used STAR to answer the teamwork question.", "levels": ["core", "extend"] }
+    ]
+  },
+  "explainer": {
+    "title": "Land the Job in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      { "kind": "title", "title": "Land the Job", "sub": "Ads, applications and interviews.", "icon": "lucide:handshake", "say": "Land the job. Ads, applications and interviews." },
+      { "kind": "steps", "title": "How employers hire", "steps": ["Write the job ad", "Read the applications", "Pick a shortlist", "Interview", "Make an offer"], "say": "Here’s how employers hire. They write a job ad. They read the applications. They pick a shortlist. They interview. Then they make an offer.", "vc": ["WRS-U2O2-KK5"] },
+      { "kind": "stat", "big": "63%", "title": "of employers who were hiring used online job boards", "sub": "In 2022. Source: Jobs and Skills Australia", "say": "In twenty twenty-two, about sixty-three percent of employers who were hiring used online job boards. So that’s a good place to look.", "vc": ["WRS-U2O2-KK6"] },
+      { "kind": "big", "title": "Match the ad", "text": "Use the ad’s own words in your resume.", "icon": "lucide:file-text", "say": "When you apply, match the ad. If it asks for teamwork, show teamwork. Use the ad’s own words.", "vc": ["WRS-U2O2-KK6", "WRS-U2O2-KK7"] },
+      { "kind": "flag", "letter": "S", "pill": "STAR answer", "pillIcon": "lucide:star", "title": "Situation", "text": "Where were you?", "icon": "lucide:map-pin", "say": "In the interview, use STAR. S. Situation. Where were you?", "vc": ["WRS-U2O2-KK9"] },
+      { "kind": "flag", "letter": "T", "pill": "STAR answer", "pillIcon": "lucide:star", "title": "Task", "text": "What needed doing?", "icon": "lucide:clipboard", "say": "T. Task. What needed doing?", "vc": ["WRS-U2O2-KK9"] },
+      { "kind": "flag", "letter": "A", "pill": "STAR answer", "pillIcon": "lucide:star", "title": "Action", "text": "What did YOU do?", "icon": "lucide:hand", "say": "A. Action. What did you do?", "vc": ["WRS-U2O2-KK9"] },
+      { "kind": "flag", "letter": "R", "pill": "STAR answer", "pillIcon": "lucide:star", "title": "Result", "text": "How did it turn out?", "icon": "lucide:trophy", "say": "R. Result. How did it turn out?", "vc": ["WRS-U2O2-KK9"] },
+      { "kind": "end", "title": "Your mission", "text": "Apply for a real job ad, then do a mock interview.", "icon": "lucide:send", "say": "Your mission. Apply for a real job ad, then do a mock interview." }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "How employers choose",
+        "minutes": { "support": 3, "core": 5, "extend": 6 },
+        "body": {
+          "support": "**Step 1: The job ad.** The boss writes an ad. It says what the job is. It says what skills they want.\n\n**Step 2: You apply.** You send a **resume**. Some jobs also want a short letter or email. Some use an online form.\n\n**Step 3: The shortlist.** The boss reads all the applications. They pick a few people to meet. This is the **shortlist**.\n\n**Step 4: The interview.** The boss asks you questions. They want to know if you can do the job.\n\n**Step 5: The offer.** The boss picks someone. They call or email with a job offer.\n\n**Tips for your resume:**\n- Put your name and phone number at the top.\n- List your skills. Use words from the ad.\n- List any work, volunteering or sport.\n- Add two **referees**.\n- Check your spelling.\n\n**Tips for the interview:**\n- Get there early.\n- Dress neatly.\n- Look at the person and smile.\n- Give a real example for each answer.",
+          "core": "**1. Job design and the ad.** First, the employer works out what the job involves and what skills it needs. Then they write a **job ad**. Ads go on job websites, social media, the company’s own site, or in the shop window. Some jobs are never advertised: they’re filled by word of mouth.\n\n**2. The application.** Usually a **resume**, sometimes a cover letter or an online form. Some big employers ask you to answer questions or do a quiz online.\n\n**3. Shortlisting.** The employer checks every application against the **selection criteria**. Only the closest matches get an interview.\n\n**4. The interview.** It may be face to face, by phone or video, or in a group. You’ll be asked about your skills and how you’d handle situations.\n\n**5. Checks and the offer.** They may call your **referees**. Then they offer the job.\n\n**A strong resume:**\n- Has your contact details at the top.\n- Has a short profile: who you are and what you want.\n- Lists skills that match the ad, with examples.\n- Lists work, volunteering, sport and school achievements.\n- Has two referees (ask them first).\n- Is one or two pages, with no spelling mistakes.\n\n**A strong interview answer** uses **STAR**: the **S**ituation, the **T**ask, the **A**ction you took, and the **R**esult.",
+          "extend": "**Recruitment and selection** is the process an employer uses to find and choose staff.\n\n1. **Job design.** The employer defines the tasks, skills and conditions of the role.\n2. **Advertising.** Online job boards are the most common method. Employers also use word of mouth, social media, their own websites and recruitment agencies. Some roles are never advertised.\n3. **Applications.** A resume, often a cover letter, sometimes online questions or assessments. Each is a chance to promote relevant skills, knowledge, qualifications and experience.\n4. **Shortlisting.** Applications are screened against the **selection criteria**. Generic applications rarely survive.\n5. **Interviews.** They may be one-on-one, panel, group, phone or video. Many use behavioural questions: “Tell me about a time when…”.\n6. **Reference checks and offer.**\n\n**Promoting yourself in a resume.** Lead with a short profile. Match your skills to the ad using its own words. Back each skill with evidence: a role, a result or a certificate. Keep it to one or two pages, and proofread it.\n\n**Interview preparation.** Research the employer. Predict the questions from the selection criteria. Prepare **STAR** answers (**S**ituation, **T**ask, **A**ction, **R**esult) that show transferable skills. Prepare a question to ask them, too."
+        },
+        "vc": ["WRS-U2O2-KK5", "WRS-U2O2-KK6", "WRS-U2O2-KK7", "WRS-U2O2-KK9"],
+        "vcNote": "Recruitment and selection processes, job ads and applications, resumes and interview preparation."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Applying to a big employer",
+        "icon": "lucide:store",
+        "body": {
+          "support": "**McDonald’s** is one of the biggest employers of young people in Australia.\n\nIts careers website explains how to apply.\n\n- You apply **online**.\n- A chatbot called **Olivia** helps you. It can help you find a job. It can answer your questions.\n- If you have the right to work in Australia, you might get asked to an **interview**.\n\nThe website says some things are different from restaurant to restaurant.\n\nSo the steps are the same as most jobs: apply, get picked, then interview.",
+          "core": "**McDonald’s Australia** hires many young people for their first job. Its careers website has a list of common questions about applying.\n\nHere’s what it says:\n- You start with an **online application**.\n- A virtual recruiting assistant (a chatbot) called **Olivia** helps you search for jobs and answers questions. Once you pick a job, it walks you through the application.\n- Applicants with the **right to work in Australia** may be invited to an **interview**.\n- Some things are different from restaurant to restaurant.\n\nNotice the steps. There is an application, then a selection, then an interview. It’s the same basic process as most jobs. But the first step is handled by software, not a person. So clear, honest, complete answers matter.",
+          "extend": "**McDonald’s Australia** is a common first employer for young people. Its careers site explains the application process.\n\nApplicants complete an **online application**. A virtual recruiting assistant called **Olivia** helps them search for roles and answers questions. Once a role is chosen, it guides them through the application. Applicants with the **right to work in Australia** may be invited to an **interview**. The site notes that some things differ from restaurant to restaurant.\n\nThis shows how recruitment is changing. Large employers now use chatbots and online forms to manage high volumes of applications. The first ‘reader’ of your application may be software. That makes it even more important to answer every question, be accurate and match the language of the role.\n\nThe core stages are the same as anywhere: application, screening, interview, offer. What changes is the technology used at each step."
+        },
+        "source": { "name": "McDonald’s Australia Careers — Frequently Asked Questions", "url": "https://careers.mcdonalds.com.au/faqs" },
+        "think": {
+          "support": ["How do you apply to McDonald’s?", "Who is Olivia?"],
+          "core": ["Which recruitment steps can you spot?", "Why do clear, complete answers matter when software reads them?", "What would you need to have ready before you apply?"],
+          "extend": ["How is technology changing recruitment?", "What are the pros and cons of a chatbot handling applications?", "How would you adapt your application for this process?"]
+        },
+        "vc": ["WRS-U2O2-KK5", "WRS-U2O2-KK6"],
+        "vcNote": "A real employer’s recruitment and application process."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "document",
+      "title": "Anatomy of a job ad",
+      "docTitle": "CASUAL RETAIL ASSISTANT — LOCAL HARDWARE STORE (EXAMPLE)",
+      "vc": ["WRS-U2O2-KK6"],
+      "vcNote": "Reading a job advertisement and identifying what it asks for.",
+      "sections": [
+        { "n": 1, "label": "The job", "value": "Casual retail assistant, weekends, about 12 hours a week.", "strong": true },
+        { "n": 2, "label": "What you’ll do", "value": "Serve customers, stock shelves, help in the garden centre." },
+        { "n": 3, "label": "About you", "value": "Friendly, reliable, happy to work in a team. Forklift licence a bonus." },
+        { "n": 4, "label": "Pay", "value": "As per the award." },
+        { "n": 5, "label": "How to apply", "value": "Send your resume and a short message by Friday 5 pm." }
+      ],
+      "note": "Example ad.",
+      "callouts": [
+        { "n": 1, "label": "Role + hours", "note": "Can you do these hours?" },
+        { "n": 2, "label": "Tasks", "note": "What the job really involves." },
+        { "n": 3, "label": "Criteria", "note": "Use these words in your resume." },
+        { "n": 4, "label": "Pay", "note": "Award = legal minimum." },
+        { "n": 5, "label": "Instructions", "note": "Follow them exactly." }
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "A STAR answer",
+      "vc": ["WRS-U2O2-KK9"],
+      "steps": [
+        { "title": "Situation + Task", "text": "Where were you, and what needed doing?", "icon": "lucide:map-pin" },
+        { "title": "Action", "text": "What did YOU do? Say “I”, not “we”.", "icon": "lucide:hand" },
+        { "title": "Result", "text": "How did it turn out? What did you learn?", "icon": "lucide:trophy" }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      { "q": "What is a **shortlist**?", "options": ["The few people picked for an interview", "A list of short people", "The job ad", "Your resume"], "answer": 0, "explain": "Shortlisting picks the best matches for interviews.", "vc": ["WRS-U2O2-KK5"] },
+      { "q": "The ad asks for someone “reliable”. What should your resume do?", "options": ["Show a time you were reliable", "Ignore it", "Say you’re the best", "Use a fancy font"], "answer": 0, "explain": "Match the ad’s words, and back them with evidence.", "vc": ["WRS-U2O2-KK7"] },
+      { "q": "What does the **A** in STAR stand for?", "options": ["Action", "Answer", "Attitude", "Award"], "answer": 0, "explain": "Situation, Task, Action, Result.", "vc": ["WRS-U2O2-KK9"] },
+      { "q": "Who makes a good **referee**?", "options": ["A coach, teacher or past boss", "Your best friend", "Your mum", "A celebrity"], "answer": 0, "explain": "Referees should know how you work, and not be family.", "vc": ["WRS-U2O2-KK8"] },
+      { "q": "How do you apply to McDonald’s Australia?", "options": ["Online, with help from a chatbot", "By fax", "By walking in only", "You can’t"], "answer": 0, "explain": "The careers site uses an online application and a virtual assistant.", "vc": ["WRS-U2O2-KK6"] },
+      { "q": "Which is the **best** interview answer to “Tell me about teamwork”?", "options": ["A real example with what you did and the result", "“I’m a team player.”", "“I don’t like teams.”", "“Next question.”"], "answer": 0, "explain": "Specific examples are evidence.", "vc": ["WRS-U2O2-KK9"], "levels": ["core", "extend"] }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Find a real job ad. Write a short resume for it. Write a short message to the boss. Then practise an interview with three questions.",
+      "core": "Apply for a real job ad: write a resume and a short cover message that match the ad, then do a mock interview with three questions, using STAR answers.",
+      "extend": "Complete a mock application for a real advertised role: a targeted resume, a cover message addressing the selection criteria, supporting evidence, and a mock interview with STAR answers and a question for the employer."
+    },
+    "checklist": [
+      "I chose a real job ad and said where I found it",
+      "My resume uses words from the ad",
+      "My resume has contact details, skills, experience and referees",
+      "My cover message is short and polite",
+      "I answered three interview questions with STAR"
+    ],
+    "levelUp": "Ask a question at the end of your interview, and get feedback from your interviewer on one thing to improve.",
+    "vc": ["WRS-U2O2-KK5", "WRS-U2O2-KK6", "WRS-U2O2-KK7", "WRS-U2O2-KK9", "WRS-U2O2-KS5"],
+    "solo": "Record yourself answering the three questions on your phone, as if in a video interview. Watch it back and write one thing you’d change.",
+    "model": {
+      "kind": "Example cover message and STAR answer",
+      "text": "**Cover message (by email)**\n\nHi Sam,\n\nI’d like to apply for the casual kitchen hand job at Riverside Café. I’m in Year 11 and free on weekends. I’m reliable: I haven’t missed a footy training all season. I’ve also done a food handling course. My resume is attached.\n\nThanks,\nTaylor\n\n**Interview: “Tell me about a time you worked in a team.”**\n\n**S:** At the school fete, our class ran the sausage sizzle.\n**T:** We had to serve over 100 people in two hours.\n**A:** I took charge of the cash box and called out orders so the cooks knew what to make.\n**R:** We sold out and raised $400 for the camp fund.",
+      "why": [
+        "The message is short, names the job and backs up “reliable” with proof.",
+        "The STAR answer is a real, specific example, told in four clear parts.",
+        "The action says what Taylor did, not just what the team did."
+      ]
+    },
+    "rubric": [
+      { "skill": "Matching the ad", "start": "Generic resume.", "good": "Skills match the ad’s words.", "great": "Every criterion backed with evidence." },
+      { "skill": "Resume and message", "start": "Missing parts or errors.", "good": "All parts, clear and correct.", "great": "Polished and targeted." },
+      { "skill": "Interview", "start": "Short or vague answers.", "good": "STAR answers with real examples.", "great": "Confident, specific, asks a question." }
+    ],
+    "choices": {
+      "prompt": "What kind of job ad will you apply for?",
+      "options": ["Casual retail or supermarket", "Café, kitchen or fast food", "An apprenticeship or traineeship", "Sport, outdoors or kids’ activities"]
+    }
+  },
+  "workbook": {
+    "pages": [
+      { "type": "cover" },
+      { "type": "goals" },
+      { "type": "vocab-match", "title": "Word Power", "instructions": "Draw a line from each word to its meaning." },
+      { "type": "reading", "title": "Read: How employers choose", "article": 0, "pagebreak": true, "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions." },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          { "q": "List the steps employers use to hire someone, in order.", "lines": 3, "vc": ["WRS-U2O2-KK5"] },
+          { "q": "Name **three** places a job might be advertised.", "lines": 2, "vc": ["WRS-U2O2-KK6"] },
+          { "q": { "support": "What goes on a resume? List four things.", "core": "What makes a resume strong? List four features.", "extend": "How can a resume promote your skills, not just list them?" }, "lines": 3, "vc": ["WRS-U2O2-KK7"] }
+        ]
+      },
+      { "type": "doc-annotate", "title": "Anatomy of a job ad", "diagram": 0, "pagebreak": true, "columns": ["What is this part?", "What should you do about it?"], "instructions": { "support": "Each number marks part of the ad. Use the word bank. Say what it tells you.", "core": "Each number marks a part of the ad. Say what it is, and how you’d use it in your application." }, "wordBank": { "support": ["the job", "the tasks", "what they want", "pay", "how to apply"] } },
+      {
+        "type": "case-study",
+        "title": "Case study: applying to a big employer",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          { "q": "What are the steps to apply to McDonald’s Australia?", "lines": 2, "vc": ["WRS-U2O2-KK6"] },
+          { "q": { "support": "Who is Olivia?", "core": "Why do clear, complete answers matter when software reads your application?" }, "lines": 2, "vc": ["WRS-U2O2-KK6"] },
+          { "q": { "support": "What would you need ready before you apply?", "core": "Which recruitment steps from the article can you see in this case?", "extend": "How is technology changing recruitment? Give one advantage and one risk for applicants." }, "lines": 3, "vc": ["WRS-U2O2-KK5"] }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Match me to the ad",
+        "pagebreak": true,
+        "instructions": "Find a real job ad. List what it asks for, then your evidence. Row 1 is an example.",
+        "vc": ["WRS-U2O2-KK7", "WRS-U2O2-KK8", "WRS-U2O2-KS5"],
+        "columns": ["The ad asks for…", "My evidence"],
+        "rows": [
+          ["Reliable", "Never missed footy training this season; coach can confirm"],
+          ["", ""],
+          ["", ""],
+          ["", ""]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my resume and cover message",
+        "pagebreak": true,
+        "vc": ["WRS-U2O2-KK7", "WRS-U2O2-KS5"],
+        "vcNote": "Writing a resume and application for a mock job.",
+        "prompt": {
+          "support": "Write your resume for the job. Put: **name and phone**, **skills**, **experience**, **referees**. Then write a short message to the boss.",
+          "core": "Draft your resume for the job: contact details, a short profile, skills that match the ad, experience, and two referees. Then write a short, polite cover message.",
+          "extend": "Draft a targeted resume and a cover message that address the ad’s selection criteria with evidence. Note which artefacts (certificates, references) you’d attach."
+        },
+        "plan": [
+          { "label": "The job and where I found the ad:", "lines": 1 },
+          { "label": "My two referees (ask them first!):", "lines": 1 }
+        ],
+        "starters": ["Profile: I am…", "Skills:", "Experience:", "Hi …, I’d like to apply for…"],
+        "lines": { "support": 12, "core": 12, "extend": 12 },
+        "check": ["contact details", "words from the ad", "experience", "referees", "spelling checked"]
+      },
+      {
+        "type": "questions",
+        "title": "Mock interview: my STAR answers",
+        "pagebreak": true,
+        "instructions": "Plan your answers, then do the interview with your teacher or a partner.",
+        "vc": ["WRS-U2O2-KK9", "WRS-U2O2-KS5"],
+        "items": [
+          { "q": "“Tell me about yourself.”", "lines": 3 },
+          { "q": "“Tell me about a time you worked in a team.” (Situation, Task, Action, Result)", "lines": 4 },
+          { "q": "“What would you do if a customer was rude to you?”", "lines": 3 },
+          { "q": "A question I’ll ask the employer:", "lines": 1, "levelUp": true }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": ["I know the steps employers use.", "I can match my resume to an ad.", "I can give STAR answers.", "I feel ready for a real interview."],
+        "questions": ["Feedback I got on my interview:", "One thing I’ll do differently next time:"]
+      },
+      { "type": "signoff" }
+    ]
+  },
+  "teacher": {
+    "overview": "Students learn the recruitment and selection process (job design, advertising, applications, shortlisting, interviews, offer), analyse a job ad, write a targeted resume and cover message, and complete a mock interview using STAR answers. The case study is McDonald’s Australia’s published application process (online application with a virtual recruiting assistant, then interviews). WRS Unit 2, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "Collect a few current local job ads suited to students (Seek, Indeed, shop windows, council sites).",
+      "Arrange mock interviewers: staff, careers adviser, local employers or older students.",
+      "Have a resume template ready for students who need it."
+    ],
+    "lessons": [
+      { "title": "Lesson 1 — The process", "minutes": 50, "steps": ["**Hook (10 min):** 50 applications, 5 interviews. What gets you through?", "**Watch (5 min):** explainer.", "**Read (15 min):** article + questions.", "**Annotate (20 min):** job ad."] },
+      { "title": "Lesson 2 — The application", "minutes": 50, "steps": ["**Case study (15 min):** applying to a big employer.", "**Find an ad (10 min).**", "**Match table (25 min):** criteria and evidence."] },
+      { "title": "Lesson 3 — Resume and message", "minutes": 50, "steps": ["**Final mission (40 min):** resume and cover message.", "**Peer check (10 min):** spelling, contact details, ad words."] },
+      { "title": "Lesson 4 — Mock interviews", "minutes": 50, "steps": ["**Plan STAR answers (15 min).**", "**Interviews (25 min).**", "**Feedback + reflect (10 min):** sign-off."] }
+    ],
+    "keyPoints": [
+      "Recruitment: job design → ad → application → shortlist → interview → checks → offer.",
+      "Ads appear on job boards, social media, company sites, agencies and by word of mouth.",
+      "Resumes promote skills with evidence and match the ad’s language.",
+      "STAR answers: Situation, Task, Action, Result.",
+      "Referees: people who know how you work, not family."
+    ],
+    "differentiation": {
+      "support": ["Resume template.", "Choose from teacher-selected ads.", "Two interview questions instead of three."],
+      "extend": ["Address formal selection criteria.", "Panel-style interview.", "Ask the employer a question and get feedback (Level Up)."]
+    },
+    "lookFors": [
+      { "vc": "WRS-U2O2-KK5", "evidence": "Describes recruitment and selection stages (questions, case study)." },
+      { "vc": "WRS-U2O2-KK6", "evidence": "Analyses a job ad and the application process (annotation, match table)." },
+      { "vc": "WRS-U2O2-KK7", "evidence": "Writes a resume that promotes relevant skills and experience (final mission)." },
+      { "vc": "WRS-U2O2-KK9", "evidence": "Prepares interview answers that communicate relevant skills (STAR page, mock interview)." },
+      { "vc": "WRS-U2O2-KS5", "evidence": "Applies knowledge in a mock application and mock interview." },
+      { "vc": "WRS-U2O2-KK8", "evidence": "Identifies evidence and artefacts to support an application (match table).", "levels": ["extend"] },
+      { "vc": "WRS-U2O2-KK1", "evidence": "Links transferable skills to employability in interview answers.", "levels": ["extend"] }
+    ],
+    "answers": "**Annotation:** 1 role and hours (check availability); 2 tasks; 3 selection criteria (use these words); 4 pay set by the award; 5 application instructions (follow exactly).\n\n**Case study:** online application, a virtual recruiting assistant (Olivia) helps search and apply, applicants with the right to work may be invited to interview, process varies by restaurant; shows application → selection → interview, with software handling the first step.",
+    "resources": [
+      { "label": "McDonald’s Australia Careers — FAQs", "url": "https://careers.mcdonalds.com.au/faqs" },
+      { "label": "Jobs and Skills Australia — Recruitment methods used by employers", "url": "https://www.jobsandskills.gov.au/data/recruitment-experiences-and-outlook-survey/recruitment-methods-used-by-employers" },
+      { "label": "Youth Central — Resumes and interviews", "url": "https://www.youthcentral.vic.gov.au/" }
+    ],
+    "realityCheck": [
+      "**Use real ads, but don’t send real applications** unless the student wants to and you’ve checked the ad is legitimate.",
+      "**Referees:** remind students to ask permission, and not to use family.",
+      "**Privacy:** resumes shouldn’t include home address, date of birth or photos.",
+      "**Overlap:** if students also do Job-Ready Kit (Units 3 & 4 Literacy), that’s a different task for a different unit. Don’t reuse this resume as evidence there."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a resume template and two interview questions.",
+      "core": "Aimed at about Years 5–6 reading: the full process, a matched resume and STAR answers.",
+      "extend": "Aimed at about Year 7 and up: selection criteria, artefacts, technology in recruitment and a question for the employer."
+    }
+  }
+}
