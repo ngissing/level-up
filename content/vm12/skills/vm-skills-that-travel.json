@@ -1,0 +1,917 @@
+{
+  "id": "vm-skills-that-travel",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "You already have skills. Maybe you train a footy team. Maybe you mind your little brother. Maybe you fix bikes. Bosses want these skills. You just need to name them and prove them.",
+      "core": "You might think you don’t have any skills yet. But if you’ve ever turned up to training on time, sorted out a fight between mates, or fixed a bike, you have. Employers want these skills. The trick is to name them in work language, and back them up with proof.",
+      "extend": "Most of what employers look for isn’t a qualification. It’s how you communicate, solve problems, manage yourself and keep learning. These skills travel with you from job to job. Learn to sort them, name them and prove them, and you can match them to the industries that need them."
+    },
+    "why": {
+      "support": "When you can name your skills, it is easier to get a job.",
+      "core": "Jobs change fast. Skills you can take from job to job keep you employable, even when the job you trained for changes.",
+      "extend": "Work is changing faster than job titles. Knowing the difference between transferable skills, technical skills and personal capabilities helps you plan, adapt and sell yourself."
+    },
+    "canDo": {
+      "support": [
+        "I can name skills that bosses want.",
+        "I can name skills for one kind of job.",
+        "I can find proof of my skills.",
+        "I can make a skills page."
+      ],
+      "core": [
+        "I can explain how work is changing.",
+        "I can sort skills into employability skills, technical skills and personal qualities.",
+        "I can collect evidence of my own skills.",
+        "I can match my skills to a group of jobs."
+      ],
+      "extend": [
+        "I can explain the changing nature of work.",
+        "I can tell the difference between employability skills, specialist skills and personal capabilities.",
+        "I can collect and evaluate evidence of my skills.",
+        "I can justify a plan to build skills for an industry group."
+      ]
+    },
+    "showIt": "Make a skills evidence page: your skills, the proof, and the kind of work they suit.",
+    "vocab": [
+      {
+        "word": "employability skills",
+        "meaning": "skills you need in almost any job",
+        "example": "Teamwork is an employability skill."
+      },
+      {
+        "word": "technical skills",
+        "meaning": "skills for one kind of job",
+        "example": "Welding is a technical skill."
+      },
+      {
+        "word": "personal capabilities",
+        "meaning": "the way you think and act",
+        "example": "A good work ethic is a personal capability."
+      },
+      {
+        "word": "transferable",
+        "meaning": "able to move from one job to another",
+        "example": "Communication is transferable."
+      },
+      {
+        "word": "evidence",
+        "meaning": "proof that you can do something",
+        "example": "My first aid certificate is evidence."
+      },
+      {
+        "word": "industry group",
+        "meaning": "a group of jobs that use similar skills",
+        "example": "Building and construction is an industry group."
+      },
+      {
+        "word": "growth mindset",
+        "meaning": "believing you can get better with practice",
+        "example": "With a growth mindset, mistakes help you learn.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "self-regulation",
+        "meaning": "staying in control of your feelings and actions",
+        "example": "Self-regulation helped me stay calm with the customer.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Skills That Travel in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Skills That Travel",
+        "sub": "The skills you take to every job.",
+        "icon": "lucide:luggage",
+        "say": "Skills that travel. The skills you take to every job."
+      },
+      {
+        "kind": "big",
+        "title": "Work keeps changing",
+        "text": "New tech. New jobs. Some jobs disappear.",
+        "icon": "lucide:refresh-cw",
+        "say": "Work keeps changing. New technology. New jobs. Some old jobs disappear.",
+        "vc": [
+          "WRS-U2O1-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Skill type",
+        "pillIcon": "lucide:luggage",
+        "title": "Employability skills",
+        "text": "Communication, teamwork, problem solving. Every job needs them.",
+        "icon": "lucide:users",
+        "say": "First, employability skills. Communication, teamwork, problem solving. Every job needs them.",
+        "vc": [
+          "WRS-U2O1-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Skill type",
+        "pillIcon": "lucide:luggage",
+        "title": "Technical skills",
+        "text": "Skills for one kind of work, like welding or coding.",
+        "icon": "lucide:wrench",
+        "say": "Second, technical skills. Skills for one kind of work, like welding, or coding, or cutting hair.",
+        "vc": [
+          "WRS-U2O1-KK5"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Skill type",
+        "pillIcon": "lucide:luggage",
+        "title": "Personal capabilities",
+        "text": "How you think and act: work ethic, growth mindset, staying calm.",
+        "icon": "lucide:brain",
+        "say": "Third, personal capabilities. How you think and act. Your work ethic. A growth mindset. Staying calm when things go wrong.",
+        "vc": [
+          "WRS-U2O1-KK6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "13",
+        "title": "other jobs you gain skills for, when you train or work in one job",
+        "sub": "Foundation for Young Australians, The New Work Mindset (2016)",
+        "say": "One study found that when you train or work in one job, you gain skills for about thirteen other jobs.",
+        "vc": [
+          "WRS-U2O1-KK2"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Prove it",
+        "text": "A certificate, a photo, a reference, a story.",
+        "icon": "lucide:file-check",
+        "say": "Don’t just say you have a skill. Prove it. A certificate, a photo of your work, a reference, or a true story.",
+        "vc": [
+          "WRS-U2O1-KS4"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Make a skills evidence page.",
+        "icon": "lucide:clipboard-check",
+        "say": "Your mission. Make a skills evidence page that proves what you can do."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Three kinds of skills",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "Work is always changing. There are new machines and new apps. Some jobs go away. New jobs start. So skills matter more than one job title.\n\nThere are **three kinds of skills**.\n\n**1. Employability skills.** You need these in almost every job:\n- talking and listening\n- teamwork\n- solving problems\n- planning\n- using technology\n- learning new things.\n\n**2. Technical skills.** These are for one kind of job. A chef can cook. A mechanic can fix engines. You learn them at TAFE or at work.\n\n**3. Personal capabilities.** This is how you think and act. Do you work hard? Do you stay calm? Do you keep trying?\n\n**Prove your skills.** Bosses want **evidence**. That could be:\n- a certificate\n- a photo of your work\n- a reference from a coach or boss\n- a true story about a time you used the skill.",
+          "core": "Work is changing fast. Technology changes how jobs are done. Some jobs disappear and new ones appear. Many people will have lots of jobs in their working life. That’s why it helps to think about **skills**, not just job titles.\n\nThere are **three kinds of skills**.\n\n**1. Employability skills** are needed in almost every job. They are:\n- communication\n- teamwork\n- problem solving\n- planning and organising\n- self-management\n- initiative and enterprise (having ideas and acting on them)\n- technology\n- learning.\n\n**2. Technical skills** (or specialist skills) are for one kind of work, or one **industry group**. Think of welding, coding, first aid or cutting hair.\n\n**3. Personal capabilities** are how you think and act. They include a **growth mindset**, a strong work ethic, staying in control of your feelings, and sorting out conflict.\n\n**Employability skills transfer.** You take them from job to job. Teamwork you learned in a café will help you on a building site.\n\n**Collect evidence.** Employers want proof. Keep certificates, photos of your work, references, awards and short stories that show a skill in action.",
+          "extend": "The nature of work is changing. Technology, automation and new industries change how jobs are done. Many people will change jobs, and even careers, several times. So it helps to think about **skills**, not just job titles.\n\n**Employability skills** are needed in almost any job. They include communication, teamwork and problem solving. They also include planning, self-management, initiative, technology and a love of learning. They are highly **transferable**.\n\n**Specialist skills** (or technical skills) belong to one job or **industry group**. Think of welding, coding, food safety or patient care. They usually come from training and work experience.\n\n**Personal capabilities** shape how you work. They include a **growth mindset**, a strong work ethic, **self-regulation** and sorting out conflict. They are hard to teach in a course. But an employer notices them fast.\n\nThe three overlap. A chef needs knife skills (specialist). She works in a busy team (employability). She stays calm under pressure (capability).\n\n**Evidence matters.** Claims are cheap. Strong evidence is specific and can be checked. It might be a certificate, a photo of your work, a reference or an award. It might be a short story told with the STAR method: Situation, Task, Action, Result."
+        },
+        "vc": [
+          "WRS-U2O1-KK1",
+          "WRS-U2O1-KK4",
+          "WRS-U2O1-KK5",
+          "WRS-U2O1-KK6",
+          "WRS-U2O1-KK7",
+          "WRS-U2O1-KS1"
+        ],
+        "vcNote": "The changing nature of work; employability skills, specialist skills and personal capabilities, and how they differ."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Seven job clusters",
+        "icon": "lucide:boxes",
+        "body": {
+          "support": "The **Foundation for Young Australians** helps young people get ready for work.\n\nIn 2016, it studied **2.7 million** job ads. It looked at the skills each job asked for.\n\nIt found that jobs come in groups. Jobs in the same group use the same kinds of skills. It found **7 groups**. It called them **job clusters**.\n\nIt also found this: when you train or work in one job, you get skills for about **13 other jobs**.\n\nSo don’t just pick one job. Build skills for a whole group of jobs.",
+          "core": "The **Foundation for Young Australians** (FYA) is a group that helps young people prepare for work. In 2016, it studied **2.7 million** job ads to see which skills employers asked for.\n\nIt found that jobs fall into **seven clusters**. Jobs in the same cluster need similar skills. Here they are.\n- **Generators** (sales, hospitality, service).\n- **Artisans** (trades and making things).\n- **Carers** (health and community).\n- **Coordinators** (admin and organising).\n- **Designers** (engineering, design, building).\n- **Informers** (teaching, advice, information).\n- **Technologists** (IT and tech).\n\nIts big finding: when you train or work in one job, you gain skills for about **13 other jobs**.\n\nFYA’s advice was to build a set of skills and experience for a **cluster**, not just one job.",
+          "extend": "In 2016, the **Foundation for Young Australians** (FYA) published *The New Work Mindset*. It used data from **2.7 million** online job ads to map the skills employers asked for.\n\nIt grouped jobs into **seven clusters** with shared skills: the Generators, Artisans, Carers, Coordinators, Designers, Informers and Technologists.\n\nThe key finding: when a person trains or works in one job, they gain skills for about **13 other jobs**. FYA argued that young people should build a portfolio of skills and experience within a cluster. This keeps their options open as jobs change.\n\nThe report also warned that not all clusters had equally strong futures.\n\nThe data is now several years old. But its main idea, that skills transfer, is the reason employers keep asking about teamwork, communication and problem solving."
+        },
+        "source": {
+          "name": "Foundation for Young Australians — The New Work Mindset (2016), via VOCEDplus",
+          "url": "https://www.voced.edu.au/content/ngv:74570"
+        },
+        "think": {
+          "support": [
+            "How many job ads did FYA study?",
+            "What is a job cluster?"
+          ],
+          "core": [
+            "Which cluster interests you most? Why?",
+            "What does “skills for 13 other jobs” mean for you?",
+            "Why build skills for a cluster, not one job?"
+          ],
+          "extend": [
+            "Why might some clusters have weaker futures?",
+            "How does this report link to the changing nature of work?",
+            "The data is from 2016. How would you check if it still holds?"
+          ]
+        },
+        "vc": [
+          "WRS-U2O1-KK1",
+          "WRS-U2O1-KK2",
+          "WRS-U2O1-KS2"
+        ],
+        "vcNote": "Real research on the difference between occupations and broad skill groups, and the changing nature of work."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Turn a skill into evidence",
+      "vc": [
+        "WRS-U2O1-KS4"
+      ],
+      "steps": [
+        {
+          "title": "Name it",
+          "text": "Use work words: “teamwork”, not “I’m nice”.",
+          "icon": "lucide:tag"
+        },
+        {
+          "title": "Show when",
+          "text": "A real time you used it.",
+          "icon": "lucide:calendar-check"
+        },
+        {
+          "title": "Prove it",
+          "text": "A photo, certificate or reference.",
+          "icon": "lucide:file-check"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Anatomy of a skills evidence card",
+      "docTitle": "SKILLS EVIDENCE CARD (EXAMPLE)",
+      "vc": [
+        "WRS-U2O1-KK7",
+        "WRS-U2O1-KS4"
+      ],
+      "vcNote": "Collecting evidence of skills and capabilities for an industry group.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Skill",
+          "value": "Teamwork",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Type",
+          "value": "Employability skill"
+        },
+        {
+          "n": 3,
+          "label": "When I used it",
+          "value": "Ran the canteen BBQ with three others at the school sports day."
+        },
+        {
+          "n": 4,
+          "label": "Evidence",
+          "value": "Photo of our stall + a note from the sports coordinator."
+        },
+        {
+          "n": 5,
+          "label": "Useful for",
+          "value": "Hospitality, retail, events (the Generators cluster)."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Work word",
+          "note": "Named the way employers say it."
+        },
+        {
+          "n": 2,
+          "label": "Type",
+          "note": "Employability, technical or personal."
+        },
+        {
+          "n": 3,
+          "label": "Real example",
+          "note": "Who, what, where."
+        },
+        {
+          "n": 4,
+          "label": "Proof",
+          "note": "Something you can show."
+        },
+        {
+          "n": 5,
+          "label": "Match",
+          "note": "Links to an industry group."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is an **employability skill**?",
+        "options": [
+          "Teamwork",
+          "Welding",
+          "Coding in Python",
+          "Driving a forklift"
+        ],
+        "answer": 0,
+        "explain": "Teamwork is needed in almost every job.",
+        "vc": [
+          "WRS-U2O1-KK4"
+        ]
+      },
+      {
+        "q": "Which is a **technical skill**?",
+        "options": [
+          "Cutting hair",
+          "Communication",
+          "Being on time",
+          "Problem solving"
+        ],
+        "answer": 0,
+        "explain": "Technical skills belong to one kind of work.",
+        "vc": [
+          "WRS-U2O1-KK5"
+        ]
+      },
+      {
+        "q": "A **growth mindset** means…",
+        "options": [
+          "Believing you can get better with practice",
+          "Wanting a big pay rise",
+          "Growing plants",
+          "Never making mistakes"
+        ],
+        "answer": 0,
+        "explain": "It’s a personal capability employers value.",
+        "vc": [
+          "WRS-U2O1-KK6"
+        ]
+      },
+      {
+        "q": "Which is the **best evidence** of a skill?",
+        "options": [
+          "A photo of work you made, with a note from your boss",
+          "Saying “trust me”",
+          "A selfie",
+          "Your favourite song"
+        ],
+        "answer": 0,
+        "explain": "Good evidence is specific and can be checked.",
+        "vc": [
+          "WRS-U2O1-KS4"
+        ]
+      },
+      {
+        "q": "The FYA study found that training in one job gives you skills for about…",
+        "options": [
+          "13 other jobs",
+          "1 other job",
+          "No other jobs",
+          "1,000 other jobs"
+        ],
+        "answer": 0,
+        "explain": "Skills transfer across a cluster of jobs.",
+        "vc": [
+          "WRS-U2O1-KK2"
+        ]
+      },
+      {
+        "q": "Why think about **skills** and not just one job title?",
+        "options": [
+          "Jobs change, but skills go with you",
+          "Job titles are illegal",
+          "Skills never change",
+          "Employers don’t care about skills"
+        ],
+        "answer": 0,
+        "explain": "The nature of work keeps changing.",
+        "vc": [
+          "WRS-U2O1-KK1"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make a skills page. Name 3 skills you have. Say when you used each one. Add proof, like a photo. Say what kind of work they suit.",
+      "core": "Make a skills evidence page. Show at least two employability skills, one technical skill and one personal capability, each with a real example and evidence. Say which industry group they suit.",
+      "extend": "Create a skills evidence page that distinguishes employability skills, specialist skills and personal capabilities, each with specific evidence. Match them to an industry group and justify one strategy to build the skills you’re missing."
+    },
+    "checklist": [
+      "I named my skills in work words",
+      "I included all three kinds of skills",
+      "Each skill has a real example",
+      "Each skill has evidence I can show",
+      "I said which kind of work they suit"
+    ],
+    "levelUp": "Look up one job in your industry group on yourcareer.gov.au. Which skill does it need that you don’t have yet? How will you get it?",
+    "vc": [
+      "WRS-U2O1-KK4",
+      "WRS-U2O1-KK5",
+      "WRS-U2O1-KK6",
+      "WRS-U2O1-KK7",
+      "WRS-U2O1-KS1",
+      "WRS-U2O1-KS3",
+      "WRS-U2O1-KS4"
+    ],
+    "model": {
+      "kind": "Example skills evidence page",
+      "text": "**MY SKILLS**\nName: Jordan. Aiming for: health and community jobs.\n\n**Communication.** Type: employability. I read to kids at the library on Saturdays. Proof: a volunteer certificate.\n\n**Problem solving.** Type: employability. Our netball team had no coach. I set up a roster of parents. Proof: the roster, and a text from a parent.\n\n**First aid.** Type: technical. I did a first aid course. Proof: my certificate.\n\n**Staying calm.** Type: personal. I look after my nan when Mum works late. Proof: a reference from my aunty.\n\n**Next step:** get my Working with Children Check.",
+      "why": [
+        "Every skill is named in work words and labelled with its type.",
+        "Each example is real and specific: who, what, where.",
+        "The evidence is something Jordan can actually show an employer."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Kinds of skills",
+        "start": "Skills listed, not sorted.",
+        "good": "All three kinds, named correctly.",
+        "great": "Explains the difference between them."
+      },
+      {
+        "skill": "Evidence",
+        "start": "Claims with no proof.",
+        "good": "A real example and evidence for each.",
+        "great": "Specific, checkable evidence."
+      },
+      {
+        "skill": "Industry match",
+        "start": "No link to work.",
+        "good": "Matched to an industry group.",
+        "great": "A justified plan for missing skills."
+      }
+    ],
+    "choices": {
+      "prompt": "Which kind of work will you match your skills to?",
+      "options": [
+        "Trades and making things",
+        "Health, care and community",
+        "Sales, hospitality and service",
+        "Tech, design or creative work"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Three kinds of skills",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Why are skills more important than ever? Give one reason.",
+            "lines": 2,
+            "vc": [
+              "WRS-U2O1-KK1"
+            ]
+          },
+          {
+            "q": "Name **four** employability skills.",
+            "lines": 2,
+            "vc": [
+              "WRS-U2O1-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "What is a technical skill? Give an example.",
+              "core": "What is the difference between a technical skill and a personal capability? Give an example of each.",
+              "extend": "Explain the difference between employability skills, specialist skills and personal capabilities, using one job as an example."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U2O1-KK5",
+              "WRS-U2O1-KK6",
+              "WRS-U2O1-KK7"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Sort the skills",
+        "pagebreak": true,
+        "choices": [
+          "Employability",
+          "Technical",
+          "Personal"
+        ],
+        "reasonLabel": "A job that needs it",
+        "instructions": "Is each one an employability skill, a technical skill or a personal capability? Then name a job that needs it.",
+        "vc": [
+          "WRS-U2O1-KK7",
+          "WRS-U2O1-KS1"
+        ],
+        "cards": [
+          {
+            "from": "Skill",
+            "text": "Explaining a problem clearly to a customer.",
+            "answer": "Employability",
+            "flags": "Communication: any job."
+          },
+          {
+            "from": "Skill",
+            "text": "Reading a building plan.",
+            "answer": "Technical",
+            "flags": "Carpenter, builder."
+          },
+          {
+            "from": "Skill",
+            "text": "Keeping going after a bad day.",
+            "answer": "Personal",
+            "flags": "Resilience: any job."
+          },
+          {
+            "from": "Skill",
+            "text": "Making a coffee to the café’s standard.",
+            "answer": "Technical",
+            "flags": "Barista."
+          },
+          {
+            "from": "Skill",
+            "text": "Working out a roster that suits everyone.",
+            "answer": "Employability",
+            "flags": "Planning and organising."
+          },
+          {
+            "from": "Skill",
+            "text": "Staying calm when a customer yells.",
+            "answer": "Personal",
+            "flags": "Self-regulation.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Anatomy of a skills evidence card",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it help?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the card. Use the word bank. Say what it does.",
+          "core": "Each number marks a feature. Say what it is, and why it helps convince an employer."
+        },
+        "wordBank": {
+          "support": [
+            "the skill",
+            "the type",
+            "a real example",
+            "proof",
+            "kind of work"
+          ]
+        }
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: seven job clusters",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What did the Foundation for Young Australians study?",
+            "lines": 2,
+            "vc": [
+              "WRS-U2O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "What is a job cluster?",
+              "core": "Which cluster interests you most? Name two jobs in it."
+            },
+            "lines": 2,
+            "vc": [
+              "WRS-U2O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "Why build skills for a group of jobs, not just one?",
+              "core": "Why did FYA say to build skills for a cluster, not one job?",
+              "extend": "How does FYA’s advice respond to the changing nature of work? Is it still good advice? Why?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U2O1-KK1",
+              "WRS-U2O1-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My skills evidence",
+        "pagebreak": true,
+        "instructions": "Fill in your skills. Row 1 is an example. Take photos of your evidence to upload.",
+        "vc": [
+          "WRS-U2O1-KS4"
+        ],
+        "columns": [
+          "Skill (work words)",
+          "Type",
+          "When I used it",
+          "Evidence"
+        ],
+        "rows": [
+          [
+            "Teamwork",
+            "Employability",
+            "Ran the BBQ at sports day",
+            "Photo + coordinator’s note"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my skills evidence page",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U2O1-KK7",
+          "WRS-U2O1-KS3",
+          "WRS-U2O1-KS4"
+        ],
+        "vcNote": "Collecting evidence of personal skills and capabilities and relating them to an industry group.",
+        "prompt": {
+          "support": "Make your skills page. Name **3 skills**. Say **when** you used each one. Say what **proof** you have. Say what **kind of work** they suit.",
+          "core": "Make your skills evidence page. Include two employability skills, one technical skill and one personal capability, each with a real example and evidence. Finish with the industry group they suit and one next step.",
+          "extend": "Create your skills evidence page. Sort your skills into the three kinds, give specific evidence for each, match them to an industry group, and justify a strategy to build a skill you’re missing."
+        },
+        "plan": [
+          {
+            "label": "Industry group I’m aiming for:",
+            "lines": 1
+          },
+          {
+            "label": "A skill I still need:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "MY SKILLS:",
+          "(employability):",
+          "(technical):",
+          "(personal):",
+          "Next step:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "work words",
+          "three kinds",
+          "real examples",
+          "evidence",
+          "industry match"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: the missing skill",
+        "pagebreak": true,
+        "instructions": "Look up one job in your industry group on yourcareer.gov.au.",
+        "items": [
+          {
+            "q": "A skill this job needs that I don’t have yet:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U2O1-KK5"
+            ]
+          },
+          {
+            "q": "How I will get it, and why that’s the best way:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "WRS-U2O1-KS3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can name my skills in work words.",
+          "I know the three kinds of skills.",
+          "I have evidence of my skills.",
+          "I know what kind of work suits me."
+        ],
+        "questions": [
+          "A skill I didn’t know I had:",
+          "Evidence I want to collect next:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students explore the changing nature of work, distinguish employability skills, specialist/technical skills and personal capabilities, and collect evidence of their own skills. The case study is the Foundation for Young Australians’ *The New Work Mindset* (2016), which analysed 2.7 million job ads and grouped jobs into seven clusters with transferable skills. Students produce a skills evidence page matched to an industry group, uploading photos of their evidence. WRS Unit 2, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "Ask students to bring (or photograph) any certificates, awards, references or photos of things they’ve made.",
+      "Bookmark yourcareer.gov.au for the Level Up challenge.",
+      "Have examples of real job ads that list employability skills."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Three kinds of skills",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** list everything you did last weekend. Which were skills?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** sort the skills."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Clusters and evidence",
+        "minutes": 50,
+        "steps": [
+          "**Case study (15 min):** seven job clusters.",
+          "**Annotate (10 min):** skills evidence card.",
+          "**Collect (25 min):** fill the evidence table; photograph evidence."
+        ]
+      },
+      {
+        "title": "Lesson 3 — The evidence page",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min).**",
+          "**Level Up (10 min):** the missing skill.",
+          "**Check & reflect (10 min):** quick check, reflection, sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Work is changing: skills last longer than job titles.",
+      "Employability skills: communication, teamwork, problem solving, planning and organising, self-management, initiative and enterprise, technology, learning.",
+      "Technical/specialist skills belong to an occupation or industry group.",
+      "Personal capabilities: growth mindset, work ethic, self-regulation, conflict resolution.",
+      "Evidence should be specific and checkable."
+    ],
+    "differentiation": {
+      "support": [
+        "Word bank for the annotation.",
+        "Help students find evidence from sport, family, gaming or part-time work.",
+        "Three skills instead of four."
+      ],
+      "extend": [
+        "Use STAR (Situation, Task, Action, Result) for each example.",
+        "Evaluate the 2016 data against current sources.",
+        "Justify a skill-building strategy (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U2O1-KK1",
+        "evidence": "Explains how work is changing (questions, case study)."
+      },
+      {
+        "vc": "WRS-U2O1-KK2",
+        "evidence": "Distinguishes specific occupations from broad skill groups or clusters (case study)."
+      },
+      {
+        "vc": "WRS-U2O1-KK4",
+        "evidence": "Names employability skills accurately (questions, sort, evidence page)."
+      },
+      {
+        "vc": "WRS-U2O1-KK5",
+        "evidence": "Identifies technical skills for a specific industry (sort, evidence page)."
+      },
+      {
+        "vc": "WRS-U2O1-KK6",
+        "evidence": "Identifies personal capabilities (sort, evidence page)."
+      },
+      {
+        "vc": "WRS-U2O1-KS1",
+        "evidence": "Explains key ideas about personal skills and capabilities (sort, questions)."
+      },
+      {
+        "vc": "WRS-U2O1-KS4",
+        "evidence": "Collects evidence and artefacts of skills (evidence table, uploads)."
+      },
+      {
+        "vc": "WRS-U2O1-KK7",
+        "evidence": "Explains the distinction between the three kinds of skills.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U2O1-KS3",
+        "evidence": "Proposes and justifies a strategy to build skills for an industry group (Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** explaining to a customer — employability (communication); reading a building plan — technical; keeping going — personal (resilience); barista coffee — technical; roster — employability (planning and organising); staying calm — personal (self-regulation).\n\n**Annotation:** 1 skill named in employer language; 2 type of skill; 3 specific example; 4 checkable evidence; 5 link to an industry group/cluster.\n\n**Case study:** FYA analysed 2.7 million job ads (2016); found seven clusters of jobs with shared skills; training/working in one job gives skills for about 13 others; advice: build a portfolio of skills for a cluster.",
+    "resources": [
+      {
+        "label": "VOCEDplus — The New Work Mindset (FYA, 2016)",
+        "url": "https://www.voced.edu.au/content/ngv:74570"
+      },
+      {
+        "label": "Your Career — explore occupations",
+        "url": "https://www.yourcareer.gov.au/"
+      }
+    ],
+    "realityCheck": [
+      "**“I don’t have any skills.”** Expect this. Mine sport, family responsibilities, gaming, caring, part-time work and hobbies for real examples.",
+      "**Evidence can be informal.** A text from a coach or a photo of something they built counts; it doesn’t have to be a certificate.",
+      "**The FYA data is from 2016.** Present it as research with a date, and invite students to check current job ads.",
+      "**Links forward:** students who finish this can reuse their evidence in Land the Job, but the final task here is its own WRS Unit 2 task."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, three skills, a word bank and an evidence table.",
+      "core": "Aimed at about Years 5–6 reading: three kinds of skills, the seven clusters and an evidence page.",
+      "extend": "Aimed at about Year 7 and up: STAR examples, evaluating dated research and a justified skill-building plan."
+    }
+  }
+}

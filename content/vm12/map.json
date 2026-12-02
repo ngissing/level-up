@@ -63,6 +63,24 @@
       "units": "Unit 2 · Outcome 2"
     },
     {
+      "id": "vm12-future",
+      "color": "#E8806F",
+      "name": "Future Work",
+      "icon": "lucide:compass",
+      "ink": "#2B0700",
+      "pitch": "Where the jobs are heading, what you’re good at, and how to get from here to there.",
+      "units": "Work Related Skills · Units 1 & 2"
+    },
+    {
+      "id": "vm12-community",
+      "color": "#F49AC1",
+      "name": "You & Community",
+      "icon": "lucide:heart-handshake",
+      "ink": "#3D0A22",
+      "pitch": "Know yourself, look after your health, and find your place in the community.",
+      "units": "Personal Development Skills · Units 1 & 2"
+    },
+    {
       "id": "vm12-capstone",
       "name": "Capstones",
       "icon": "lucide:trophy",
@@ -660,6 +678,244 @@
       "badge": {
         "name": "Voice Heard",
         "icon": "lucide:megaphone"
+      }
+    },
+    {
+      "id": "vm-jobs-on-the-rise",
+      "zone": "vm12-future",
+      "tier": 1,
+      "status": "ready",
+      "title": "Jobs on the Rise",
+      "tagline": "Where the work will be in ten years.",
+      "icon": "lucide:trending-up",
+      "realLife": "Use real job data to spot growth areas and plan for work that will be there.",
+      "literacy": "Sources of employment information; labour market trends; analysing data.",
+      "vc": {
+        "core": [
+          "WRS-U1O1-KK1",
+          "WRS-U1O1-KK2",
+          "WRS-U1O1-KK3",
+          "WRS-U1O1-KS1",
+          "WRS-U1O1-KS2"
+        ],
+        "extend": [
+          "WRS-U1O1-KK4",
+          "WRS-U1O1-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Trend Spotter",
+        "icon": "lucide:chart-line"
+      }
+    },
+    {
+      "id": "vm-skills-that-travel",
+      "zone": "vm12-future",
+      "tier": 1,
+      "status": "ready",
+      "title": "Skills That Travel",
+      "tagline": "The skills you take to every job.",
+      "icon": "lucide:luggage",
+      "realLife": "Name your skills and show the evidence, so you can talk about them with an employer.",
+      "literacy": "Employability skills, technical skills and personal capabilities.",
+      "vc": {
+        "core": [
+          "WRS-U2O1-KK1",
+          "WRS-U2O1-KK2",
+          "WRS-U2O1-KK4",
+          "WRS-U2O1-KK5",
+          "WRS-U2O1-KK6",
+          "WRS-U2O1-KS1",
+          "WRS-U2O1-KS4"
+        ],
+        "extend": [
+          "WRS-U2O1-KK7",
+          "WRS-U2O1-KS2",
+          "WRS-U2O1-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Skill Spotter",
+        "icon": "lucide:backpack"
+      }
+    },
+    {
+      "id": "vm-map-your-pathway",
+      "zone": "vm12-future",
+      "tier": 2,
+      "status": "ready",
+      "title": "Map Your Pathway",
+      "tagline": "From school to the job you want.",
+      "icon": "lucide:route",
+      "realLife": "Set a career goal and compare the training pathways that lead to it.",
+      "literacy": "Career and education goals; researching and presenting pathways.",
+      "vc": {
+        "core": [
+          "WRS-U1O2-KK1",
+          "WRS-U1O2-KK2",
+          "WRS-U1O2-KK3",
+          "WRS-U1O2-KK4",
+          "WRS-U1O2-KS1",
+          "WRS-U1O2-KS3"
+        ],
+        "extend": [
+          "WRS-U1O2-KK5",
+          "WRS-U1O2-KK6",
+          "WRS-U1O2-KS2",
+          "WRS-U1O2-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Pathfinder",
+        "icon": "lucide:signpost"
+      }
+    },
+    {
+      "id": "vm-land-the-job",
+      "zone": "vm12-future",
+      "tier": 3,
+      "status": "ready",
+      "title": "Land the Job",
+      "tagline": "Ads, applications and interviews.",
+      "icon": "lucide:handshake",
+      "realLife": "Get through a real recruitment process: read the ad, apply and interview.",
+      "literacy": "Recruitment and selection; resumes; interview preparation.",
+      "vc": {
+        "core": [
+          "WRS-U2O2-KK5",
+          "WRS-U2O2-KK6",
+          "WRS-U2O2-KK7",
+          "WRS-U2O2-KK9",
+          "WRS-U2O2-KS5"
+        ],
+        "extend": [
+          "WRS-U2O2-KK1",
+          "WRS-U2O2-KK8",
+          "WRS-U2O2-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Interview Ready",
+        "icon": "lucide:badge-check"
+      }
+    },
+    {
+      "id": "vm-who-am-i",
+      "zone": "vm12-community",
+      "tier": 1,
+      "status": "ready",
+      "title": "Who Am I?",
+      "tagline": "Your identity, your emotions, your call.",
+      "icon": "lucide:fingerprint",
+      "realLife": "Understand what makes you you, and handle your emotions at school, work and home.",
+      "literacy": "Personal identity and the five elements of emotional intelligence.",
+      "vc": {
+        "core": [
+          "PDS-U1O1-KK1",
+          "PDS-U1O1-KK2",
+          "PDS-U1O1-KK3",
+          "PDS-U1O1-KK4",
+          "PDS-U1O1-KS1",
+          "PDS-U1O1-KS2"
+        ],
+        "extend": [
+          "PDS-U1O1-KK5",
+          "PDS-U1O1-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Self Aware",
+        "icon": "lucide:sparkles"
+      }
+    },
+    {
+      "id": "vm-screens-and-health",
+      "zone": "vm12-community",
+      "tier": 1,
+      "status": "ready",
+      "title": "Screens & Health",
+      "tagline": "What tech does to your body and mind.",
+      "icon": "lucide:smartphone",
+      "realLife": "Weigh up the good and bad of technology for health, and run a health message that works.",
+      "literacy": "Impact of technology on health; reliable health information; health promotion.",
+      "vc": {
+        "core": [
+          "PDS-U1O3-KK1",
+          "PDS-U1O3-KK2",
+          "PDS-U1O3-KK3",
+          "PDS-U1O3-KK4",
+          "PDS-U1O3-KS2",
+          "PDS-U1O3-KS4"
+        ],
+        "extend": [
+          "PDS-U1O3-KK5",
+          "PDS-U1O3-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Health Promoter",
+        "icon": "lucide:heart-pulse"
+      }
+    },
+    {
+      "id": "vm-where-you-belong",
+      "zone": "vm12-community",
+      "tier": 2,
+      "status": "ready",
+      "title": "Where You Belong",
+      "tagline": "Communities, citizens and getting involved.",
+      "icon": "lucide:map-pinned",
+      "realLife": "Understand the communities you belong to, and get more people involved in one.",
+      "literacy": "Community and citizenship; groups in the community; promoting participation.",
+      "vc": {
+        "core": [
+          "PDS-U2O1-KK1",
+          "PDS-U2O1-KK2",
+          "PDS-U2O1-KK3",
+          "PDS-U2O1-KK4",
+          "PDS-U2O1-KK6",
+          "PDS-U2O1-KS1",
+          "PDS-U2O1-KS3"
+        ],
+        "extend": [
+          "PDS-U2O1-KK5",
+          "PDS-U2O1-KK7",
+          "PDS-U2O1-KS2"
+        ]
+      },
+      "badge": {
+        "name": "Local",
+        "icon": "lucide:house"
+      }
+    },
+    {
+      "id": "vm-bring-people-together",
+      "zone": "vm12-community",
+      "tier": 3,
+      "status": "ready",
+      "title": "Bring People Together",
+      "tagline": "When a community pulls together.",
+      "icon": "lucide:users-round",
+      "realLife": "See an issue from different sides, and find ways to bring people together on it.",
+      "literacy": "Community challenges; differing perspectives; diversity, inclusion and cohesion.",
+      "vc": {
+        "core": [
+          "PDS-U2O2-KK1",
+          "PDS-U2O2-KK2",
+          "PDS-U2O2-KK3",
+          "PDS-U2O2-KK4",
+          "PDS-U2O2-KK5",
+          "PDS-U2O2-KS2",
+          "PDS-U2O2-KS3"
+        ],
+        "extend": [
+          "PDS-U2O2-KS1",
+          "PDS-U2O2-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Bridge Builder",
+        "icon": "lucide:waypoints"
       }
     },
     {

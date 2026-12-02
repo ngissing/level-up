@@ -4,6 +4,7 @@ import { listFor as uploadsFor } from '../uploads.js';
 import { page, sticker, vcChip, empty, initials, levelTag } from './layout.js';
 import { LEVELS, LEVEL_IDS, levelInfo } from '../levels.js';
 import { content, skillList, getSkill, skillState, doneSet, coverage, STEPS, courseFor, vcFor, evidenceFor } from '../content.js';
+import { catalogue as projectCatalogue } from '../projects.js';
 import { PROGRAMS, PROGRAM_IDS, familyOf } from '../programs.js';
 import { curriculumGrid } from './student.js';
 import { diagram } from './diagrams.js';
@@ -44,7 +45,7 @@ function workBlock(userId, skillId, { empty = '', compact = false } = {}) {
   return html`<div class="up-teacher ${compact ? 'compact' : ''}">${compact ? '' : html`<h4>${icon('lucide:paperclip')} Their work (${list.length})</h4>`}${uploadList(list)}</div>`;
 }
 
-export function dashboardPage(req, { students, queue, classes, classId, progressByUser, weekCount, program = 'f10', counts }) {
+export function dashboardPage(req, { students, queue, classes, classId, progressByUser, weekCount, program = 'f10', counts, projectWaiting = 0 }) {
   const skills = skillList(program);
   const body = html`<section class="page-head row">
     <div><p class="eyebrow">Teacher dashboard</p><h1>G’day, ${req.user.name.split(' ')[0]}</h1></div>
@@ -57,6 +58,7 @@ export function dashboardPage(req, { students, queue, classes, classId, progress
     <div class="tile hot">${icon('lucide:hourglass')}<b>${queue.length}</b><span>waiting for sign-off</span></div>
     <div class="tile">${icon('lucide:circle-check-big')}<b>${weekCount}</b><span>skills finished this week</span></div>
     <div class="tile">${icon('lucide:library')}<b>${skills.filter((s) => s.ready).length}/${skills.length}</b><span>mini courses built</span></div>
+    ${projectWaiting ? html`<a class="tile hot" href="/teacher/projects">${icon('lucide:map-pin')}<b>${projectWaiting}</b><span>project stage${projectWaiting === 1 ? '' : 's'} to sign off</span></a>` : ''}
   </div>
 
   <h2 class="section-title">${icon('lucide:inbox')} Sign-off queue</h2>
@@ -123,7 +125,7 @@ export function studentDetailPage(req, { student, progress, badges, warmups = nu
   </section>
 
   <h2 class="section-title">${icon('lucide:graduation-cap')} ${PROGRAMS[program].name} evidence</h2>
-  ${curriculumGrid(coverage(progress, student.reading_level, program), { program })}
+  ${curriculumGrid(coverage(progress, student.reading_level, program, student.id), { program })}
 
   <h2 class="section-title">${icon('lucide:list')} Skills</h2>
   <table class="table">
@@ -190,7 +192,7 @@ export function skillsIndexPage(req, program = 'f10') {
 const printButtons = (skill, answers = false) => html`${LEVEL_IDS.map((l) => html`<a class="btn btn-sm ${answers ? 'btn-ghost' : 'btn-ink'}" href="/workbook/${skill.id}?level=${l}${answers ? '&answers=1' : ''}" target="_blank" title="${levelInfo(l, skill.program).years}">${icon(answers ? 'lucide:key-round' : 'lucide:printer')} ${LEVELS[l].symbol} ${LEVELS[l].label}</a>`)}`;
 
 // Where a curriculum item sits: "Level 5 · Literacy › …" (F–10) or "Unit 1 · Outcome 1 · Key skill — …" (VM).
-const vcWhere = (e) => (e.level != null ? `Level ${e.level} · ${e.strand} › ${e.substrand}` : `${e.strand} · ${e.kind} — ${e.substrand}`);
+const vcWhere = (e) => (e.level != null ? `Level ${e.level} · ${e.strand} › ${e.substrand}` : `${e.study && e.study !== 'lit' ? `${e.studyName} · ` : ''}${e.strand} · ${e.kind} — ${e.substrand}`);
 
 // The final task: model answer, rubric, student choice and the solo option (core version).
 function goodSection(skill) {
@@ -236,8 +238,8 @@ export function teacherGuidePage(req, skill) {
       <h3>Literacy focus</h3><p>${skill.literacy}</p></section>
 
     <section class="panel"><h2>${icon('lucide:graduation-cap')} Curriculum links & what to look for</h2>
-      <p class="small muted">Official text: ${c.curriculum.source} <a href="${c.curriculum.url}" target="_blank" rel="noopener">Source</a>, copied ${c.curriculum.retrieved}.</p>
-      <table class="table"><thead><tr><th>${PROGRAMS[skill.program].name}</th><th>Evidence to look for</th></tr></thead><tbody>
+      ${c.studies.filter((st) => lookFors.some((l) => c.vc[l.vc]?.study === st.id) || st === c.studies[0] && !lookFors.length).map((st) => html`<p class="small muted">Official text: ${st.curriculum.source} <a href="${st.curriculum.url}" target="_blank" rel="noopener">Source</a>, copied ${st.curriculum.retrieved}.</p>`)}
+      <table class="table"><thead><tr><th>Curriculum</th><th>Evidence to look for</th></tr></thead><tbody>
       ${lookFors.map((l) => { const e = c.vc[l.vc]; return html`<tr><td><b>${e.code}</b> <span class="muted small">${vcWhere(e)}</span><p class="small cd-text">${e.text}</p></td><td>${l.levels ? html`${l.levels.map((x) => levelTag(x, { program: skill.program }))} ` : html`<span class="lvl-chip">${icon('lucide:star')} Level Up</span> `}${l.evidence}</td></tr>`; })}
       </tbody></table>
       ${achievementLinks(skill, c)}</section>
@@ -284,10 +286,10 @@ const goalList = (c, o) => (o.statement.endsWith(':')
 function achievementLinks(skill, c) {
   const codes = new Set([...(skill.vc.support || []), ...skill.vc.core, ...skill.vc.extend]);
   if (c.curriculum.kind === 'study-design') {
-    const outs = c.curriculum.outcomes.filter((o) => [...codes].some((id) => c.vc[id]?.focus === o.id));
+    const outs = c.studies.flatMap((st) => st.curriculum.outcomes.filter((o) => [...codes].some((id) => c.vc[id]?.focus === o.id)).map((o) => ({ ...o, st })));
     const P = PROGRAMS[skill.program];
     return html`<details class="ach" open><summary>${icon('lucide:target')} ${P.part}s this skill gives evidence for</summary>
-      <ul>${outs.map((o) => html`<li><b>Unit ${o.unit}, ${P.part} ${o.outcome} — ${o.title}:</b> ${o.statement}${goalList(c, o)}</li>`)}</ul>
+      <ul>${outs.map((o) => html`<li><b>${c.studies.length > 1 ? `${o.st.name}, ` : ''}Unit ${o.unit}, ${P.part} ${o.outcome} — ${o.title}:</b> ${o.statement}${o.st === c.studies[0] ? goalList(c, o) : ''}</li>`)}</ul>
       <p class="small muted">Satisfactory completion is a school judgement against the whole ${P.part.toLowerCase()}; this skill is one piece of evidence towards it.</p>
     </details>`;
   }
@@ -314,7 +316,7 @@ function meter(n, total) {
 }
 
 function chips(links) {
-  return html`<div class="cm-chips">${links.map(({ s, kind }) => html`<a class="chip-skill chip-${kind}" href="/teacher/skill/${s.id}" style="--zone:${s.zoneObj.color};--zone-ink:${s.zoneObj.ink}" title="${kind === 'ext' ? 'Level Up work' : kind === 'sup' ? 'Foundation readers' : 'Every student'}">${icon(s.icon)} ${s.title}${kind === 'ext' ? ' ★' : ''}${kind === 'sup' ? ` ${LEVELS.support.symbol}` : ''}</a>`)}</div>`;
+  return html`<div class="cm-chips">${links.map(({ s, kind }) => html`<a class="chip-skill chip-${kind}" href="${s.href || `/teacher/skill/${s.id}`}" style="--zone:${s.zoneObj.color};--zone-ink:${s.zoneObj.ink}" title="${kind === 'ext' ? 'Level Up work' : kind === 'sup' ? 'Foundation readers' : 'Every student'}">${icon(s.icon)} ${s.title}${kind === 'ext' ? ' ★' : ''}${kind === 'sup' ? ` ${LEVELS.support.symbol}` : ''}</a>`)}</div>`;
 }
 
 function cmItem(e, links, label, title = '', program = 'f10') {
@@ -367,19 +369,21 @@ export function whereContent(c, id) {
 }
 
 export function wherePage(req, c, id) {
-  const body = html`<p class="eyebrow"><a href="/teacher/curriculum?program=${c.program}">${icon('lucide:arrow-left')} Curriculum map</a></p>
+  const body = html`<p class="eyebrow"><a href="/teacher/curriculum?program=${c.program}${c.vc[id]?.study && c.vc[id].study !== c.studies[0].id ? `&study=${c.vc[id].study}` : ''}#${c.vc[id]?.focus || ''}">${icon('lucide:arrow-left')} Curriculum map</a></p>
     <section class="panel where-panel">${whereContent(c, id)}</section>`;
   return page(req, { title: 'Where it’s taught', body, active: '/teacher/curriculum', program: c.program });
 }
 
-function cmapHeader(c, { linked, total, noun, legend, jump }) {
+function cmapHeader(c, { linked, total, noun, legend, jump, study = c.studies[0] }) {
+  const cur = study.curriculum;
   return html`${programSwitch(c.program, '/teacher/curriculum')}
+  ${c.studies.length > 1 ? html`<nav class="pills study-tabs" aria-label="Study design">${c.studies.map((st) => html`<a href="/teacher/curriculum?program=${c.program}&study=${st.id}" class="${st === study ? 'on' : ''}">${st.name}</a>`)}</nav>` : ''}
   <section class="cmap-head">
     <div>
-      <h1>Curriculum map</h1>
-      <p class="muted small">${c.curriculum.source} <a href="${c.curriculum.url}" target="_blank" rel="noopener">Source</a> · copied ${c.curriculum.retrieved}</p>
+      <h1>Curriculum map${c.studies.length > 1 ? html` <span class="hl">${study.name}</span>` : ''}</h1>
+      <p class="muted small">${cur.source} <a href="${cur.url}" target="_blank" rel="noopener">Source</a> · copied ${cur.retrieved}</p>
     </div>
-    <div class="cmap-stat"><b>${linked}<span>/${total}</span></b><small>${noun} linked to a mini course</small>${meter(linked, total)}</div>
+    <div class="cmap-stat"><b>${linked}<span>/${total}</span></b><small>${noun} linked to a mini course or project</small>${meter(linked, total)}</div>
   </section>
   <div class="cmap-tools">
     <p class="cmap-legend">${legend}</p>
@@ -396,13 +400,23 @@ const legendChip = (kind, text) => html`<span class="chip-skill chip-${kind} chi
 
 // Study designs, word for word. VCE VM: Unit → Outcome → key knowledge / key skills.
 // VPC: Unit → Module → learning goals / applications (plus the suggested assessment tasks).
-function studyDesignMapPage(req, c) {
+function studyDesignMapPage(req, c, studyId) {
   const P = PROGRAMS[c.program];
-  const entries = c.curriculum.entries;
+  const study = c.studies.find((st) => st.id === studyId) || c.studies[0];
+  const cur = study.curriculum;
+  const entries = cur.entries;
   const skills = skillList(c.program);
-  const linksFor = (id) => skills.flatMap((s) => (s.vc.core.includes(id) ? [{ s, kind: 'core' }] : s.vc.extend.includes(id) ? [{ s, kind: 'ext' }] : []));
+  // Community project tracks (content/projects.json) link to PDS points too, stage by stage.
+  const tracks = Object.entries(projectCatalogue().tracks).filter(([, t]) => t.program === c.program);
+  const stageTitle = (id) => projectCatalogue().stages.find((x) => x.id === id)?.title;
+  const projectLinks = (id) => tracks.flatMap(([tid, t]) => {
+    const st = Object.entries(t.stages).filter(([, ids]) => ids.includes(id)).map(([k]) => stageTitle(k));
+    return st.length ? [{ s: { id: tid, title: `Projects · ${t.short}: ${st.join(', ')}`, icon: 'lucide:map-pin', href: '/teacher/projects', zoneObj: { color: '#7ad6c8', ink: '#111' } }, kind: 'core' }] : [];
+  });
+  const linksFor = (id) => [...skills.flatMap((s) => (s.vc.core.includes(id) ? [{ s, kind: 'core' }] : s.vc.extend.includes(id) ? [{ s, kind: 'ext' }] : [])), ...projectLinks(id)];
   const linked = entries.filter((e) => linksFor(e.id).length).length;
-  const units = [...new Set(c.curriculum.outcomes.map((o) => o.unit))];
+  const units = [...new Set(cur.outcomes.map((o) => o.unit))];
+  const unitTitle = (u) => cur.unitInfo?.find((x) => x.unit === u)?.title;
   const card = (o) => {
     const es = entries.filter((e) => e.focus === o.id);
     const groups = P.kinds.map((k) => ({ ...k, es: es.filter((e) => e.kind === k.kind) }));
@@ -415,7 +429,7 @@ function studyDesignMapPage(req, c) {
       </summary>
       <div class="cm-card-body">
         <p class="cm-outcome">${o.statement}</p>
-        ${o.options.length ? html`<p class="cm-options">${o.options.filter((x) => /^Option/.test(x)).join(' · ')}</p>` : ''}
+        ${o.options?.length ? html`<p class="cm-options">${o.options.filter((x) => /^Option/.test(x)).join(' · ')}</p>` : ''}
         <div class="cm-cols">
           ${groups.map((g) => html`<div><h4>${g.plural}</h4><ul class="cm-list">${g.es.map((e) => cmItem(e, linksFor(e.id), e.code.split(' ').pop(), e.code, c.program))}</ul></div>`)}
         </div>
@@ -426,15 +440,17 @@ function studyDesignMapPage(req, c) {
   const body = html`${cmapHeader(c, {
     linked, total: entries.length, noun: P.kinds.map((k) => k.plural.toLowerCase()).join(' and '),
     legend: html`${legendChip('core', 'Every student')} ${legendChip('ext', 'Level Up work ★')} <span class="cm-none">Not linked yet</span> <span class="muted small">Codes: ${P.kinds.map((k) => k.help).join(', ')}, in curriculum order.</span>`,
-    jump: html`${c.curriculum.outcomes.map((o) => html`<a href="#${o.id}">U${o.unit} · ${P.partAbbr}${o.outcome}</a>`)}`,
+    jump: html`${cur.outcomes.map((o) => html`<a href="#${o.id}">U${o.unit} · ${P.partAbbr}${o.outcome}</a>`)}`,
+    study,
   })}
-  ${units.map((u) => html`<section class="cm-unit"><h2 class="cm-unit-title">Unit ${u}</h2>${c.curriculum.outcomes.filter((o) => o.unit === u).map(card)}</section>`)}`;
+  ${linked ? '' : html`<p class="callout-box">${icon('lucide:info')}<span>No mini courses or projects link to ${study.name} yet. The full study design is here so you can see what’s coming.</span></p>`}
+  ${units.map((u) => html`<section class="cm-unit"><h2 class="cm-unit-title">Unit ${u}${unitTitle(u) ? `: ${unitTitle(u)}` : ''}</h2>${cur.outcomes.filter((o) => o.unit === u).map(card)}</section>`)}`;
   return page(req, { title: 'Curriculum map', body, active: '/teacher/curriculum', wide: true, program: c.program });
 }
 
 export function curriculumMapPage(req, program = 'f10') {
   const c = content(program);
-  if (c.curriculum.kind === 'study-design') return studyDesignMapPage(req, c);
+  if (c.curriculum.kind === 'study-design') return studyDesignMapPage(req, c, req.query.study);
   const showAll = req.query.levels === 'all';
   const shown = c.curriculum.entries.filter((e) => showAll || (e.level >= 3 && e.level <= 10));
   const skills = skillList(program);

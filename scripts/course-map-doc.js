@@ -7,6 +7,7 @@ import path from 'node:path';
 import { ROOT_DIR } from '../src/html.js';
 import { content, requirements } from '../src/content.js';
 import { PROGRAMS } from '../src/programs.js';
+import { catalogue } from '../src/projects.js';
 import { LEVEL_IDS, LEVELS, levelInfo } from '../src/levels.js';
 
 const c = content('f10');
@@ -141,20 +142,72 @@ for (const program of ['vm12', 'vm34', 'vpc']) {
     }
     q();
   }
-  q(`## Coverage by ${P.part.toLowerCase()}`);
-  q();
-  q(`| ${P.part} | ${K1.plural} linked | ${K2.plural} linked |`);
-  q('|---|---|---|');
-  const used = new Set(allV.flatMap((s) => [...s.vc.core, ...s.vc.extend]));
-  for (const o of v.curriculum.outcomes) {
-    const es = v.curriculum.entries.filter((e) => e.focus === o.id);
-    const frac = (k) => { const x = es.filter((e) => e.kind === k); return `${x.filter((e) => used.has(e.id)).length}/${x.length}`; };
-    q(`| Unit ${o.unit}, ${P.part} ${o.outcome}: ${o.title} | ${frac(K1.kind)} | ${frac(K2.kind)} |`);
+  // Coverage for every study design the program carries (VCE VM: Literacy, Work Related Skills,
+  // Personal Development Skills), so gaps are visible as well as links.
+  const tracks = Object.values(catalogue().tracks).filter((t) => t.program === program);
+  const used = new Set([...allV.flatMap((s) => [...s.vc.core, ...s.vc.extend]), ...tracks.flatMap((t) => Object.values(t.stages).flat())]);
+  for (const st of v.studies) {
+    const cur = st.curriculum;
+    q(`## Coverage by ${P.part.toLowerCase()}${v.studies.length > 1 ? `: ${st.name}` : ''}`);
+    q();
+    q(`| ${P.part} | ${K1.plural} linked | ${K2.plural} linked | Mini courses |`);
+    q('|---|---|---|---|');
+    for (const o of cur.outcomes) {
+      const es = cur.entries.filter((e) => e.focus === o.id);
+      const frac = (k) => { const x = es.filter((e) => e.kind === k); return `${x.filter((e) => used.has(e.id)).length}/${x.length}`; };
+      const by = [...allV.filter((s) => [...s.vc.core, ...s.vc.extend].some((id) => v.vc[id]?.focus === o.id)).map((s) => s.title),
+        ...tracks.filter((t) => Object.values(t.stages).flat().some((id) => v.vc[id]?.focus === o.id)).map((t) => `Community projects (${t.short})`)];
+      q(`| Unit ${o.unit}, ${P.part} ${o.outcome}: ${o.title} | ${frac(K1.kind)} | ${frac(K2.kind)} | ${by.join(', ') || '—'} |`);
+    }
+    q();
+    q(`Source: ${cur.source} Retrieved ${cur.retrieved} from ${cur.url}.`);
+    q();
   }
-  q();
-  q(`Source: ${v.curriculum.source} Retrieved ${v.curriculum.retrieved} from ${v.curriculum.url}.`);
-  q();
   const out = `COURSE-MAP-${program.toUpperCase()}.md`;
   writeFileSync(path.join(ROOT_DIR, 'docs', out), V.join('\n'));
   console.log(`wrote docs/${out}`);
+}
+
+// ---------- Community projects ----------
+{
+  const cat = catalogue();
+  const D = [];
+  const d = (x = '') => D.push(x);
+  const stageTitle = (id) => cat.stages.find((s) => s.id === id)?.title;
+  d('# Level Up · Community projects');
+  d();
+  d('_Generated from `content/projects.json` by `npm run map-doc`. Edit the JSON, not this file._');
+  d();
+  d('Teachers choose projects for each class under **Projects**, after setting the class’s site. Students pick one, then work through four stages on their phones: **Plan it**, **Do it** (with an activity log), **Show it** and **Reflect and present**. They add photos and files at each stage, and the teacher signs off each stage.');
+  d();
+  d(`Partners and facts come from the source linked for each project (checked ${cat.checked}). **No partnership has been arranged**: contact the organisation before starting. First Nations organisations should be approached with the school’s Koorie Engagement Support Officer, following their protocols.`);
+  d();
+  d('## Curriculum tracks');
+  d();
+  d('Each project is offered on **one** track, so the work is assessed for one VM unit only (VCAA: an assessment task can’t count for outcomes in two VM units).');
+  d();
+  for (const [id, t] of Object.entries(cat.tracks)) {
+    const v = content(t.program);
+    d(`### ${t.name} (${PROGRAMS[t.program].short})`);
+    d();
+    d(t.about);
+    d();
+    d('| Stage | Curriculum points (word for word) |');
+    d('|---|---|');
+    for (const st of cat.stages) d(`| ${st.title} | ${(t.stages[st.id] || []).map((x) => `**${v.vc[x].code}** ${v.vc[x].text}`).join('<br>') || '—'} |`);
+    d();
+  }
+  for (const site of [...cat.sites, { id: 'any', name: 'Any site' }]) {
+    d(`## ${site.name}`);
+    d();
+    d('| Project | Issue | Partner (source) | Tracks |');
+    d('|---|---|---|---|');
+    for (const p of cat.projects.filter((x) => x.site === site.id)) {
+      const pt = p.partner || {};
+      d(`| **${p.title}**<br>${p.summary} | ${p.issue} | ${pt.url ? `[${pt.name}](${pt.url})` : pt.name}${pt.note ? `<br>_${pt.note}_` : ''} | ${(p.tracks || []).map((t) => cat.tracks[t].short).join(', ')} |`);
+    }
+    d();
+  }
+  writeFileSync(path.join(ROOT_DIR, 'docs', 'PROJECTS.md'), D.join('\n'));
+  console.log('wrote docs/PROJECTS.md');
 }

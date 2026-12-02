@@ -1,0 +1,847 @@
+{
+  "id": "vm-screens-and-health",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "Your phone helps you. It keeps you in touch with mates. It plays music. It finds the bus. But it can also keep you up at night. It can make you feel bad. Tech can help your health or hurt it. Let’s look at both sides.",
+      "core": "Your phone is your map, your music, your mates and your news. It can also keep you up until 2 am and make you feel worse about yourself. Since December 2025, Australia has said under-16s can’t have accounts on many social media apps. So what does tech really do to our health? And can we use it to make people healthier?",
+      "extend": "Technology shapes how we connect, work, learn and see ourselves. It can support health and wellbeing, or harm it. Australia’s social media minimum age is one response. Health promoters use the same technology to reach people with healthy messages. Learn to weigh the evidence, test health information, and run a tech-based health message of your own."
+    },
+    "why": {
+      "support": "Knowing how tech affects you helps you use it in a healthy way.",
+      "core": "Tech isn’t good or bad. Knowing its effects, and how to check health info, helps you look after yourself and others.",
+      "extend": "Weighing the impacts of technology, and testing health information, are skills you need in a world full of apps, ads and advice."
+    },
+    "canDo": {
+      "support": [
+        "I can name good and bad things about tech.",
+        "I can check if health info is true.",
+        "I can make a health message.",
+        "I can see if my message worked."
+      ],
+      "core": [
+        "I can explain how technology affects people and communities.",
+        "I can weigh up the good and bad effects of tech on health.",
+        "I can check if health information is reliable.",
+        "I can plan, run and check a health message using tech."
+      ],
+      "extend": [
+        "I can analyse the impact of technology on identity, health and connection.",
+        "I can apply strategies to judge health information.",
+        "I can explain how health promotion uses technology.",
+        "I can design, run and evaluate a health promotion activity."
+      ]
+    },
+    "showIt": "Plan, run and evaluate a short health message that uses tech, for an audience you choose.",
+    "vocab": [
+      {
+        "word": "wellbeing",
+        "meaning": "feeling good in your body, mind and life",
+        "example": "Good sleep helps my wellbeing."
+      },
+      {
+        "word": "health promotion",
+        "meaning": "helping people make healthy choices",
+        "example": "A sun safety ad is health promotion."
+      },
+      {
+        "word": "reliable",
+        "meaning": "you can trust it",
+        "example": "Is this website reliable?"
+      },
+      {
+        "word": "target audience",
+        "meaning": "the group a message is for",
+        "example": "The target audience is Year 9 students."
+      },
+      {
+        "word": "screen time",
+        "meaning": "time spent looking at phones, TVs and computers",
+        "example": "I cut my screen time before bed."
+      },
+      {
+        "word": "social connection",
+        "meaning": "feeling close to other people",
+        "example": "Group chats help my social connection."
+      },
+      {
+        "word": "age-restricted",
+        "meaning": "only allowed for people over a certain age",
+        "example": "Many social media apps are now age-restricted.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "evaluate",
+        "meaning": "judge how well something worked",
+        "example": "We used a poll to evaluate our message.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Screens & Health in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Screens & Health",
+        "sub": "What tech does to your body and mind.",
+        "icon": "lucide:smartphone",
+        "say": "Screens and health. What tech does to your body and mind."
+      },
+      {
+        "kind": "big",
+        "title": "The good",
+        "text": "Staying in touch. Finding help. Learning. Fitness apps.",
+        "icon": "lucide:thumbs-up",
+        "say": "The good. Staying in touch with people. Finding help. Learning new things. Fitness apps.",
+        "vc": [
+          "PDS-U1O3-KK2"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "The not so good",
+        "text": "Less sleep. Comparing yourself. Bullying. Sitting too long.",
+        "icon": "lucide:thumbs-down",
+        "say": "The not so good. Less sleep. Comparing yourself to others. Online bullying. Sitting still too long.",
+        "vc": [
+          "PDS-U1O3-KK2"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "Under 16",
+        "title": "can’t have accounts on many social media apps in Australia",
+        "sub": "From 10 December 2025. Source: eSafety Commissioner",
+        "say": "From the tenth of December twenty twenty-five, many social media apps must take reasonable steps to stop under-sixteens having accounts.",
+        "vc": [
+          "PDS-U1O3-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Check it",
+        "pillIcon": "lucide:search-check",
+        "title": "Who made it?",
+        "text": "A health expert, or someone selling something?",
+        "icon": "lucide:user-check",
+        "say": "Before you trust health info, ask: who made it? A health expert, or someone selling something?",
+        "vc": [
+          "PDS-U1O3-KK3"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Check it",
+        "pillIcon": "lucide:search-check",
+        "title": "What’s the evidence?",
+        "text": "Real research, or one person’s story?",
+        "icon": "lucide:microscope",
+        "say": "What’s the evidence? Real research, or one person’s story?",
+        "vc": [
+          "PDS-U1O3-KK3"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Check it",
+        "pillIcon": "lucide:search-check",
+        "title": "Do others agree?",
+        "text": "Check a trusted site, like healthdirect.",
+        "icon": "lucide:copy-check",
+        "say": "Do other trusted sources agree? Check a site like healthdirect.",
+        "vc": [
+          "PDS-U1O3-KK3"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Run a health message that uses tech, and see if it worked.",
+        "icon": "lucide:megaphone",
+        "say": "Your mission. Run a health message that uses tech. Then find out if it worked."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Tech, health and you",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "Tech changes how we live. We use it to talk, learn, work, shop and get around.\n\n**Good things about tech for health:**\n- You can stay in touch with family and mates.\n- You can find help, like Kids Helpline.\n- Fitness apps can help you move more.\n- You can learn about your health.\n\n**Not so good things:**\n- Screens late at night can stop you sleeping.\n- You might compare yourself to others and feel bad.\n- People can be bullied online.\n- Sitting for a long time is bad for your body.\n\n**Check health info before you trust it.**\n1. Who made it? Is it a doctor or a health group?\n2. Are they trying to sell you something?\n3. Do other good sites say the same thing?\n\n**Health promotion** is helping people be healthy. Lots of health messages use tech. They use videos, apps, text messages and social media. A good message is made for one group. It is short and clear. And it checks if it worked.",
+          "core": "Technology affects almost everything: how we talk, learn, work, travel, vote and get medical care. It affects our **health and wellbeing** too.\n\n**Positive impacts:**\n- **Connection.** Keeping in touch with family, mates and communities.\n- **Help.** Access to services like headspace and Kids Helpline.\n- **Health tools.** Fitness trackers, reminders, telehealth.\n- **Identity.** Finding people who share your interests or culture.\n\n**Negative impacts:**\n- **Sleep.** Screens late at night can cut sleep.\n- **Comparison.** Edited images can harm body image and self-esteem.\n- **Bullying and harm.** Cyberbullying, scams and harmful content.\n- **Less movement.** Too much sitting.\n\n**Checking health information.** Ask: Who made it, and are they qualified? Is it based on evidence? Is it recent? Are they selling something? Do other trusted sources, like **healthdirect**, agree?\n\n**Health promotion** means helping people make healthy choices. Many programs now use technology to reach their **target audience**. They use short videos, apps, text messages, games and social media.\n\nA good health promotion activity has:\n- one clear message.\n- a clear audience.\n- a format that audience actually uses.\n- a way to **check if it worked**, like a before-and-after poll.",
+          "extend": "Technology shapes how we communicate, live, work and vote. It shapes culture, safety, transport and medicine too. Its effects on **health and wellbeing** are mixed.\n\n**Positive impacts** include staying connected and getting support. Telehealth lets you see a doctor online. Apps can track your health. Online groups can affirm your identity, such as cultural or LGBTQIA+ groups.\n\n**Negative impacts** include poor sleep and comparing yourself to others. Body image can suffer. There is also cyberbullying, harmful content, scams and less exercise. Apps designed to keep you scrolling can make these worse.\n\n**Policy responses.** From 10 December 2025, Australia requires some social media platforms to keep under-16s off. Supporters say it protects young people. Critics worry about privacy and losing support. Both views matter.\n\n**Judging health information.** Check who wrote it and whether they are qualified. Look at the evidence and the date. Ask if they are selling something. See if trusted sources agree. Be wary of personal stories used as proof.\n\n**Health promotion with technology.** Programs use apps, texts, social media and video. They reach people where they already are. To evaluate a program, set a goal you can measure first. Then collect evidence, like polls, views, sign-ups or changes in behaviour. Compare the results with your goal."
+        },
+        "vc": [
+          "PDS-U1O3-KK1",
+          "PDS-U1O3-KK2",
+          "PDS-U1O3-KK3",
+          "PDS-U1O3-KK4",
+          "PDS-U1O3-KS2"
+        ],
+        "vcNote": "The effects of technology on individuals and society, positive and negative impacts on wellbeing, reliable health information and health promotion using technology."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Australia’s social media minimum age",
+        "icon": "lucide:shield-alert",
+        "body": {
+          "support": "In **December 2025**, a new law started in Australia.\n\nMany social media apps must try to stop **under-16s** having accounts. Instagram is one. TikTok, Snapchat and YouTube are too.\n\nThe law is for the **apps**, not the kids. The apps must take steps to check ages.\n\nSome apps are not in the law. Messenger is one. So are Discord and Roblox.\n\nThe **eSafety Commissioner** helps young people learn about the law.\n\nSome people say it will keep young people safe. Some people are worried. They say some young people use social media to find friends and get help.",
+          "core": "On **10 December 2025**, a new law began. Some social media apps must now take **reasonable steps** to stop people under **16** having accounts. That includes old accounts.\n\nThe eSafety Commissioner named some of these apps. They include Facebook, Instagram, Snapchat and TikTok. YouTube, X and Reddit are on the list too. Some apps were left out. Discord, Messenger and Roblox are examples. The list can change.\n\nThe duty is on the **apps**. They can be fined if they don’t take reasonable steps.\n\n**Different views:**\n- Some people say it will protect young people. They point to bullying and endless scrolling.\n- Others worry. They say it cuts some young people off from friends and support.\n\nThe law will be reviewed within two years.",
+          "extend": "From **10 December 2025**, a new law applies to age-restricted social media platforms. They must take **reasonable steps** to stop Australians under **16** having accounts. This includes existing accounts.\n\neSafety named platforms it saw as age-restricted at the start. They included Facebook, Instagram, Snapchat and TikTok, along with YouTube, X and Reddit. Some services were not included, such as Discord, Messenger and Roblox. The list can change.\n\nThe duty, and the penalties, fall on the platforms. An independent review must start within two years.\n\n**Evaluating the policy.** Supporters point to harms like cyberbullying and harmful content. They also point to design features that keep users scrolling. Critics worry about privacy when ages are checked. They fear young people may move to less safe spaces, or lose support networks. A fair evaluation weighs both sides. It also looks at new evidence as it comes in."
+        },
+        "source": {
+          "name": "eSafety Commissioner — “How do the social media age restrictions affect me?”",
+          "url": "https://www.esafety.gov.au/young-people/social-media-age-restrictions"
+        },
+        "think": {
+          "support": [
+            "What does the new law say?",
+            "Who has to follow it: the apps or the kids?"
+          ],
+          "core": [
+            "Why did Australia make this law?",
+            "Give one view for it and one against it.",
+            "What do you think? Why?"
+          ],
+          "extend": [
+            "Which health and wellbeing impacts is the law trying to reduce?",
+            "What evidence would show whether it works?",
+            "How might it affect social connectedness for different groups?"
+          ]
+        },
+        "vc": [
+          "PDS-U1O3-KK1",
+          "PDS-U1O3-KK2",
+          "PDS-U1O3-KS2"
+        ],
+        "vcNote": "A real policy response to the impact of technology on young people’s health and wellbeing."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Is this health info reliable?",
+      "vc": [
+        "PDS-U1O3-KK3"
+      ],
+      "steps": [
+        {
+          "title": "Who?",
+          "text": "A qualified expert or health group? Selling something?",
+          "icon": "lucide:user-check"
+        },
+        {
+          "title": "Evidence?",
+          "text": "Research and facts, or one person’s story? Is it recent?",
+          "icon": "lucide:microscope"
+        },
+        {
+          "title": "Agree?",
+          "text": "Do trusted sites like healthdirect say the same?",
+          "icon": "lucide:copy-check"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "Run a health message",
+      "vc": [
+        "PDS-U1O3-KK4",
+        "PDS-U1O3-KK5"
+      ],
+      "steps": [
+        {
+          "title": "Plan",
+          "text": "One message, one audience, one goal you can measure.",
+          "icon": "lucide:target"
+        },
+        {
+          "title": "Run it",
+          "text": "Use tech your audience uses: a video, poster QR code, post or quiz.",
+          "icon": "lucide:play"
+        },
+        {
+          "title": "Check it",
+          "text": "Before-and-after poll. Did you reach your goal?",
+          "icon": "lucide:chart-column"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is a **positive** impact of tech on health?",
+        "options": [
+          "Finding help, like Kids Helpline",
+          "Scrolling until 2 am",
+          "Online bullying",
+          "Sitting all day"
+        ],
+        "answer": 0,
+        "explain": "Tech can connect people to support.",
+        "vc": [
+          "PDS-U1O3-KK2"
+        ]
+      },
+      {
+        "q": "Which is a **negative** impact?",
+        "options": [
+          "Comparing yourself to edited photos",
+          "Video calling your nan",
+          "A fitness app",
+          "Telehealth"
+        ],
+        "answer": 0,
+        "explain": "Comparison can harm self-esteem and body image.",
+        "vc": [
+          "PDS-U1O3-KK2"
+        ]
+      },
+      {
+        "q": "A video says a tea “cures anxiety” and has a “buy now” link. Is it reliable?",
+        "options": [
+          "No: they’re selling something, with no evidence",
+          "Yes: it has lots of views",
+          "Yes: it looks nice",
+          "Yes: a famous person likes it"
+        ],
+        "answer": 0,
+        "explain": "Check who made it, the evidence and the motive.",
+        "vc": [
+          "PDS-U1O3-KK3"
+        ]
+      },
+      {
+        "q": "From December 2025, who must take steps to stop under-16s having social media accounts?",
+        "options": [
+          "The platforms",
+          "Teachers",
+          "Under-16s",
+          "Police"
+        ],
+        "answer": 0,
+        "explain": "The duty is on age-restricted platforms.",
+        "vc": [
+          "PDS-U1O3-KK1"
+        ]
+      },
+      {
+        "q": "What makes a health message work?",
+        "options": [
+          "One clear message for one audience",
+          "Lots of different messages",
+          "Tiny writing",
+          "No audience in mind"
+        ],
+        "answer": 0,
+        "explain": "Clear message, clear audience, right format.",
+        "vc": [
+          "PDS-U1O3-KK4"
+        ]
+      },
+      {
+        "q": "How could you check if your health message worked?",
+        "options": [
+          "A before-and-after poll",
+          "Just guess",
+          "Count your own likes only",
+          "Ask nobody"
+        ],
+        "answer": 0,
+        "explain": "Set a goal, then measure against it.",
+        "vc": [
+          "PDS-U1O3-KK5"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make a health message about tech and health. Pick who it is for. Use tech, like a short video or a post. Ask people a question before and after. Did it work?",
+      "core": "Plan, run and evaluate a short health promotion activity that uses technology. Choose one message and one audience, use reliable information, and measure whether it worked with a before-and-after poll.",
+      "extend": "Design, implement and evaluate a health promotion activity that uses technology. Justify your message and format for your target audience, use reliable sources, and evaluate effectiveness against a measurable goal."
+    },
+    "checklist": [
+      "I chose one health message and one audience",
+      "My facts come from a reliable source",
+      "My message uses technology my audience uses",
+      "I asked people before and after",
+      "I said if it worked, and what I’d change"
+    ],
+    "levelUp": "Find a real health promotion campaign that uses tech. Say who it’s for, how it reaches them, and how you’d know if it worked.",
+    "vc": [
+      "PDS-U1O3-KK3",
+      "PDS-U1O3-KK4",
+      "PDS-U1O3-KS4"
+    ],
+    "solo": "Run your message with family or friends outside school instead of the class. Ask at least three people your before-and-after question.",
+    "model": {
+      "kind": "Example health message plan and results",
+      "text": "**Message:** Drink water, not energy drinks, at training.\n**Audience:** my junior footy team (U12s).\n**Reliable source:** healthdirect page on energy drinks.\n**Format:** a 30-second video in the team group chat. Parents watched it with the kids.\n**Goal:** half the team brings water to the next training.\n\n**Before:** I asked “Who brings water?” 4 out of 15 kids.\n**After:** 9 out of 15 kids.\n\n**Did it work?** Yes. More than half the team brought water.\n**What I’d change:** add subtitles, because some parents watch with the sound off.",
+      "why": [
+        "One clear message, for one clear audience.",
+        "The facts come from a trusted health site, and the format suits the audience.",
+        "A before-and-after count shows if it worked, with a change for next time."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Message and audience",
+        "start": "Vague message or audience.",
+        "good": "One clear message for one audience.",
+        "great": "Format chosen to suit the audience."
+      },
+      {
+        "skill": "Reliable information",
+        "start": "No source.",
+        "good": "Facts from a reliable source.",
+        "great": "Source checked against another."
+      },
+      {
+        "skill": "Evaluation",
+        "start": "No way to check.",
+        "good": "Before-and-after evidence.",
+        "great": "Measured against a goal, with changes."
+      }
+    ],
+    "choices": {
+      "prompt": "What will your health message be about?",
+      "options": [
+        "Sleep and screens at night",
+        "Moving more and sitting less",
+        "Being kind online",
+        "Checking health info before you share it"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Tech, health and you",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **two** good and **two** bad impacts of tech on health.",
+            "lines": 3,
+            "vc": [
+              "PDS-U1O3-KK2"
+            ]
+          },
+          {
+            "q": "What three questions should you ask before trusting health info?",
+            "lines": 3,
+            "vc": [
+              "PDS-U1O3-KK3"
+            ]
+          },
+          {
+            "q": {
+              "support": "What is health promotion?",
+              "core": "What makes a good health promotion activity?",
+              "extend": "Why do health promoters use technology? What are the limits?"
+            },
+            "lines": 2,
+            "vc": [
+              "PDS-U1O3-KK4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Trust it or test it?",
+        "pagebreak": true,
+        "choices": [
+          "Reliable",
+          "Not reliable"
+        ],
+        "reasonLabel": "How can you tell?",
+        "instructions": "Is each piece of health information reliable? Give a reason.",
+        "vc": [
+          "PDS-U1O3-KK3",
+          "PDS-U1O3-KS3"
+        ],
+        "cards": [
+          {
+            "from": "Website",
+            "text": "healthdirect’s page on how much sleep teenagers need.",
+            "answer": "Reliable",
+            "flags": "Government-funded health service."
+          },
+          {
+            "from": "TikTok",
+            "text": "An influencer says a detox tea fixes acne. Link to buy.",
+            "answer": "Not reliable",
+            "flags": "Selling; no evidence."
+          },
+          {
+            "from": "Website",
+            "text": "headspace tips on looking after your mental health.",
+            "answer": "Reliable",
+            "flags": "Youth mental health organisation."
+          },
+          {
+            "from": "Group chat",
+            "text": "“My cousin said vaping is just water vapour.”",
+            "answer": "Not reliable",
+            "flags": "Hearsay; trusted sources disagree."
+          },
+          {
+            "from": "Ad",
+            "text": "“Doctors hate this one weird trick!”",
+            "answer": "Not reliable",
+            "flags": "Clickbait."
+          },
+          {
+            "from": "School",
+            "text": "A poster from your school nurse with the source listed.",
+            "answer": "Reliable",
+            "flags": "Qualified, source given.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: Australia’s social media minimum age",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What does the law say, and when did it start?",
+            "lines": 2,
+            "vc": [
+              "PDS-U1O3-KK1"
+            ]
+          },
+          {
+            "q": "Give one reason **for** the law and one **against** it.",
+            "lines": 3,
+            "vc": [
+              "PDS-U1O3-KS2"
+            ]
+          },
+          {
+            "q": {
+              "support": "What do you think of the law? Why?",
+              "core": "Which health and wellbeing problems is the law trying to fix?",
+              "extend": "What evidence would show if this law improves young people’s wellbeing?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U1O3-KK2",
+              "PDS-U1O3-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Plan my health message",
+        "pagebreak": true,
+        "instructions": "Plan your activity. The example is in the first row.",
+        "vc": [
+          "PDS-U1O3-KK4",
+          "PDS-U1O3-KS4"
+        ],
+        "columns": [
+          "Plan",
+          "Example",
+          "Mine"
+        ],
+        "rows": [
+          [
+            "Message",
+            "Water, not energy drinks",
+            ""
+          ],
+          [
+            "Audience",
+            "U12 footy team",
+            ""
+          ],
+          [
+            "Reliable source",
+            "healthdirect",
+            ""
+          ],
+          [
+            "Tech format",
+            "30-sec video in group chat",
+            ""
+          ],
+          [
+            "Goal",
+            "Half bring water",
+            ""
+          ],
+          [
+            "Before-and-after question",
+            "Who brings water?",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "do-it",
+        "title": "Final mission: run it and check it",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U1O3-KK5",
+          "PDS-U1O3-KS4"
+        ],
+        "vcNote": "Implementing and evaluating a health promotion activity.",
+        "instructions": "Run your health message with your audience, then check if it worked.",
+        "steps": [
+          "Ask your before question. Write down the answers.",
+          "Share your message with your audience.",
+          "A few days later, ask your after question.",
+          "Compare the results with your goal."
+        ],
+        "need": [
+          "Your message (video, post, poster with QR code)",
+          "A way to ask your question (poll, show of hands, form)"
+        ],
+        "photo": 32,
+        "photoLabel": "Screenshot or photo of your message",
+        "notes": [
+          {
+            "label": "Before and after results:",
+            "lines": 1
+          },
+          {
+            "label": "Did it work? How do I know?",
+            "lines": 2
+          },
+          {
+            "label": "What I’d change:",
+            "lines": 1
+          }
+        ],
+        "evidence": [
+          "Screenshot or photo of my message",
+          "My before-and-after results",
+          "Teacher saw it"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: a real campaign",
+        "pagebreak": true,
+        "instructions": "Find a real health campaign that uses technology.",
+        "items": [
+          {
+            "q": "The campaign, who it’s for, and how it reaches them:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "PDS-U1O3-KK4"
+            ]
+          },
+          {
+            "q": "How would you know if it worked?",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "PDS-U1O3-KK5"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know good and bad effects of tech on health.",
+          "I can check if health info is reliable.",
+          "I made a health message for an audience.",
+          "I checked if it worked."
+        ],
+        "questions": [
+          "One change I’ll make to my own tech use:",
+          "What I learned about getting a message across:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students analyse the positive and negative impacts of technology on identity, health, wellbeing and social connection; learn to judge the reliability of health information; and design, run and evaluate a health promotion activity that uses technology. The case study is Australia’s social media minimum age (from 10 December 2025), presented with differing views. PDS Unit 1, Outcome 3.",
+    "prep": [
+      "Print workbooks.",
+      "Check eSafety’s current list of age-restricted platforms before teaching.",
+      "Bookmark healthdirect.gov.au and headspace.org.au for reliable sources.",
+      "Decide how students will run their message (class, school, sports club, family) and check any school social media rules."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Tech and health",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** screen-time guess vs actual (optional, phone settings).",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** trust it or test it?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — The policy",
+        "minutes": 50,
+        "steps": [
+          "**Case study (20 min):** social media minimum age, for and against.",
+          "**Plan (30 min):** health message plan; run the ‘before’ question."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Make it",
+        "minutes": 50,
+        "steps": [
+          "**Make (40 min):** video, post or poster with QR code.",
+          "**Share (10 min):** release to audience."
+        ]
+      },
+      {
+        "title": "Lesson 4 — Evaluate",
+        "minutes": 50,
+        "steps": [
+          "**After question + compare (25 min).**",
+          "**Level Up (15 min):** a real campaign.",
+          "**Reflect (10 min):** sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Technology affects communication, lifestyle, work, culture, safety and health.",
+      "Positive: connection, support services, health tools, identity. Negative: sleep, comparison, bullying, inactivity.",
+      "Reliable health info: expert author, evidence, recent, no sales motive, trusted sources agree.",
+      "Health promotion: one message, one audience, the right format, a measurable goal and an evaluation."
+    ],
+    "differentiation": {
+      "support": [
+        "Word bank and fewer sort cards.",
+        "Choose from teacher-made message templates.",
+        "Show of hands for the poll."
+      ],
+      "extend": [
+        "Evaluate the policy with evidence.",
+        "Justify format choices for the audience.",
+        "Analyse a real campaign (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U1O3-KK1",
+        "evidence": "Describes effects of technology on individuals and society (questions, case study)."
+      },
+      {
+        "vc": "PDS-U1O3-KK2",
+        "evidence": "Weighs positive and negative impacts on health, identity and connection (questions, case study)."
+      },
+      {
+        "vc": "PDS-U1O3-KK3",
+        "evidence": "Applies strategies to judge reliability of health information (sort, plan)."
+      },
+      {
+        "vc": "PDS-U1O3-KK4",
+        "evidence": "Plans a health promotion activity using technology for a target audience (plan)."
+      },
+      {
+        "vc": "PDS-U1O3-KS2",
+        "evidence": "Discusses the impact of technology on wellbeing and connection (case study)."
+      },
+      {
+        "vc": "PDS-U1O3-KS4",
+        "evidence": "Designs, implements and evaluates a health promotion activity (do-it task)."
+      },
+      {
+        "vc": "PDS-U1O3-KK5",
+        "evidence": "Determines effectiveness using a measurable goal and evidence.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "PDS-U1O3-KS3",
+        "evidence": "Critically analyses health information (sort reasons).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** healthdirect — reliable; detox tea — not reliable; headspace — reliable; vaping hearsay — not reliable; clickbait ad — not reliable; school nurse poster — reliable.\n\n**Case study:** from 10 December 2025, age-restricted platforms must take reasonable steps to stop under-16s having accounts; the duty and penalties fall on platforms; for — protection from bullying, harmful content and addictive design; against — privacy of age checks, loss of connection and support, moving to less safe spaces; review within two years.",
+    "resources": [
+      {
+        "label": "eSafety — How do the social media age restrictions affect me?",
+        "url": "https://www.esafety.gov.au/young-people/social-media-age-restrictions"
+      },
+      {
+        "label": "healthdirect",
+        "url": "https://www.healthdirect.gov.au/"
+      },
+      {
+        "label": "headspace",
+        "url": "https://headspace.org.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Many students are under 16.** Some will still have accounts. Don’t ask who does; keep the discussion about the policy, not individuals.",
+      "**Platform lists change.** Check eSafety’s current list before teaching.",
+      "**Keep it balanced.** Present the policy with views for and against; let students reach their own judgement.",
+      "**Posting online:** if students share messages publicly, follow school rules and don’t show other students’ faces without consent.",
+      "**One task, one unit:** this is a PDS Unit 1 task."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, message templates and a simple poll.",
+      "core": "Aimed at about Years 5–6 reading: impacts, reliable info, the policy and a planned, evaluated health message.",
+      "extend": "Aimed at about Year 7 and up: policy evaluation, justified formats and measurable effectiveness."
+    }
+  }
+}

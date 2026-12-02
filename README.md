@@ -47,16 +47,19 @@ Change the admin password straight away, or set `ADMIN_PASSWORD` before the firs
 ## What's in it
 
 **Students**
-- **Skill map:** Base Camp (3 core skills) → 5 zones (Money Moves, Work Ready, Digital Life, Get Sorted, Your Voice) → Crossroads capstones. VM Units 1 & 2 students get Induction → Text Toolkit, Digital Life, Issues & Voices, Have Your Say → Capstones. VM Units 3 & 4 students get Site Induction → Real-World Docs, On the Job, Advocate, Speak Up → Capstones. Both VM courses use a "hi-vis" colour scheme. VPC students get The Workshop → Everyday Texts, Online & Safe, Issues & Voices, Speak Up, Out & About, Next Steps (one zone per module) → Your Project (Unit 4), in a teal "workshop" colour scheme. Students choose the order.
+- **Skill map:** Base Camp (3 core skills) → 5 zones (Money Moves, Work Ready, Digital Life, Get Sorted, Your Voice) → Crossroads capstones. VM Units 1 & 2 students get Induction → Text Toolkit, Digital Life, Issues & Voices, Have Your Say, plus **Future Work** (Work Related Skills) and **You & Community** (Personal Development Skills) → Capstones. VM Units 3 & 4 students get Site Induction → Real-World Docs, On the Job, Advocate, Speak Up, plus **Career Ready** (Work Related Skills) and **Lead & Connect** (Work Related Skills and Personal Development Skills) → Capstones. Both VM courses use a "hi-vis" colour scheme. VPC students get The Workshop → Everyday Texts, Online & Safe, Issues & Voices, Speak Up, Out & About, Next Steps (one zone per module) → Your Project (Unit 4), in a teal "workshop" colour scheme. Students choose the order.
 - **Mini course steps:** Mission brief → Watch (narrated animated explainer with captions, recorded with Google’s natural voices) → Read (article and real case studies) → See it (diagrams) → Workbook → Quick check → Show it.
 - **Read-aloud** on every text, a text-size toggle, and key words that read themselves out.
 - **Badges** for each skill, zone and milestone.
 - **My Curriculum** shows which parts of the VC they've shown.
+- **Community projects** (VM): when their teacher offers projects, students get a **Project** tab. They choose a local project, plan it, keep an activity log, upload photos and files from their phone, and reflect. Each stage is signed off by the teacher.
 
 **Teachers**
 - Sign-off queue (approve, or send back with a comment, and confirm Level Up work). Photos, files and links students attached show as thumbnails; tap to open full size.
 - **Students send work from their phones.** On a course's *Show it* step, students take a photo, choose a file (photo, PDF or Word, up to 5 per course, 10 MB each) or paste a video link. Photos are shrunk on the phone and their location data removed before upload. Every workbook's sign-off box has a QR code that opens the upload box. Only the student, their teachers and admins can see the files.
 - **All open** for trial accounts: tick it on the Students page and that student has every skill unlocked.
+- **Projects** page: set each class's site (Seymour, Wodonga, Shepparton or Benalla), then offer local community projects. Each project is assessed on one PDS track (VM Units 1 & 2 or 3 & 4). You see who has joined, open each stage's answers, log and files, and sign off or send back. The full list, with partners, sources and the curriculum for each stage, is in `docs/PROJECTS.md`.
+- VM curriculum maps cover Literacy, **Work Related Skills** and **Personal Development Skills**, word for word from the VCAA study designs.
 - Class progress grid, and per-student VC evidence.
 - “Sign off on paper” for students who worked from the booklet only.
 - A teacher guide for each skill: lesson sequence, explicit teaching points, differentiation, look-fors mapped to the VC, and answers.
