@@ -1,0 +1,944 @@
+{
+  "id": "vm-fair-go-at-work",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "A workmate keeps putting you down. The boss pays you less than the others. Someone makes rude sexual jokes about you. Is that allowed? No. There are laws to stop it. And there are steps you can take.",
+      "core": "Your supervisor gives you all the worst jobs and laughs about it with the others. A workmate keeps making comments about your body. You find out you’re paid less than the award. Is any of this legal? What can you do, and who do you tell? Australia has laws for a fair go at work. Know them, and know how to use them.",
+      "extend": "Australian workplaces have basic rights, awards and agreements. There are also laws against bullying, discrimination and sexual harassment. Each has a way to raise problems, and real penalties for breaking the rules. Know the system, and you can protect yourself and others. You’ll also know when and how to take it further."
+    },
+    "why": {
+      "support": "Knowing the rules helps you get a fair go, and help your mates too.",
+      "core": "Young workers are more likely to be underpaid, bullied or harassed. Knowing the rules, and the steps to take, gives you power.",
+      "extend": "Rights only work if people use them. Know how pay is set, what is against the law, and how to take a complaint further."
+    },
+    "canDo": {
+      "support": [
+        "I can say how pay is set.",
+        "I can tell what bullying is.",
+        "I can name things that are against the law at work.",
+        "I can say the steps to report a problem."
+      ],
+      "core": [
+        "I can explain the National Employment Standards, awards and agreements.",
+        "I can describe bullying, discrimination and sexual harassment.",
+        "I can explain the consequences for breaking these laws.",
+        "I can explain how to report and escalate a problem."
+      ],
+      "extend": [
+        "I can explain how pay and conditions are set, and the Fair Work Commission’s role.",
+        "I can describe the characteristics of bullying, discrimination and sexual harassment.",
+        "I can outline legal consequences for employees and employers.",
+        "I can apply grievance processes to real scenarios."
+      ]
+    },
+    "showIt": "Make a “speak up” guide for young workers, then use it to solve a workplace scenario.",
+    "vocab": [
+      {
+        "word": "award",
+        "meaning": "the legal minimum pay and conditions for a type of job",
+        "example": "The award sets the weekend rate."
+      },
+      {
+        "word": "National Employment Standards",
+        "meaning": "minimum rights every employee gets, like leave and public holidays",
+        "example": "Annual leave is in the National Employment Standards."
+      },
+      {
+        "word": "bullying",
+        "meaning": "repeated, unreasonable behaviour that puts someone’s health and safety at risk",
+        "example": "Being yelled at every shift is bullying."
+      },
+      {
+        "word": "discrimination",
+        "meaning": "treating someone worse because of their race, sex, age, disability or similar",
+        "example": "Not hiring someone because of their age is discrimination."
+      },
+      {
+        "word": "sexual harassment",
+        "meaning": "unwelcome sexual behaviour that offends, humiliates or scares someone",
+        "example": "Sexual comments about a workmate are sexual harassment."
+      },
+      {
+        "word": "grievance",
+        "meaning": "a complaint about something unfair at work",
+        "example": "I made a grievance to my manager."
+      },
+      {
+        "word": "enterprise agreement",
+        "meaning": "a deal on pay and conditions made at one workplace",
+        "example": "Our enterprise agreement pays more than the award.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "escalate",
+        "meaning": "take a problem to someone higher up",
+        "example": "When nothing changed, I escalated it to the Fair Work Commission.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Fair Go at Work in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Fair Go at Work",
+        "sub": "Pay rules, bullying and how to speak up.",
+        "icon": "lucide:scale",
+        "say": "Fair go at work. Pay rules, bullying, and how to speak up."
+      },
+      {
+        "kind": "steps",
+        "title": "How pay is set",
+        "steps": [
+          "National Employment Standards: the minimum for everyone",
+          "Awards: minimum pay for each type of job",
+          "Agreements or contracts: can give you more, not less"
+        ],
+        "say": "How is your pay set? The National Employment Standards are the minimum for everyone. Awards set minimum pay for each type of job. Agreements and contracts can give you more, but not less.",
+        "vc": [
+          "WRS-U3O2-KK1",
+          "WRS-U3O2-KK3"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Bullying",
+        "text": "Repeated, unreasonable behaviour that risks your health and safety.",
+        "icon": "lucide:triangle-alert",
+        "say": "Bullying is repeated, unreasonable behaviour that puts your health and safety at risk. Fair feedback from your boss is not bullying.",
+        "vc": [
+          "WRS-U3O2-KK5"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Discrimination",
+        "text": "Treated worse because of race, sex, age, disability and more.",
+        "icon": "lucide:ban",
+        "say": "Discrimination is being treated worse because of things like your race, sex, age or disability. It’s against the law.",
+        "vc": [
+          "WRS-U3O2-KK7"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Sexual harassment",
+        "text": "Unwelcome sexual comments, touching, messages or requests.",
+        "icon": "lucide:shield-x",
+        "say": "Sexual harassment is unwelcome sexual behaviour. Comments, touching, messages or requests. It’s against the law.",
+        "vc": [
+          "WRS-U3O2-KK8"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "10 years",
+        "title": "the maximum jail term for serious bullying in Victoria, under Brodie’s Law",
+        "sub": "Since June 2011. Source: Victorian Government",
+        "say": "In Victoria, serious bullying is a crime. Under Brodie’s Law, it carries up to ten years in jail.",
+        "vc": [
+          "WRS-U3O2-KK9"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "Speak up",
+        "steps": [
+          "Write down what happened",
+          "Tell your supervisor or manager",
+          "Use the workplace complaints process",
+          "Still not fixed? Go outside: Fair Work, WorkSafe, a union"
+        ],
+        "say": "How to speak up. Write down what happened. Tell your supervisor or manager. Use the complaints process. Still not fixed? Go outside the workplace. Fair Work, WorkSafe, or a union.",
+        "vc": [
+          "WRS-U3O2-KK11"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Make a speak-up guide for young workers.",
+        "icon": "lucide:megaphone",
+        "say": "Your mission. Make a speak-up guide for young workers."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "The rules for a fair go",
+        "minutes": {
+          "support": 4,
+          "core": 6,
+          "extend": 7
+        },
+        "body": {
+          "support": "**How pay is set**\n- The **National Employment Standards** are rights every employee gets. Examples are annual leave and public holidays.\n- An **award** sets the lowest pay for a type of job.\n- An **agreement** or **contract** can give you more. It can’t give you less.\n\n**Bullying** is when someone keeps treating you badly, and it hurts your health. Yelling, put-downs and leaving you out can all be bullying. A boss giving fair feedback is not bullying.\n\n**Discrimination** is being treated worse because of who you are. This includes your race, sex, age or a disability. It is against the law.\n\n**Sexual harassment** is sexual behaviour you don’t want. It could be comments, touching or messages. It is against the law.\n\n**What happens if people break these laws?** They can lose their job. They can be fined. Bosses can have to pay money. Serious bullying is a crime in Victoria.\n\n**How to speak up:**\n1. Write down what happened, and when.\n2. Tell your supervisor or manager.\n3. Use your workplace’s complaints process.\n4. Still not fixed? Get help from outside. Try the Fair Work Ombudsman, WorkSafe or a union.",
+          "core": "**How pay and conditions are set**\n- The **National Employment Standards** (NES) are basic rights for every employee. They cover things like weekly hours, annual leave, sick leave, public holidays and notice if you’re let go.\n- An **award** sets the lowest pay and conditions for a type of job. There are awards for retail, fast food and more.\n- An **enterprise agreement** is made at one workplace. A **contract** is between you and your boss. Both can give you more than the award. Never less.\n- The **Fair Work Commission** helps sort out disputes. It can order someone to stop bullying.\n\n**Bullying** is when someone keeps treating a worker badly, and it puts their health and safety at risk. Yelling, insults, rumours and leaving someone out can all be bullying. Fair feedback from a boss is not bullying.\n\n**Discrimination** is treating someone worse because of their race, sex, age, disability, pregnancy, religion or sexuality. The law bans it.\n\n**Sexual harassment** is sexual behaviour that someone doesn’t want, and that would offend, shame or scare them. It can be comments, jokes, touching, staring or messages.\n\n**What happens if people break these laws?** Workers can be warned or sacked. Bosses can be fined or have to pay money. Serious bullying is a crime in Victoria.\n\n**How to speak up:** keep notes. Tell your supervisor or manager. Use the complaints process at work. If it’s not fixed, take it outside. You can go to Fair Work, WorkSafe, a human rights body, a union or the police.",
+          "extend": "**Pay and conditions** come in layers.\n- The **National Employment Standards** (NES) are basic rights for all employees. They include limits on hours, leave, public holidays, the right to ask for flexible work, and notice if you lose your job.\n- **Awards** set the lowest pay and conditions for each industry or job.\n- **Enterprise agreements** are made at one workplace. Overall, they must leave workers better off than the award.\n- **Contracts** can add to these rights. They can’t take them away.\n- The **Fair Work Commission** settles disputes and approves agreements. It can also order someone to stop bullying.\n\n**Bullying** is repeated, unreasonable behaviour towards a worker that puts their health and safety at risk. It can be spoken, physical, social or online. Fair management, done in a fair way, is not bullying.\n\n**Discrimination** is treating someone worse because of a protected attribute. These include race, sex, age, disability, pregnancy, religion, sexuality and gender identity. Federal and Victorian laws ban it.\n\n**Sexual harassment** is unwelcome sexual behaviour that a reasonable person would expect to offend, shame or scare someone. Employers must take steps to stop it before it happens.\n\n**Consequences** include being sacked, paying money, fines and orders to stop. In Victoria, serious bullying can lead to criminal charges. Employers can be held responsible for their workers’ behaviour if they didn’t try to prevent it.\n\n**Grievances** usually follow steps. Record what happened. Raise it with a supervisor. Make a formal complaint. Then take it to the right outside body."
+        },
+        "vc": [
+          "WRS-U3O2-KK1",
+          "WRS-U3O2-KK3",
+          "WRS-U3O2-KK5",
+          "WRS-U3O2-KK7",
+          "WRS-U3O2-KK8",
+          "WRS-U3O2-KK9",
+          "WRS-U3O2-KK11"
+        ],
+        "vcNote": "The NES, awards, agreements and contracts; characteristics of bullying, discrimination and sexual harassment; legal consequences; grievance processes."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Brodie’s Law",
+        "icon": "lucide:gavel",
+        "body": {
+          "support": "**Brodie Panlock** was 19. She worked at a café in Hawthorn, in Melbourne.\n\nSome workmates bullied her again and again. In **2006**, Brodie took her own life.\n\nThe people who bullied her, and the café owner, were fined under safety laws.\n\nBrodie’s parents wanted a stronger law. They fought for it for years.\n\nIn **2011**, Victoria made a new law. It is called **Brodie’s Law**. Now serious bullying is a **crime**. A person can go to jail for up to **10 years**.\n\nThe law covers all kinds of bullying. That includes bullying online.",
+          "core": "**Brodie Panlock** was 19 and working at a café in Hawthorn, Melbourne. Over a long time, co-workers bullied her. They insulted her, shamed her and scared her. In **2006**, Brodie took her own life.\n\nHer co-workers and the café’s owner were prosecuted under workplace safety laws and fined.\n\nBrodie’s parents, **Damien and Rae Panlock**, believed the law needed to go further. They campaigned for change.\n\nIn **June 2011**, Victoria brought in **Brodie’s Law**. It made **serious bullying a crime**, with a maximum penalty of **10 years in jail**. It covers bullying of every kind, including online. It applies everywhere, not just at work.\n\nBrodie’s Law shows that bullying at work is a safety issue and a legal issue. It can be life or death. It also shows why speaking up early matters.",
+          "extend": "**Brodie Panlock**, 19, worked at a café in Hawthorn, Melbourne. For many months, co-workers bullied her in cruel and shaming ways. In **2006**, she took her own life.\n\nThe co-workers and the café’s owner were charged under workplace safety laws and fined. But there was no crime for the bullying itself.\n\nBrodie’s parents, **Damien and Rae Panlock**, pushed the Victorian Government for change. In **June 2011**, a new law took effect. It is known as **Brodie’s Law**. It made serious bullying a crime, by adding it to the stalking law. The most a person can get is **10 years’ jail**. It covers physical, verbal, mental and online bullying, anywhere.\n\nThe case shows the layers of consequence for bullying. There is discipline at work. There are claims for money and safety charges. And since 2011, there can be criminal charges. It also shows how advocates can change the law, and why employers must act on complaints early."
+        },
+        "source": {
+          "name": "Victorian Government — “Brodie’s Law”",
+          "url": "https://www.vic.gov.au/brodies-law"
+        },
+        "think": {
+          "support": [
+            "What is Brodie’s Law?",
+            "Why did Brodie’s parents want a new law?"
+          ],
+          "core": [
+            "What changed in 2011?",
+            "Why does speaking up early matter?",
+            "Who could a young worker go to if they were being bullied?"
+          ],
+          "extend": [
+            "What are the different kinds of consequences for bullying?",
+            "Why might a criminal law change workplace behaviour?",
+            "What should an employer have done when the bullying started?"
+          ]
+        },
+        "vc": [
+          "WRS-U3O2-KK5",
+          "WRS-U3O2-KK9",
+          "WRS-U3O2-KS4"
+        ],
+        "vcNote": "A real Victorian case showing the characteristics and legal consequences of workplace bullying."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Speak up: the steps",
+      "vc": [
+        "WRS-U3O2-KK11"
+      ],
+      "steps": [
+        {
+          "title": "Record it",
+          "text": "What, when, where, who saw. Keep messages.",
+          "icon": "lucide:notebook-pen"
+        },
+        {
+          "title": "Raise it inside",
+          "text": "Supervisor, manager, then the formal complaints process.",
+          "icon": "lucide:building"
+        },
+        {
+          "title": "Escalate outside",
+          "text": "Fair Work, WorkSafe, a rights commission, a union or police.",
+          "icon": "lucide:external-link"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Who handles what",
+      "docTitle": "WHERE TO GET HELP AT WORK (SUMMARY)",
+      "vc": [
+        "WRS-U3O2-KK11",
+        "WRS-U3O2-KK12"
+      ],
+      "vcNote": "External bodies for escalating unresolved or unlawful issues.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Pay, leave, conditions",
+          "value": "Fair Work Ombudsman",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Ongoing bullying, unfair dismissal",
+          "value": "Fair Work Commission"
+        },
+        {
+          "n": 3,
+          "label": "Unsafe work, including bullying risks",
+          "value": "WorkSafe Victoria"
+        },
+        {
+          "n": 4,
+          "label": "Discrimination, sexual harassment",
+          "value": "Victorian Equal Opportunity and Human Rights Commission, or Australian Human Rights Commission"
+        },
+        {
+          "n": 5,
+          "label": "Serious bullying, assault, threats",
+          "value": "Victoria Police"
+        },
+        {
+          "n": 6,
+          "label": "Advice and support",
+          "value": "A union, or the Young Workers Centre"
+        }
+      ],
+      "note": "Summary only. Check each agency’s website for details.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Money",
+          "note": "Pay and entitlements."
+        },
+        {
+          "n": 2,
+          "label": "Disputes",
+          "note": "Orders and hearings."
+        },
+        {
+          "n": 3,
+          "label": "Safety",
+          "note": "Physical and mental."
+        },
+        {
+          "n": 4,
+          "label": "Rights",
+          "note": "Unlawful treatment."
+        },
+        {
+          "n": 5,
+          "label": "Crime",
+          "note": "Brodie’s Law."
+        },
+        {
+          "n": 6,
+          "label": "Support",
+          "note": "Help deciding what to do."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Your enterprise agreement pays less than the award. Is that allowed?",
+        "options": [
+          "No: agreements can’t leave you worse off",
+          "Yes, always",
+          "Only for casuals",
+          "Only on weekends"
+        ],
+        "answer": 0,
+        "explain": "Agreements and contracts can give more than the award, not less.",
+        "vc": [
+          "WRS-U3O2-KK3"
+        ]
+      },
+      {
+        "q": "Which is **bullying**?",
+        "options": [
+          "Being insulted by a workmate every shift",
+          "Your boss giving fair feedback once",
+          "Being asked to wear safety boots",
+          "Being rostered on a Saturday"
+        ],
+        "answer": 0,
+        "explain": "Bullying is repeated and unreasonable; fair management isn’t.",
+        "vc": [
+          "WRS-U3O2-KK5"
+        ]
+      },
+      {
+        "q": "A manager won’t hire anyone over 50. That’s…",
+        "options": [
+          "Age discrimination",
+          "Fine",
+          "Bullying",
+          "A safety issue"
+        ],
+        "answer": 0,
+        "explain": "Age is a protected attribute.",
+        "vc": [
+          "WRS-U3O2-KK7"
+        ]
+      },
+      {
+        "q": "A workmate keeps sending you sexual jokes you’ve said you don’t want. That’s…",
+        "options": [
+          "Sexual harassment",
+          "Just banter",
+          "Your fault",
+          "Allowed outside work hours"
+        ],
+        "answer": 0,
+        "explain": "Unwelcome sexual conduct is harassment, including messages.",
+        "vc": [
+          "WRS-U3O2-KK8"
+        ]
+      },
+      {
+        "q": "What is usually the **first** step in speaking up?",
+        "options": [
+          "Write down what happened and tell your supervisor",
+          "Post about it online",
+          "Quit straight away",
+          "Do nothing"
+        ],
+        "answer": 0,
+        "explain": "Record it and raise it inside the workplace first, unless it’s unsafe to.",
+        "vc": [
+          "WRS-U3O2-KK11"
+        ]
+      },
+      {
+        "q": "What can happen under Brodie’s Law?",
+        "options": [
+          "Up to 10 years’ jail for serious bullying",
+          "A warning only",
+          "Nothing",
+          "A small fine for the victim"
+        ],
+        "answer": 0,
+        "explain": "Serious bullying became a crime in Victoria in 2011.",
+        "vc": [
+          "WRS-U3O2-KK9"
+        ]
+      },
+      {
+        "q": "Which body can make an order to stop bullying at work?",
+        "options": [
+          "The Fair Work Commission",
+          "The ATO",
+          "Your local council",
+          "The Bureau of Meteorology"
+        ],
+        "answer": 0,
+        "explain": "The Fair Work Commission handles disputes and stop-bullying orders.",
+        "vc": [
+          "WRS-U3O2-KK1"
+        ],
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make a speak-up guide for young workers. Say what bullying, discrimination and sexual harassment are. Write the steps to report a problem. Then use your guide to help a worker in a story.",
+      "core": "Make a “speak up” guide for young workers: what bullying, discrimination and sexual harassment look like, how pay is set, the steps to report a problem, and where to escalate. Then use your guide to advise a worker in a scenario.",
+      "extend": "Create a “speak up” guide for young workers in an industry you choose. Explain how pay and conditions are set, the characteristics and legal consequences of bullying, discrimination and sexual harassment, and the grievance and escalation process. Apply it to a scenario and justify your advice."
+    },
+    "checklist": [
+      "My guide explains bullying, discrimination and sexual harassment",
+      "It says what is NOT bullying",
+      "It explains how pay is set",
+      "It lists the steps to speak up, in order",
+      "I used it to advise a worker in a scenario"
+    ],
+    "levelUp": "Find your industry’s award on the Fair Work website. Write down the junior rate for your age and one other condition, such as breaks or weekend rates.",
+    "vc": [
+      "WRS-U3O2-KK3",
+      "WRS-U3O2-KK5",
+      "WRS-U3O2-KK7",
+      "WRS-U3O2-KK8",
+      "WRS-U3O2-KK11",
+      "WRS-U3O2-KS4"
+    ],
+    "model": {
+      "kind": "Example scenario advice",
+      "text": "**Scenario:** Kai, 16, works at a pizza shop. The assistant manager calls him “useless” in front of customers every shift. Last week he shoved Kai. The manager laughed it off.\n\n**Is it OK?** No. This is repeated, unreasonable behaviour. It puts Kai’s health and safety at risk. That’s bullying. The shove could be assault.\n\n**My advice to Kai:**\n1. Write down each time: date, what was said, who saw.\n2. The manager didn’t help, so tell the owner, in writing.\n3. If nothing changes, contact the Fair Work Commission about a stop-bullying order. For the shove, he can contact WorkSafe or the police.\n4. Talk to a parent or the Young Workers Centre for support.",
+      "why": [
+        "It names the behaviour correctly and explains why it fits.",
+        "The steps go in order: record, raise inside, then escalate.",
+        "Each problem goes to the right body, and it includes support."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Knowing the behaviour",
+        "start": "Vague or wrong definitions.",
+        "good": "Clear definitions with examples.",
+        "great": "Shows what is and isn’t unlawful."
+      },
+      {
+        "skill": "Process",
+        "start": "No clear steps.",
+        "good": "Steps in order, inside then outside.",
+        "great": "Right body for each problem."
+      },
+      {
+        "skill": "Applying it",
+        "start": "Scenario not addressed.",
+        "good": "Sensible advice for the scenario.",
+        "great": "Advice justified with the law."
+      }
+    ],
+    "choices": {
+      "prompt": "Which workplace will your guide be for?",
+      "options": [
+        "Fast food or café",
+        "Retail or supermarket",
+        "A building site or trade",
+        "Aged care, childcare or health"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: The rules for a fair go",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": {
+              "support": "What does an award do?",
+              "core": "Explain the difference between the NES, an award and an agreement.",
+              "extend": "Explain how the NES, awards, agreements and contracts work together to set pay and conditions."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O2-KK1",
+              "WRS-U3O2-KK3"
+            ]
+          },
+          {
+            "q": "What is bullying? Give one example of something that is **not** bullying.",
+            "lines": 3,
+            "vc": [
+              "WRS-U3O2-KK5"
+            ]
+          },
+          {
+            "q": "Name **three** protected attributes, and one example of sexual harassment.",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O2-KK7",
+              "WRS-U3O2-KK8"
+            ]
+          },
+          {
+            "q": "What consequences can there be for breaking these laws?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O2-KK9"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Name it",
+        "pagebreak": true,
+        "choices": [
+          "Bullying",
+          "Discrimination",
+          "Sexual harassment",
+          "Not unlawful"
+        ],
+        "reasonLabel": "Why? Who could help?",
+        "instructions": "Name each situation. Then say who could help.",
+        "vc": [
+          "WRS-U3O2-KK5",
+          "WRS-U3O2-KK7",
+          "WRS-U3O2-KK8",
+          "WRS-U3O2-KS4"
+        ],
+        "cards": [
+          {
+            "from": "Supermarket",
+            "text": "Every shift, a supervisor mocks Jess and hides her name badge.",
+            "answer": "Bullying",
+            "flags": "Repeated, unreasonable; manager, then FWC."
+          },
+          {
+            "from": "Café",
+            "text": "The owner won’t give shifts to a worker after she says she’s pregnant.",
+            "answer": "Discrimination",
+            "flags": "Pregnancy; rights commission."
+          },
+          {
+            "from": "Warehouse",
+            "text": "A co-worker keeps commenting on Ari’s body and asking him out after he said no.",
+            "answer": "Sexual harassment",
+            "flags": "Unwelcome; manager, rights commission."
+          },
+          {
+            "from": "Building site",
+            "text": "The boss tells an apprentice his cuts aren’t straight and shows him how to fix them.",
+            "answer": "Not unlawful",
+            "flags": "Reasonable feedback."
+          },
+          {
+            "from": "Shop",
+            "text": "A manager says “we don’t hire your type” to an Aboriginal applicant.",
+            "answer": "Discrimination",
+            "flags": "Race; rights commission."
+          },
+          {
+            "from": "Group chat",
+            "text": "Workmates post memes mocking a new worker every night.",
+            "answer": "Bullying",
+            "flags": "Online counts too; employer, police if serious.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: Brodie’s Law",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What is Brodie’s Law, and when did it start?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O2-KK9"
+            ]
+          },
+          {
+            "q": "Why did Brodie’s parents campaign for a new law?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O2-KK9"
+            ]
+          },
+          {
+            "q": {
+              "support": "Who could a young worker tell if they were being bullied?",
+              "core": "What should Brodie’s employer have done when the bullying started?",
+              "extend": "Compare the different consequences for bullying: workplace, civil, safety and criminal."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O2-KK11",
+              "WRS-U3O2-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Who handles what",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "Problem",
+          "A real example"
+        ],
+        "instructions": {
+          "support": "For each number, write a real example of that problem.",
+          "core": "For each number, write a realistic example a young worker might face."
+        }
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my speak-up guide",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U3O2-KK5",
+          "WRS-U3O2-KK7",
+          "WRS-U3O2-KK8",
+          "WRS-U3O2-KK11"
+        ],
+        "vcNote": "Explaining unlawful workplace behaviour and grievance processes for young workers.",
+        "prompt": {
+          "support": "Make your guide. Explain **bullying**, **discrimination** and **sexual harassment**. Write the **steps to speak up**. Say **who can help**.",
+          "core": "Make your speak-up guide: what bullying, discrimination and sexual harassment look like (and what isn’t bullying), how pay is set, the steps to speak up, and where to escalate.",
+          "extend": "Create your guide for a chosen industry. Explain how pay is set, the characteristics and consequences of unlawful behaviour, and the full grievance and escalation process."
+        },
+        "plan": [
+          {
+            "label": "Industry and audience:",
+            "lines": 1
+          },
+          {
+            "label": "Sources I checked:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "SPEAK UP AT WORK",
+          "Bullying is…",
+          "It’s NOT bullying when…",
+          "Discrimination is…",
+          "Sexual harassment is…",
+          "What to do:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "three behaviours",
+          "not bullying",
+          "pay",
+          "steps in order",
+          "who helps"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Use your guide: the scenario",
+        "pagebreak": true,
+        "instructions": "Mia, 17, works at a petrol station. Her shift manager makes sexual comments and has started rostering her on the worst shifts since she complained. What should she do? Use your guide.",
+        "vc": [
+          "WRS-U3O2-KK8",
+          "WRS-U3O2-KK11",
+          "WRS-U3O2-KS4"
+        ],
+        "items": [
+          {
+            "q": "What is happening to Mia? Name it.",
+            "lines": 2
+          },
+          {
+            "q": "What should she do, step by step?",
+            "lines": 4
+          },
+          {
+            "q": "Who could she escalate to, and why?",
+            "lines": 2
+          }
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: my award",
+        "pagebreak": true,
+        "instructions": "Find your industry’s award on fairwork.gov.au (try the Pay Calculator).",
+        "items": [
+          {
+            "q": "The award, and the junior rate for my age:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O2-KK3"
+            ]
+          },
+          {
+            "q": "One other condition (breaks, weekend rates, uniforms):",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O2-KK3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know how pay is set.",
+          "I can tell what bullying, discrimination and harassment are.",
+          "I know the steps to speak up.",
+          "I know who to go to for help."
+        ],
+        "questions": [
+          "Something that surprised me:",
+          "Who I’d talk to first if something happened at my work:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students learn how pay and conditions are set (NES, awards, enterprise agreements, contracts) and the Fair Work Commission’s role; the characteristics of bullying, discrimination and sexual harassment; legal consequences for employees and employers; and grievance and escalation processes. The case study is Brodie’s Law (2011), which made serious bullying a crime in Victoria after the death of 19-year-old café worker Brodie Panlock. Students create a “speak up” guide and apply it to a scenario. WRS Unit 3, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "**Read the case study first.** It involves a death by suicide. Brief your wellbeing team and decide how you’ll introduce it.",
+      "Have Lifeline (13 11 14) and Kids Helpline (1800 55 1800) details on the board.",
+      "Check current NES entitlements and the Fair Work Pay Calculator (fairwork.gov.au).",
+      "Know your school’s process if a student discloses harassment or abuse at work."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — How pay is set",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** three situations: legal or not?",
+          "**Watch (5 min):** explainer.",
+          "**Read (20 min):** article + questions.",
+          "**Level Up start (15 min):** find your award."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Name it",
+        "minutes": 50,
+        "steps": [
+          "**Sort (20 min):** bullying, discrimination, harassment or not unlawful.",
+          "**Annotate (15 min):** who handles what.",
+          "**Plan (15 min):** guide audience and sources."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Brodie’s Law",
+        "minutes": 50,
+        "steps": [
+          "**Introduce with care (5 min):** content warning; support details on the board.",
+          "**Case study (25 min).**",
+          "**Guide (20 min):** start the final mission."
+        ]
+      },
+      {
+        "title": "Lesson 4 — Speak up",
+        "minutes": 50,
+        "steps": [
+          "**Finish guide (20 min).**",
+          "**Scenario (20 min):** Mia.",
+          "**Check & reflect (10 min):** sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "NES = minimum entitlements; awards = minimum pay and conditions by industry; agreements/contracts can add, never undercut.",
+      "Fair Work Commission: disputes, agreements, unfair dismissal, stop-bullying orders.",
+      "Bullying: repeated, unreasonable, risk to health and safety; reasonable management action is not bullying.",
+      "Discrimination: less favourable treatment because of a protected attribute. Sexual harassment: unwelcome sexual conduct.",
+      "Consequences: discipline, dismissal, compensation, fines, orders; serious bullying is a crime in Victoria (Brodie’s Law).",
+      "Grievances: record → supervisor → formal complaint → external body."
+    ],
+    "differentiation": {
+      "support": [
+        "Guide template with headings.",
+        "Fewer sort cards.",
+        "Scenario answered as a class first."
+      ],
+      "extend": [
+        "Positive duty on employers.",
+        "Compare consequences (case study).",
+        "Find award conditions (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U3O2-KK1",
+        "evidence": "Outlines the NES and the Fair Work Commission’s role (questions)."
+      },
+      {
+        "vc": "WRS-U3O2-KK3",
+        "evidence": "Explains awards, agreements and contracts (questions, guide, Level Up)."
+      },
+      {
+        "vc": "WRS-U3O2-KK5",
+        "evidence": "Describes characteristics of bullying, including what isn’t bullying (sort, guide)."
+      },
+      {
+        "vc": "WRS-U3O2-KK7",
+        "evidence": "Identifies protected attributes and discrimination (sort, guide)."
+      },
+      {
+        "vc": "WRS-U3O2-KK8",
+        "evidence": "Describes characteristics of sexual harassment (sort, scenario)."
+      },
+      {
+        "vc": "WRS-U3O2-KK9",
+        "evidence": "Outlines legal consequences (questions, case study)."
+      },
+      {
+        "vc": "WRS-U3O2-KK11",
+        "evidence": "Explains grievance and escalation processes (guide, scenario)."
+      },
+      {
+        "vc": "WRS-U3O2-KS4",
+        "evidence": "Applies knowledge to scenarios and case studies (sort, scenario)."
+      },
+      {
+        "vc": "WRS-U3O2-KK10",
+        "evidence": "Discusses issues affecting young workers (scenario, guide).",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U3O2-KK12",
+        "evidence": "Explains how statutory bodies enforce workplace rights (annotation).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** Jess — bullying; pregnant worker — discrimination; Ari — sexual harassment; apprentice feedback — not unlawful (reasonable management action); “your type” — race discrimination; group chat memes — bullying (online).\n\n**Case study:** Brodie Panlock, 19, was bullied by co-workers at a Hawthorn café and died in 2006; co-workers and the owner were prosecuted under OHS laws and fined; her parents campaigned; Brodie’s Law (Crimes Amendment (Bullying) Act 2011) took effect in June 2011, making serious bullying a crime with up to 10 years’ jail, covering physical, verbal, psychological and cyberbullying in any setting.\n\n**Scenario (Mia):** sexual harassment, plus possible victimisation for complaining; record it, raise with a more senior manager or owner in writing, use the complaints policy; escalate to the Victorian Equal Opportunity and Human Rights Commission or the Australian Human Rights Commission; support from a union or the Young Workers Centre.",
+    "resources": [
+      {
+        "label": "Victorian Government — Brodie’s Law",
+        "url": "https://www.vic.gov.au/brodies-law"
+      },
+      {
+        "label": "Fair Work Ombudsman — National Employment Standards",
+        "url": "https://www.fairwork.gov.au/employment-conditions/national-employment-standards"
+      },
+      {
+        "label": "Fair Work Commission — workplace bullying",
+        "url": "https://www.fwc.gov.au/"
+      },
+      {
+        "label": "Victorian Equal Opportunity and Human Rights Commission",
+        "url": "https://www.humanrights.vic.gov.au/"
+      },
+      {
+        "label": "Young Workers Centre",
+        "url": "https://www.youngworkers.org.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Suicide is part of this case study.** Give a content warning, avoid detail about how Brodie died, keep support numbers visible and watch for students who may be affected.",
+      "**Disclosures are likely.** Students may describe harassment or underpayment. Follow mandatory reporting and wellbeing processes; refer rather than advise on their case.",
+      "**Check entitlements yearly.** NES and award details change.",
+      "**Overlap:** Rights at Work (Literacy, Unit 3) covers rights information texts. This course has its own WRS task and should not be used as evidence for Literacy, or vice versa."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a guide template and a class-supported scenario.",
+      "core": "Aimed at about Years 5–6 reading: NES and awards, unlawful behaviour, consequences, steps and a scenario.",
+      "extend": "Aimed at about Year 7 and up: layered pay system, positive duty, comparing consequences and an industry guide."
+    }
+  }
+}

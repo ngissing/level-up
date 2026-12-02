@@ -1,0 +1,862 @@
+{
+  "id": "vm-healthy-workplace",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "Some workplaces feel good. People help each other. The boss listens. Other workplaces feel bad. People are stressed and rude. What makes the difference? And what is your part in it?",
+      "core": "Two cafés on the same street. In one, staff help each other, the manager listens, and people stay for years. In the other, people are stressed, snap at each other and quit after a month. What makes a workplace healthy? Who keeps it that way? And what’s your part in it?",
+      "extend": "A healthy workplace isn’t just about hard hats and first aid kits. It’s about culture, respect, balance and mental health. Victoria now requires employers to manage risks to workers’ mental health, just like physical hazards. Learn what makes a workplace healthy, who enforces the rules, and what you bring to the team."
+    },
+    "why": {
+      "support": "A healthy workplace keeps you safe and happy at work.",
+      "core": "You’ll spend a lot of your life at work. Knowing what a healthy workplace looks like helps you spot a good one and help keep it that way.",
+      "extend": "Healthy workplaces are safer and more productive. Knowing the expectations, your rights and the agencies that protect them helps you thrive and contribute."
+    },
+    "canDo": {
+      "support": [
+        "I can say what a healthy workplace is like.",
+        "I can name what bosses expect from workers.",
+        "I can name my rights at work.",
+        "I can say how I can help my workplace."
+      ],
+      "core": [
+        "I can describe a healthy, respectful workplace culture.",
+        "I can explain what employers expect and what my rights are.",
+        "I can explain the role of agencies like WorkSafe and Fair Work.",
+        "I can suggest ways to help make a workplace healthy."
+      ],
+      "extend": [
+        "I can analyse the characteristics of a healthy, harmonious workplace.",
+        "I can explain how employer and employee expectations affect success.",
+        "I can explain the roles of statutory bodies.",
+        "I can propose and justify ways to contribute to a positive workplace."
+      ]
+    },
+    "showIt": "Do a workplace health check: rate a workplace, then recommend three changes and three things you’d do yourself.",
+    "vocab": [
+      {
+        "word": "workplace culture",
+        "meaning": "the way people at a workplace usually act and treat each other",
+        "example": "The workplace culture is friendly."
+      },
+      {
+        "word": "wellbeing",
+        "meaning": "feeling well in body and mind",
+        "example": "The boss cares about our wellbeing."
+      },
+      {
+        "word": "work–life balance",
+        "meaning": "having time for work and for the rest of your life",
+        "example": "Good rosters help work–life balance."
+      },
+      {
+        "word": "work ethic",
+        "meaning": "how hard and well you work",
+        "example": "She has a strong work ethic."
+      },
+      {
+        "word": "hazard",
+        "meaning": "something that could hurt someone",
+        "example": "A wet floor is a hazard."
+      },
+      {
+        "word": "inclusion",
+        "meaning": "making sure everyone is welcome and can take part",
+        "example": "Inclusion means no one is left out."
+      },
+      {
+        "word": "psychosocial hazard",
+        "meaning": "something at work that can harm mental health, like bullying or too much work",
+        "example": "Bullying is a psychosocial hazard.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "statutory body",
+        "meaning": "a government agency set up by law",
+        "example": "WorkSafe is a statutory body.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Healthy Workplaces in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Healthy Workplaces",
+        "sub": "What a good place to work looks like.",
+        "icon": "lucide:sprout",
+        "say": "Healthy workplaces. What a good place to work looks like."
+      },
+      {
+        "kind": "big",
+        "title": "Good culture",
+        "text": "Respect. Teamwork. Being heard. Feeling safe.",
+        "icon": "lucide:sun",
+        "say": "A healthy workplace has a good culture. Respect. Teamwork. Being heard. Feeling safe.",
+        "vc": [
+          "WRS-U3O1-KK4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Balance",
+        "text": "Fair rosters. Real breaks. Time off.",
+        "icon": "lucide:scale",
+        "say": "It has balance. Fair rosters. Real breaks. Time to rest, so people don’t burn out.",
+        "vc": [
+          "WRS-U3O1-KK5"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Your part",
+        "text": "On time. Right gear. Do the job well. Respect others.",
+        "icon": "lucide:hard-hat",
+        "say": "You have a part too. Be on time. Wear the right gear. Do the job well. Respect others.",
+        "vc": [
+          "WRS-U3O1-KK6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "1 Dec 2025",
+        "title": "Victorian employers must now manage risks to workers’ mental health",
+        "sub": "Psychological Health Regulations. Source: WorkSafe Victoria",
+        "say": "Since the first of December twenty twenty-five, Victorian employers must find and control risks to workers’ mental health.",
+        "vc": [
+          "WRS-U3O1-KK2",
+          "WRS-U3O1-KK4"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "Who to call",
+        "steps": [
+          "Safety: WorkSafe Victoria",
+          "Pay and conditions: Fair Work Ombudsman",
+          "Discrimination: Equal Opportunity Commission"
+        ],
+        "say": "Who protects you? WorkSafe for safety. The Fair Work Ombudsman for pay and conditions. The Equal Opportunity Commission for discrimination.",
+        "vc": [
+          "WRS-U3O1-KK2"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Do a health check on a workplace.",
+        "icon": "lucide:clipboard-check",
+        "say": "Your mission. Do a health check on a workplace."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "What makes a workplace healthy",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "A **healthy workplace** is safe for your body and your mind.\n\n**What it looks like:**\n- People treat each other with respect.\n- People help each other.\n- The boss listens.\n- Everyone is welcome.\n- People get breaks and time off.\n\n**What bosses expect from you:**\n- Be on time.\n- Work hard and do the job well.\n- Wear the right clothes and safety gear.\n- Use tools safely.\n- Be polite.\n\n**Your rights:**\n- A safe workplace.\n- Respect from others.\n- Training.\n- Sometimes, you can ask for hours that fit your life.\n\n**Who helps:**\n- **WorkSafe Victoria**: safety.\n- **Fair Work Ombudsman**: pay and conditions.\n- **Equal Opportunity Commission**: being treated unfairly because of who you are.\n\nWhen bosses and workers both do their part, the workplace does well.",
+          "core": "A **healthy workplace** keeps people’s bodies and minds safe.\n\n**Signs of a healthy culture:**\n- Respectful, friendly relationships.\n- Good teamwork and clear communication.\n- Managers who listen and support staff.\n- **Inclusion**: everyone is welcome.\n- Safe equipment and training.\n\n**Work–life balance.** Fair rosters, real breaks and time off stop people burning out. Tired workers make more mistakes.\n\n**What employers expect from you:**\n- A strong **work ethic**.\n- Being on time and reliable.\n- Good behaviour and loyalty.\n- The right clothing and safety gear.\n- Using equipment safely.\n\n**Your rights include:**\n- A safe workplace.\n- Respectful relationships with workmates and bosses.\n- Training and the chance to grow.\n- In some cases, asking for flexible hours.\n\n**Who protects these rights?**\n- **WorkSafe Victoria** enforces health and safety laws.\n- **Safe Work Australia** sets national safety policy.\n- The **Fair Work Ombudsman** deals with pay and conditions.\n- Two **human rights commissions** (one for Victoria, one for Australia) deal with discrimination.\n- **Unions** speak up for workers. **Employer groups** speak up for businesses.\n\nWhen bosses and workers both do their part, the business does better. People stay longer too.",
+          "extend": "A **healthy workplace** protects people’s bodies and minds. It is supportive, safe and fair, and everyone is welcome.\n\n**Culture.** In a healthy culture, people are respectful and talk clearly. Teamwork comes easily. Managers back their staff. Diversity is valued, not just put up with.\n\n**Work–life balance.** Fair rosters, breaks, leave and limits on overtime reduce mental fatigue. Both sides gain. Tired workers make errors, get hurt and quit.\n\n**Expectations go both ways.** Employers expect a strong work ethic and loyalty. They expect you to be on time, act professionally, dress right and use equipment safely. Workers can expect a safe workplace and respect. They can also expect training, chances to grow and, in some cases, flexible hours. When both sides deliver, the workplace succeeds.\n\n**Who sets and enforces the rules?**\n- **Safe Work Australia** writes national safety policy.\n- **WorkSafe Victoria** enforces safety laws in Victoria.\n- The **Fair Work Ombudsman** enforces pay and conditions.\n- Two **human rights commissions**, one Victorian and one national, handle discrimination and harassment complaints.\n\n**Advocates.** Unions speak up for workers. Employer groups speak up for businesses."
+        },
+        "vc": [
+          "WRS-U3O1-KK2",
+          "WRS-U3O1-KK4",
+          "WRS-U3O1-KK5",
+          "WRS-U3O1-KK6",
+          "WRS-U3O1-KK7",
+          "WRS-U3O1-KS2"
+        ],
+        "vcNote": "Characteristics of a healthy workplace, work–life balance, employer expectations, employee rights and the roles of statutory bodies."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Mental health is now a safety issue",
+        "icon": "lucide:brain",
+        "body": {
+          "support": "In Victoria, bosses have always had to keep workers safe. That meant things like wet floors and sharp tools.\n\nOn **1 December 2025**, new rules started. Now bosses must also look after workers’ **mental health**.\n\nThey must find things at work that could harm mental health. Then they must fix them, and keep checking.\n\nThese things include:\n- too much work.\n- no say in how you do your job.\n- not getting support.\n- bullying.\n- sexual harassment.\n- people being aggressive or violent.\n\n**WorkSafe Victoria** makes sure bosses follow the rules.",
+          "core": "For years, Victorian bosses have had to protect workers from physical dangers, like machines and chemicals. On **1 December 2025**, new rules started. They are about **psychological health**: the health of your mind.\n\nNow employers must **find** things at work that could harm mental health. These are called **psychosocial hazards**. Employers must **control** them. Then they must **check** that it’s working.\n\nHere are some examples:\n- too much work, too fast.\n- no say in how you do your job.\n- poor support from managers.\n- poor relationships at work.\n- bullying and sexual harassment.\n- aggression or violence.\n\n**WorkSafe Victoria** makes sure employers follow the rules.\n\nThe idea is simple. A workplace isn’t healthy if people are physically safe but burnt out, bullied or scared.",
+          "extend": "On **1 December 2025**, new rules about **psychological health** at work began in Victoria. They apply to every Victorian employer.\n\nEmployers must **find** psychosocial hazards. These are parts of work that can harm mental health. Employers must **control** the risks as far as they reasonably can. Then they must **review** those controls.\n\nExamples include high job demands and low job control. Others are poor support, poor relationships, bullying and sexual harassment. Aggression and violence count too.\n\n**WorkSafe Victoria** enforces the rules. It also wrote a guide to help employers.\n\nThe change treats mental health like physical safety. A hazard is a hazard, whether it hurts a hand or a mind. It also shows that culture, workload and relationships are not ‘soft’ issues. They are legal duties. Workers still have duties too. They must follow reasonable instructions, respect others and report hazards."
+        },
+        "source": {
+          "name": "WorkSafe Victoria — “New regulations make psychological health a priority” (2025)",
+          "url": "https://www.worksafe.vic.gov.au/news/2025-12/new-regulations-make-psychological-health-priority"
+        },
+        "think": {
+          "support": [
+            "What changed on 1 December 2025?",
+            "Name two things that can harm mental health at work."
+          ],
+          "core": [
+            "What must employers now do?",
+            "Which hazard do you think is most common for young workers? Why?",
+            "How does culture link to mental health?"
+          ],
+          "extend": [
+            "Why treat mental health like physical safety?",
+            "What responsibilities do workers still have?",
+            "How could a small business, like a café, control high job demands?"
+          ]
+        },
+        "vc": [
+          "WRS-U3O1-KK2",
+          "WRS-U3O1-KK4",
+          "WRS-U3O1-KS4"
+        ],
+        "vcNote": "A real change in workplace law showing a statutory body’s role and the link between culture and wellbeing."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Expectations go both ways",
+      "vc": [
+        "WRS-U3O1-KK6",
+        "WRS-U3O1-KK7",
+        "WRS-U3O1-KK8"
+      ],
+      "steps": [
+        {
+          "title": "Employer gives",
+          "text": "Safety, respect, training, fair rosters.",
+          "icon": "lucide:building-2"
+        },
+        {
+          "title": "Worker gives",
+          "text": "Work ethic, punctuality, safe work, respect.",
+          "icon": "lucide:hard-hat"
+        },
+        {
+          "title": "Everyone gets",
+          "text": "A workplace that succeeds, and people who stay.",
+          "icon": "lucide:trophy"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Reading a workplace health check",
+      "docTitle": "WORKPLACE HEALTH CHECK: RIVERSIDE CAFÉ (EXAMPLE)",
+      "vc": [
+        "WRS-U3O1-KK4",
+        "WRS-U3O1-KK5",
+        "WRS-U3O1-KS2"
+      ],
+      "vcNote": "Evaluating a workplace against the characteristics of a healthy workplace.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Respect and teamwork",
+          "value": "4/5: staff help each other in the rush.",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Balance",
+          "value": "2/5: breaks often skipped on weekends."
+        },
+        {
+          "n": 3,
+          "label": "Safety",
+          "value": "4/5: training given; one slippery floor spot."
+        },
+        {
+          "n": 4,
+          "label": "Inclusion",
+          "value": "3/5: new staff not always shown around."
+        },
+        {
+          "n": 5,
+          "label": "Top recommendation",
+          "value": "Roster breaks on the weekend sheet so they happen."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Culture",
+          "note": "Evidence for the score."
+        },
+        {
+          "n": 2,
+          "label": "Balance",
+          "note": "Fatigue risk."
+        },
+        {
+          "n": 3,
+          "label": "Safety",
+          "note": "Physical hazards."
+        },
+        {
+          "n": 4,
+          "label": "Inclusion",
+          "note": "Is everyone welcome?"
+        },
+        {
+          "n": 5,
+          "label": "Action",
+          "note": "Specific, doable fix."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is a sign of a **healthy** workplace culture?",
+        "options": [
+          "People help each other and the boss listens",
+          "People are scared to speak up",
+          "Breaks are always skipped",
+          "New staff are ignored"
+        ],
+        "answer": 0,
+        "explain": "Respect, support and teamwork mark a healthy culture.",
+        "vc": [
+          "WRS-U3O1-KK4"
+        ]
+      },
+      {
+        "q": "Which is an **employer expectation** of workers?",
+        "options": [
+          "Being on time",
+          "Free lunch",
+          "Choosing your own pay",
+          "Skipping training"
+        ],
+        "answer": 0,
+        "explain": "Punctuality is a common expectation.",
+        "vc": [
+          "WRS-U3O1-KK6"
+        ]
+      },
+      {
+        "q": "Who enforces health and safety laws in Victoria?",
+        "options": [
+          "WorkSafe Victoria",
+          "The ATO",
+          "Centrelink",
+          "The local council"
+        ],
+        "answer": 0,
+        "explain": "WorkSafe is Victoria’s safety regulator.",
+        "vc": [
+          "WRS-U3O1-KK2"
+        ]
+      },
+      {
+        "q": "Why does **work–life balance** matter?",
+        "options": [
+          "Tired workers make more mistakes and burn out",
+          "It doesn’t",
+          "So you can work more overtime",
+          "It only matters for bosses"
+        ],
+        "answer": 0,
+        "explain": "Balance reduces mental fatigue.",
+        "vc": [
+          "WRS-U3O1-KK5"
+        ]
+      },
+      {
+        "q": "Since 1 December 2025, Victorian employers must also manage risks to…",
+        "options": [
+          "Workers’ mental health",
+          "Workers’ phone bills",
+          "Customers’ cars",
+          "The weather"
+        ],
+        "answer": 0,
+        "explain": "The Psychological Health Regulations cover psychosocial hazards.",
+        "vc": [
+          "WRS-U3O1-KK2"
+        ]
+      },
+      {
+        "q": "Which is a **psychosocial hazard**?",
+        "options": [
+          "Bullying",
+          "A first aid kit",
+          "A fair roster",
+          "A team lunch"
+        ],
+        "answer": 0,
+        "explain": "Psychosocial hazards can harm mental health.",
+        "vc": [
+          "WRS-U3O1-KK4"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Pick a workplace. Rate it on respect, balance, safety and inclusion. Write three ways to make it better. Write three things you would do to help.",
+      "core": "Do a workplace health check on a real or made-up workplace. Rate it on culture, balance, safety and inclusion with evidence, recommend three changes, and say three things you’d do to keep it healthy.",
+      "extend": "Evaluate a real or simulated workplace against the characteristics of a healthy, collaborative workplace. Justify three recommendations for the employer, three personal contributions, and name the body you’d contact if a problem wasn’t fixed."
+    },
+    "checklist": [
+      "I rated respect, balance, safety and inclusion",
+      "Each rating has evidence",
+      "I recommended three changes",
+      "I listed three things I’d do myself",
+      "I named who to contact if a problem isn’t fixed"
+    ],
+    "levelUp": "Compare your workplace with the WorkSafe list of psychosocial hazards. Which hazard is the biggest risk there, and how could it be controlled?",
+    "vc": [
+      "WRS-U3O1-KK2",
+      "WRS-U3O1-KK4",
+      "WRS-U3O1-KK5",
+      "WRS-U3O1-KK6",
+      "WRS-U3O1-KS2",
+      "WRS-U3O1-KS3",
+      "WRS-U3O1-KS4"
+    ],
+    "model": {
+      "kind": "Example workplace health check",
+      "text": "**Workplace:** the school canteen, where I volunteer on Fridays.\n\n**Respect and teamwork: 4/5.** Everyone pitches in at lunch rush.\n**Balance: 3/5.** Volunteers often stay late to clean up.\n**Safety: 3/5.** The fryer has no sign. Gloves sometimes run out.\n**Inclusion: 4/5.** New volunteers get a buddy.\n\n**Three changes:**\n1. Put a “hot” sign on the fryer.\n2. Keep a box of spare gloves.\n3. Share the clean-up so no one stays late.\n\n**What I’ll do:** turn up on time, wear gloves every time, and show new volunteers around.\n\n**If it’s not fixed:** tell the canteen manager first. For a safety risk, WorkSafe Victoria.",
+      "why": [
+        "Every score has a specific piece of evidence.",
+        "The changes are small, specific and doable.",
+        "It includes the writer’s own part, and who to go to next."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Evaluation",
+        "start": "Scores with no evidence.",
+        "good": "Four areas rated with evidence.",
+        "great": "Links scores to wellbeing or hazards."
+      },
+      {
+        "skill": "Recommendations",
+        "start": "Vague ideas.",
+        "good": "Three specific changes.",
+        "great": "Each change justified."
+      },
+      {
+        "skill": "My part and help",
+        "start": "Missing.",
+        "good": "Three personal actions and a contact.",
+        "great": "Right agency for the problem."
+      }
+    ],
+    "choices": {
+      "prompt": "Which workplace will you check?",
+      "options": [
+        "My part-time job",
+        "My work placement",
+        "A sports club or volunteer group",
+        "Our school or classroom as a workplace"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: What makes a workplace healthy",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **three** signs of a healthy workplace culture.",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O1-KK4"
+            ]
+          },
+          {
+            "q": "List **three** things employers expect from workers, and **three** rights workers have.",
+            "lines": 3,
+            "vc": [
+              "WRS-U3O1-KK6",
+              "WRS-U3O1-KK7"
+            ]
+          },
+          {
+            "q": {
+              "support": "Who helps with safety? Who helps with pay?",
+              "core": "Match each agency to its job: WorkSafe, Fair Work Ombudsman, Equal Opportunity Commission.",
+              "extend": "Explain the different roles of Safe Work Australia and WorkSafe Victoria."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O1-KK2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Healthy or not?",
+        "pagebreak": true,
+        "choices": [
+          "Healthy",
+          "Unhealthy"
+        ],
+        "reasonLabel": "Why? What would fix it?",
+        "instructions": "Is each one a sign of a healthy or unhealthy workplace? Say why, and what would fix it.",
+        "vc": [
+          "WRS-U3O1-KK4",
+          "WRS-U3O1-KS4"
+        ],
+        "cards": [
+          {
+            "from": "Supermarket",
+            "text": "New staff get a buddy for their first three shifts.",
+            "answer": "Healthy",
+            "flags": "Inclusion and support."
+          },
+          {
+            "from": "Café",
+            "text": "Staff skip breaks every weekend because it’s too busy.",
+            "answer": "Unhealthy",
+            "flags": "Fatigue; roster breaks."
+          },
+          {
+            "from": "Building site",
+            "text": "The boss jokes about workers’ accents in front of everyone.",
+            "answer": "Unhealthy",
+            "flags": "Disrespect; may be discrimination."
+          },
+          {
+            "from": "Factory",
+            "text": "Workers are trained before using new machines.",
+            "answer": "Healthy",
+            "flags": "Safe use of equipment."
+          },
+          {
+            "from": "Office",
+            "text": "The manager asks the team for ideas before changing rosters.",
+            "answer": "Healthy",
+            "flags": "Job control and respect."
+          },
+          {
+            "from": "Shop",
+            "text": "One worker is given all the hard jobs as a ‘joke’.",
+            "answer": "Unhealthy",
+            "flags": "Could be bullying.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: mental health is now a safety issue",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What changed in Victoria on 1 December 2025?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O1-KK2"
+            ]
+          },
+          {
+            "q": "Name **three** psychosocial hazards.",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O1-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "Who makes sure bosses follow the rules?",
+              "core": "How could a café reduce one of these hazards?",
+              "extend": "Why might lawmakers treat mental health like physical safety? What do workers still need to do?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O1-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Reading a workplace health check",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it matter?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the health check. Use the word bank. Say what it shows.",
+          "core": "Each number marks part of the health check. Say what it shows, and why it matters for wellbeing."
+        },
+        "wordBank": {
+          "support": [
+            "teamwork",
+            "breaks",
+            "safety",
+            "welcome",
+            "a fix"
+          ]
+        }
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my workplace health check",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U3O1-KK4",
+          "WRS-U3O1-KK6",
+          "WRS-U3O1-KS2",
+          "WRS-U3O1-KS3"
+        ],
+        "vcNote": "Evaluating a workplace and proposing ways to contribute to a positive workplace environment.",
+        "prompt": {
+          "support": "Pick a workplace. Rate **respect**, **balance**, **safety** and **inclusion** out of 5. Give a reason for each. Write **3 changes** and **3 things you’d do**.",
+          "core": "Do your health check. Rate four areas with evidence, recommend three changes, list three things you’d do, and say who you’d contact if a problem wasn’t fixed.",
+          "extend": "Evaluate your workplace against the characteristics of a healthy workplace. Justify three recommendations and three personal contributions, and name the right body to contact for an unresolved issue."
+        },
+        "plan": [
+          {
+            "label": "Workplace:",
+            "lines": 1
+          },
+          {
+            "label": "Who I’d contact if it wasn’t fixed:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Respect and teamwork: /5.",
+          "Balance: /5.",
+          "Safety: /5.",
+          "Inclusion: /5.",
+          "Three changes:",
+          "What I’ll do:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "four ratings",
+          "evidence",
+          "three changes",
+          "my part",
+          "who to contact"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: the biggest hazard",
+        "pagebreak": true,
+        "instructions": "Look at WorkSafe Victoria’s list of psychosocial hazards.",
+        "items": [
+          {
+            "q": "The biggest psychosocial hazard in my workplace, and why:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O1-KK4"
+            ]
+          },
+          {
+            "q": "How it could be controlled:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O1-KS3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know what a healthy workplace looks like.",
+          "I know what employers expect.",
+          "I know my rights and who protects them.",
+          "I know how I can help."
+        ],
+        "questions": [
+          "What I’ll look for in my next workplace:",
+          "One habit I’ll bring to work:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students analyse the characteristics of a healthy, collaborative workplace (culture, work–life balance, safety, inclusion), employer expectations and employee rights, and the roles of statutory and policy bodies. The case study is Victoria’s Occupational Health and Safety (Psychological Health) Regulations, in effect from 1 December 2025. Students complete a workplace health check with recommendations and personal contributions. WRS Unit 3, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "Check WorkSafe Victoria’s current guidance on psychosocial hazards.",
+      "Have a made-up workplace scenario ready for students without a job or placement.",
+      "Know your school’s process if a student discloses unsafe or exploitative work."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Healthy workplaces",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** best and worst places you’ve worked, played or volunteered.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** healthy or not?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — Mental health at work",
+        "minutes": 50,
+        "steps": [
+          "**Case study (20 min):** Psychological Health Regulations.",
+          "**Annotate (10 min):** health check example.",
+          "**Gather evidence (20 min):** for their chosen workplace."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Health check",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min).**",
+          "**Level Up (10 min):** the biggest hazard.",
+          "**Check & reflect (10 min):** sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Healthy workplaces: respect, teamwork, support, inclusion, safety, balance.",
+      "Employer expectations: work ethic, loyalty, conduct, punctuality, clothing, safe equipment use.",
+      "Employee rights: safety, respectful relationships, training and development, sometimes flexible work.",
+      "Bodies: Safe Work Australia (policy), WorkSafe Victoria (enforcement), FWO (pay and conditions), VEOHRC and AHRC (discrimination). Unions and employer associations advocate.",
+      "From 1 Dec 2025, Victorian employers must identify, control and review psychosocial hazards."
+    ],
+    "differentiation": {
+      "support": [
+        "Use the made-up café scenario.",
+        "Word bank and fewer sort cards.",
+        "Sentence starters for ratings."
+      ],
+      "extend": [
+        "Distinguish policy bodies from regulators.",
+        "Control a psychosocial hazard (Level Up).",
+        "Justify recommendations."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U3O1-KK2",
+        "evidence": "Explains the roles of statutory and policy bodies (questions, health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KK4",
+        "evidence": "Describes characteristics of a healthy workplace culture (sort, health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KK5",
+        "evidence": "Explains work–life balance and fatigue (health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KK6",
+        "evidence": "Identifies employer expectations and personal responsibilities (questions, health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KK7",
+        "evidence": "Identifies employee rights (questions)."
+      },
+      {
+        "vc": "WRS-U3O1-KS2",
+        "evidence": "Analyses and evaluates a workplace environment (health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KS3",
+        "evidence": "Proposes and justifies ways to contribute to a positive workplace (health check)."
+      },
+      {
+        "vc": "WRS-U3O1-KS4",
+        "evidence": "Applies knowledge to real and simulated scenarios (sort, case study)."
+      },
+      {
+        "vc": "WRS-U3O1-KK8",
+        "evidence": "Explains how expectations and work habits affect success.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U3O1-KK10",
+        "evidence": "Discusses diversity and inclusion in the workplace.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** buddy system — healthy; skipped breaks — unhealthy (roster breaks); accent jokes — unhealthy (disrespect, possible discrimination); training — healthy; asking for ideas — healthy (job control); all hard jobs as a ‘joke’ — unhealthy (possible bullying).\n\n**Case study:** from 1 December 2025, the OHS (Psychological Health) Regulations 2025 require Victorian employers to identify psychosocial hazards, control risks so far as reasonably practicable, and review controls; hazards include high job demands, low job control, poor support, poor relationships, bullying, sexual harassment, aggression or violence; WorkSafe Victoria enforces.",
+    "resources": [
+      {
+        "label": "WorkSafe Victoria — New regulations make psychological health a priority",
+        "url": "https://www.worksafe.vic.gov.au/news/2025-12/new-regulations-make-psychological-health-priority"
+      },
+      {
+        "label": "WorkSafe Victoria — Young workers",
+        "url": "https://www.worksafe.vic.gov.au/young-workers"
+      },
+      {
+        "label": "Safe Work Australia",
+        "url": "https://www.safeworkaustralia.gov.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Students in poor workplaces.** The sort and health check may surface real problems. Refer rather than advise on specific cases.",
+      "**Not everyone has a job.** The canteen, sports club or a made-up café works just as well.",
+      "**Rules change.** Check WorkSafe’s current guidance before teaching.",
+      "**Overlap:** Rights at Work (Literacy) covers rights texts. This course has its own WRS task; don’t reuse work across the two."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a made-up workplace and rating starters.",
+      "core": "Aimed at about Years 5–6 reading: culture, balance, expectations, rights, agencies and a health check.",
+      "extend": "Aimed at about Year 7 and up: policy vs regulator, psychosocial hazard controls and justified recommendations."
+    }
+  }
+}
