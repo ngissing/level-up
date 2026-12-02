@@ -27,37 +27,37 @@
         "I can explain how to report and escalate a problem."
       ],
       "extend": [
-        "I can explain how pay and conditions are set, and the Fair Work Commission’s role.",
-        "I can describe the characteristics of bullying, discrimination and sexual harassment.",
-        "I can outline legal consequences for employees and employers.",
-        "I can apply grievance processes to real scenarios."
+        "I can explain how pay is set, and the Fair Work Commission’s role.",
+        "I can describe bullying, discrimination and sexual harassment.",
+        "I can outline the legal consequences.",
+        "I can apply grievance processes to scenarios."
       ]
     },
     "showIt": "Make a “speak up” guide for young workers, then use it to solve a workplace scenario.",
     "vocab": [
       {
         "word": "award",
-        "meaning": "the legal minimum pay and conditions for a type of job",
+        "meaning": "the lowest legal pay and conditions for a type of job",
         "example": "The award sets the weekend rate."
       },
       {
         "word": "National Employment Standards",
-        "meaning": "minimum rights every employee gets, like leave and public holidays",
+        "meaning": "basic rights every employee gets, like leave",
         "example": "Annual leave is in the National Employment Standards."
       },
       {
         "word": "bullying",
-        "meaning": "repeated, unreasonable behaviour that puts someone’s health and safety at risk",
+        "meaning": "repeated, unreasonable behaviour that risks someone’s health and safety",
         "example": "Being yelled at every shift is bullying."
       },
       {
         "word": "discrimination",
-        "meaning": "treating someone worse because of their race, sex, age, disability or similar",
+        "meaning": "treating someone worse because of their race, sex, age or similar",
         "example": "Not hiring someone because of their age is discrimination."
       },
       {
         "word": "sexual harassment",
-        "meaning": "unwelcome sexual behaviour that offends, humiliates or scares someone",
+        "meaning": "unwelcome sexual behaviour that offends or scares someone",
         "example": "Sexual comments about a workmate are sexual harassment."
       },
       {
@@ -67,7 +67,7 @@
       },
       {
         "word": "enterprise agreement",
-        "meaning": "a deal on pay and conditions made at one workplace",
+        "meaning": "a pay deal made at one workplace",
         "example": "Our enterprise agreement pays more than the award.",
         "levels": [
           "core",
@@ -76,7 +76,7 @@
       },
       {
         "word": "escalate",
-        "meaning": "take a problem to someone higher up",
+        "meaning": "take a problem higher up",
         "example": "When nothing changed, I escalated it to the Fair Work Commission.",
         "levels": [
           "extend"

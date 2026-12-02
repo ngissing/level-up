@@ -4,7 +4,7 @@ import QRCode from 'qrcode';
 import { html, icon, md, mdInline, raw, mdLines } from '../html.js';
 import { head, sticker } from './layout.js';
 import { phone, flow, documentCard } from './diagrams.js';
-import { content, workbookSheets, workbookBlocks } from '../content.js';
+import { content, workbookSheets, workbookBlocks, curriculumLabel, skillStudy } from '../content.js';
 import { LEVELS } from '../levels.js';
 import { PROGRAMS, familyOf } from '../programs.js';
 
@@ -39,7 +39,7 @@ const BLOCKS = {
       <div class="wb-card"><h3>${icon('lucide:circle-check')} By the end I can…</h3>
         <ul class="wb-tick">${br.canDo.map((x) => html`<li><span class="tickbox"></span><span>${mdInline(x)}</span></li>`)}</ul></div>
       <div class="wb-card wb-card-zone"><h3>${icon('lucide:target')} How I’ll show it</h3><p>${br.showIt}</p>
-        <h3>${icon('lucide:graduation-cap')} ${PROGRAMS[skill.program].curriculumShort}</h3>
+        <h3>${icon('lucide:graduation-cap')} ${curriculumLabel(skill)}</h3>
         <ul class="wb-vc">${[...new Set(skill.vcNow.core.map((id) => c.vc[id].substrand))].map((sub) => html`<li>${sub}</li>`)}</ul>
         <p class="wb-small">${icon('lucide:star')} Level Up tasks stretch you further.</p>
       </div>
@@ -261,7 +261,11 @@ function cover(skill, c, qr) {
   </section>`;
 }
 
-const brand = (skill) => (skill.program !== 'f10' ? `Level Up · ${PROGRAMS[skill.program].short}` : 'Level Up Literacy');
+const brand = (skill) => {
+  if (skill.program === 'f10') return 'Level Up Literacy';
+  const st = skillStudy(skill);
+  return st && st.id !== 'lit' ? `Level Up · VM ${PROGRAMS[skill.program].units.join(' & ')} · ${st.short}` : `Level Up · ${PROGRAMS[skill.program].short}`;
+};
 
 function sheet(skill, n, inner) {
   const z = skill.zoneObj;

@@ -1,0 +1,893 @@
+{
+  "id": "vm-ask-and-listen",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "Your boss gives you a job. You don’t really get it. Do you guess? Or do you ask a good question? Good workers ask good questions. They listen well. And they get to know people. That can lead to the next job.",
+      "core": "Your supervisor rattles off instructions and walks away. You’re not sure what they meant. Do you guess, or ask? At work, the people who ask good questions, really listen and get to know others are the ones who get trusted, and get the next opportunity. Plenty of jobs are filled by word of mouth.",
+      "extend": "Workplaces run on talk. Open questions find out what’s really needed. Active listening builds trust. Mixed teams solve problems better. Strong networks open doors. You can practise all of these, starting now."
+    },
+    "why": {
+      "support": "Asking and listening helps you do the job right and make work friends.",
+      "core": "Good questions save mistakes. Good listening builds trust. Good networks lead to jobs.",
+      "extend": "Questioning, listening and networking affect your performance, your relationships at work and your career options."
+    },
+    "canDo": {
+      "support": [
+        "I can ask open questions.",
+        "I can show I’m listening.",
+        "I can name people in my network.",
+        "I can have a work conversation."
+      ],
+      "core": [
+        "I can use open questions to understand what’s needed.",
+        "I can use active listening techniques.",
+        "I can explain the benefits of diverse teams and networks.",
+        "I can plan how to build and keep work relationships."
+      ],
+      "extend": [
+        "I can apply open questioning to clarify and solve problems.",
+        "I can apply active listening with teams and individuals.",
+        "I can explain the benefits of diverse teams and formal and informal networks.",
+        "I can justify strategies to build and maintain professional networks."
+      ]
+    },
+    "showIt": "Interview someone about their job using open questions and active listening, then map and plan your network.",
+    "vocab": [
+      {
+        "word": "open question",
+        "meaning": "a question that needs more than yes or no",
+        "example": "“What does a normal day look like?” is an open question."
+      },
+      {
+        "word": "closed question",
+        "meaning": "a question with a short answer, like yes or no",
+        "example": "“Do you like your job?” is a closed question."
+      },
+      {
+        "word": "active listening",
+        "meaning": "listening carefully and showing you understand",
+        "example": "Active listening means nodding and checking what you heard."
+      },
+      {
+        "word": "network",
+        "meaning": "the people you know who can help you, and who you can help",
+        "example": "My network helped me find work experience."
+      },
+      {
+        "word": "paraphrase",
+        "meaning": "say what someone said, in your own words",
+        "example": "I paraphrased to check I understood."
+      },
+      {
+        "word": "diverse team",
+        "meaning": "a team with people of different backgrounds and skills",
+        "example": "A diverse team has more ideas."
+      },
+      {
+        "word": "formal network",
+        "meaning": "work contacts made through official channels, like your boss or a TAFE teacher",
+        "example": "My TAFE teacher is in my formal network.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "informal network",
+        "meaning": "contacts through friends, family, sport and community",
+        "example": "My footy coach is in my informal network.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Ask, Listen, Connect in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Ask, Listen, Connect",
+        "sub": "Questions, listening and networks.",
+        "icon": "lucide:ear",
+        "say": "Ask, listen, connect. Questions, listening, and networks."
+      },
+      {
+        "kind": "big",
+        "title": "Open questions",
+        "text": "What, how, why, tell me about…",
+        "icon": "lucide:message-circle-question",
+        "say": "Open questions get real answers. Start with what, how, why, or tell me about.",
+        "vc": [
+          "WRS-U3O3-KK6"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Active listening",
+        "pillIcon": "lucide:ear",
+        "title": "Focus",
+        "text": "Phone away. Eyes up.",
+        "icon": "lucide:eye",
+        "say": "Active listening. One. Focus. Phone away, eyes up.",
+        "vc": [
+          "WRS-U3O3-KK3"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Active listening",
+        "pillIcon": "lucide:ear",
+        "title": "Show it",
+        "text": "Nod. “Yep.” “OK.”",
+        "icon": "lucide:thumbs-up",
+        "say": "Two. Show you’re listening. Nod. Say yep, or OK.",
+        "vc": [
+          "WRS-U3O3-KK3"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Active listening",
+        "pillIcon": "lucide:ear",
+        "title": "Check it",
+        "text": "“So you want me to… Is that right?”",
+        "icon": "lucide:repeat",
+        "say": "Three. Check it. So you want me to do this first. Is that right?",
+        "vc": [
+          "WRS-U3O3-KK3"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "30%",
+        "title": "of employers who were hiring used word of mouth",
+        "sub": "In 2022. Source: Jobs and Skills Australia",
+        "say": "In twenty twenty-two, about thirty percent of employers who were hiring used word of mouth. That’s why your network matters.",
+        "vc": [
+          "WRS-U3O3-KK8"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Mix it up",
+        "text": "Diverse teams have more ideas and spot more problems.",
+        "icon": "lucide:users",
+        "say": "Mix it up. Teams with different ages, cultures and skills have more ideas and spot more problems.",
+        "vc": [
+          "WRS-U3O3-KK4"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Interview someone about their job. Then map your network.",
+        "icon": "lucide:network",
+        "say": "Your mission. Interview someone about their job. Then map your network."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Talk, listen, connect",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "**Ask open questions.** Closed questions get short answers, like yes or no. Open questions get more.\n- Closed: “Is this right?”\n- Open: “What should I check before I finish?”\n\nOpen questions often start with **what**, **how**, **why** or **tell me about**.\n\n**Listen actively.** This means:\n- put your phone away.\n- look at the person.\n- nod, or say “OK”.\n- don’t cut in.\n- say it back to check: “So I do the tables first?”\n\n**Teams.** At work, you will work with all kinds of people. They will be different ages, from different cultures, with different skills. That’s good. Different people have different ideas.\n\n**Networks.** Your network is the people you know. Family, friends, coaches, teachers, bosses. Lots of jobs are found through people you know.\n\n**Keep in touch.** Say thanks. Help others. Stay in contact.",
+          "core": "**Choose the right way to communicate.** Face to face is best for tricky or personal things. A text or app message is fine for quick updates, like a shift swap. Email suits anything that needs a record. Think about the person, too. A new worker may need more detail. Someone with English as a second language may prefer plain words or a demo.\n\n**Use open questions.** They start with what, how, why or “tell me about”. They help you understand what’s needed and solve problems.\n- “What’s the most important thing to get right?”\n- “How do you want this done when it’s busy?”\n\n**Listen actively:**\n- Focus: phone away, eye contact.\n- Show you’re listening: nod, short replies.\n- Don’t interrupt.\n- **Paraphrase** to check: “So you want the deliveries put away before lunch?”\n- Ask a follow-up question.\n\n**Diverse teams** bring different skills, ideas and experience. They often solve problems better and serve more kinds of customers.\n\n**Networks** are the people who know you and can help you, and who you can help.\n- **Formal networks:** bosses, workmates, TAFE teachers, industry groups.\n- **Informal networks:** family, friends, coaches, neighbours, community groups.\n\nMany jobs are filled by word of mouth. Build your network by being reliable, saying thanks, sharing useful info and staying in touch.",
+          "extend": "**Pick the right way to communicate.** It should suit the purpose, the person and the industry. Talk face to face about tricky or sensitive things. Send a message for a quick update. Use email when you need a record. Shared calendars and chat apps help teams stay in sync. Adjust for differences in culture, language, ability and experience.\n\n**Open questions** (what, how, why, tell me about) clarify requirements and help solve problems. Use closed questions only to confirm details. Probing follow-ups, like “What would happen if…?”, uncover more.\n\n**Active listening** helps you understand roles and tasks. Focus fully. Show you’re paying attention. Don’t interrupt. **Paraphrase** to check meaning. Sum up what you agreed.\n\n**Diverse teams and networks** bring more skills, views and contacts. They solve problems better, come up with new ideas, and understand more kinds of customers.\n\n**Formal networks** come through official roles: supervisors, colleagues, trainers, industry bodies. **Informal networks** come through family, friends, sport and community. Both matter. In 2022, about 30% of recruiting employers used word of mouth, and around one in seven didn’t advertise their latest vacancy at all.\n\n**Maintaining relationships** means being reliable and sharing useful information. It means giving credit, following up and staying in touch, not just when you need something."
+        },
+        "vc": [
+          "WRS-U3O3-KK2",
+          "WRS-U3O3-KK3",
+          "WRS-U3O3-KK4",
+          "WRS-U3O3-KK6",
+          "WRS-U3O3-KK8"
+        ],
+        "vcNote": "Methods of workplace communication, active listening, open questions, diverse teams, and formal and informal networks."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "The jobs you never see advertised",
+        "icon": "lucide:megaphone-off",
+        "body": {
+          "support": "**Jobs and Skills Australia** is part of the government. It asks employers how they find new workers.\n\nIn **2022**, it found:\n- most employers who were hiring used **job websites**.\n- about **3 in 10** used **word of mouth**. That means hearing about someone from people they know.\n- about **1 in 7** did not advertise their last job at all.\n\nWord of mouth is used even more in the country.\n\nSo some jobs are never on a website. You hear about them from people. That’s why your **network** matters.",
+          "core": "**Jobs and Skills Australia** surveys employers about how they recruit. Its results for **2022** showed:\n- **Internet job boards** were the most common method. About **63%** of recruiting employers used them.\n- About **30%** used **word of mouth**.\n- Around **1 in 7** recruiting employers (14%) didn’t advertise their most recent job at all. They relied on word of mouth, or people approaching them.\n\nWord of mouth was used more in regional and remote areas than in cities.\n\nWhat does this mean for you? If you only look at job websites, you may miss some jobs. People who know you, and know you’re reliable, can pass on your name. Every shift, placement and sport season is a chance to build that network. So is every good conversation.",
+          "extend": "**Jobs and Skills Australia** runs a survey that asks employers how they fill jobs. Its **2022** figures showed:\n- **Internet job boards** were the most common method, used by about **63%** of recruiting employers.\n- **Word of mouth** was used by about **30%**.\n- Around **one in seven** recruiting employers (**14%**) didn’t advertise their most recent vacancy. They relied only on word of mouth and/or job seekers approaching them directly.\n\nWord of mouth was used more as remoteness increased.\n\nThe data shows a ‘hidden’ part of the job market. Informal networks matter, especially in the country. It also raises a fairness issue. People with small networks can miss out. Think of new arrivals, or young people without family contacts. That’s one reason diverse networks matter. It’s also why work placements and mentors help."
+        },
+        "source": {
+          "name": "Jobs and Skills Australia — Recruitment methods used by employers (2022 data)",
+          "url": "https://www.jobsandskills.gov.au/sites/default/files/2023-05/recruitment_methods_-_australia_3.pdf"
+        },
+        "think": {
+          "support": [
+            "What is word of mouth?",
+            "Why does your network matter?"
+          ],
+          "core": [
+            "Why might employers use word of mouth?",
+            "Why is it used more in country areas?",
+            "Who is in your network already?"
+          ],
+          "extend": [
+            "Who misses out when jobs aren’t advertised?",
+            "How can diverse networks reduce that problem?",
+            "How would you build a network in a new town?"
+          ]
+        },
+        "vc": [
+          "WRS-U3O3-KK8",
+          "WRS-U3O3-KS4"
+        ],
+        "vcNote": "Real data on informal networks in recruitment."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Active listening",
+      "vc": [
+        "WRS-U3O3-KK3"
+      ],
+      "steps": [
+        {
+          "title": "Focus",
+          "text": "Phone away. Eye contact. Don’t interrupt.",
+          "icon": "lucide:eye"
+        },
+        {
+          "title": "Show",
+          "text": "Nod. Short replies. Open body language.",
+          "icon": "lucide:thumbs-up"
+        },
+        {
+          "title": "Check",
+          "text": "Paraphrase. Ask a follow-up question.",
+          "icon": "lucide:repeat"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Anatomy of a network map",
+      "docTitle": "MY NETWORK: SAM (EXAMPLE)",
+      "vc": [
+        "WRS-U3O3-KK8",
+        "WRS-U3O3-KS7"
+      ],
+      "vcNote": "Formal and informal networks and strategies to maintain them.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Formal",
+          "value": "Work placement supervisor at the vet clinic",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Formal",
+          "value": "My TAFE animal studies teacher"
+        },
+        {
+          "n": 3,
+          "label": "Informal",
+          "value": "Aunty Jo, who breeds working dogs"
+        },
+        {
+          "n": 4,
+          "label": "Informal",
+          "value": "Netball coach, who knows lots of local business owners"
+        },
+        {
+          "n": 5,
+          "label": "Keep in touch",
+          "value": "Thank-you email to supervisor; update coach on my course"
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Work contact",
+          "note": "Could give a reference."
+        },
+        {
+          "n": 2,
+          "label": "Training contact",
+          "note": "Knows the industry."
+        },
+        {
+          "n": 3,
+          "label": "Family",
+          "note": "Real experience."
+        },
+        {
+          "n": 4,
+          "label": "Connector",
+          "note": "Knows many people."
+        },
+        {
+          "n": 5,
+          "label": "Maintain",
+          "note": "A plan, not just a list."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is an **open** question?",
+        "options": [
+          "“What’s the most important part of this job?”",
+          "“Is this right?”",
+          "“Are you busy?”",
+          "“Do I start at 9?”"
+        ],
+        "answer": 0,
+        "explain": "Open questions need more than yes or no.",
+        "vc": [
+          "WRS-U3O3-KK6"
+        ]
+      },
+      {
+        "q": "Which shows **active listening**?",
+        "options": [
+          "Paraphrasing to check you understood",
+          "Checking your phone",
+          "Interrupting with your own story",
+          "Looking at the floor"
+        ],
+        "answer": 0,
+        "explain": "Paraphrasing checks meaning and shows you heard.",
+        "vc": [
+          "WRS-U3O3-KK3"
+        ]
+      },
+      {
+        "q": "Your TAFE teacher is part of your…",
+        "options": [
+          "Formal network",
+          "Informal network",
+          "Family",
+          "Nothing"
+        ],
+        "answer": 0,
+        "explain": "Formal networks come through official roles.",
+        "vc": [
+          "WRS-U3O3-KK8"
+        ]
+      },
+      {
+        "q": "Why are **diverse teams** useful?",
+        "options": [
+          "More ideas and better problem solving",
+          "They always agree",
+          "They’re smaller",
+          "They don’t need to talk"
+        ],
+        "answer": 0,
+        "explain": "Different backgrounds bring different ideas.",
+        "vc": [
+          "WRS-U3O3-KK4"
+        ]
+      },
+      {
+        "q": "In 2022, about what share of hiring employers used word of mouth?",
+        "options": [
+          "About 30%",
+          "About 1%",
+          "About 99%",
+          "None"
+        ],
+        "answer": 0,
+        "explain": "Jobs and Skills Australia found about 30%.",
+        "vc": [
+          "WRS-U3O3-KK8"
+        ]
+      },
+      {
+        "q": "You need to tell your team about a roster change by Friday. What’s best?",
+        "options": [
+          "A message in the team chat, then check everyone saw it",
+          "Tell one person and hope",
+          "Nothing",
+          "A letter by post"
+        ],
+        "answer": 0,
+        "explain": "Pick a method that suits the message and the team.",
+        "vc": [
+          "WRS-U3O3-KK2"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Talk to someone about their job. Ask at least 5 open questions. Listen and write notes. Then draw a map of the people you know who could help you, and how you’ll keep in touch.",
+      "core": "Interview someone about their job using at least five open questions and active listening, and take notes. Then make a network map with formal and informal contacts, and a plan to build and keep those relationships.",
+      "extend": "Conduct an information interview with someone in an industry you’re interested in, using open questions, follow-ups and active listening. Then map your formal and informal networks, identify gaps (including diversity), and justify strategies to build and maintain professional relationships."
+    },
+    "checklist": [
+      "I asked at least five open questions",
+      "I used active listening and checked what I heard",
+      "I wrote notes and something I learned",
+      "My network map has formal and informal contacts",
+      "I planned how to keep in touch"
+    ],
+    "levelUp": "Send a thank-you message to the person you interviewed, and ask who else they think you should talk to.",
+    "vc": [
+      "WRS-U3O3-KK3",
+      "WRS-U3O3-KK6",
+      "WRS-U3O3-KK8",
+      "WRS-U3O3-KS3",
+      "WRS-U3O3-KS6",
+      "WRS-U3O3-KS7"
+    ],
+    "solo": "If you can’t meet someone, do the interview by phone, video or email. You still need five open questions and a follow-up question.",
+    "model": {
+      "kind": "Example interview notes",
+      "text": "**Who:** Dana, a paramedic. She’s my friend’s mum.\n\n**My open questions:**\n1. What does a normal shift look like?\n2. How did you get into this job?\n3. What’s the hardest part, and how do you handle it?\n4. What skills matter most?\n5. What would you tell someone my age who’s interested?\n\n**Follow-up:** “You said teamwork is huge. Can you give me an example?”\n\n**What I checked:** “So you studied at uni, but did first aid courses first?” She said yes.\n\n**What I learned:** staying calm and talking clearly to patients matter as much as medical skills.\n\n**Next:** thank-you text. Ask if I can talk to a student paramedic.",
+      "why": [
+        "Every question is open: they start with what, how or what’s.",
+        "It shows active listening: a follow-up and a paraphrase to check.",
+        "It ends with a clear lesson and a next step to grow the network."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Open questions",
+        "start": "Mostly yes/no questions.",
+        "good": "Five open questions.",
+        "great": "Follow-ups that dig deeper."
+      },
+      {
+        "skill": "Active listening",
+        "start": "No sign of checking.",
+        "good": "Paraphrased and took notes.",
+        "great": "Summarised what was learned."
+      },
+      {
+        "skill": "Network plan",
+        "start": "A short list of names.",
+        "good": "Formal and informal, with a plan.",
+        "great": "Gaps found, strategies justified."
+      }
+    ],
+    "choices": {
+      "prompt": "Who will you interview?",
+      "options": [
+        "Someone in a trade",
+        "Someone in health, care or emergency services",
+        "Someone who runs a small business",
+        "Someone in an office, tech or creative job"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Talk, listen, connect",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Turn this closed question into an open one: “Do you like your job?”",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O3-KK6"
+            ]
+          },
+          {
+            "q": "List **four** active listening techniques.",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O3-KK3"
+            ]
+          },
+          {
+            "q": {
+              "support": "Name two people in your network.",
+              "core": "What’s the difference between a formal and an informal network? Give an example of each.",
+              "extend": "Explain the benefits of formal and informal networks, and of diverse networks."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O3-KK8",
+              "WRS-U3O3-KK4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Open or closed?",
+        "pagebreak": true,
+        "choices": [
+          "Open",
+          "Closed"
+        ],
+        "reasonLabel": "If closed, rewrite it as open",
+        "instructions": "Is each question open or closed? Rewrite the closed ones.",
+        "vc": [
+          "WRS-U3O3-KK6",
+          "WRS-U3O3-KS6"
+        ],
+        "cards": [
+          {
+            "from": "At work",
+            "text": "“Is the delivery here?”",
+            "answer": "Closed",
+            "flags": "“What’s arrived so far?”"
+          },
+          {
+            "from": "At work",
+            "text": "“How do you want the shelves stacked?”",
+            "answer": "Open",
+            "flags": "Gets detail."
+          },
+          {
+            "from": "At work",
+            "text": "“Did I do it right?”",
+            "answer": "Closed",
+            "flags": "“What could I do better next time?”"
+          },
+          {
+            "from": "At work",
+            "text": "“What’s the first thing you check on a new job?”",
+            "answer": "Open",
+            "flags": "Gets priorities."
+          },
+          {
+            "from": "At work",
+            "text": "“Tell me about the busiest day you’ve had.”",
+            "answer": "Open",
+            "flags": "Gets a story."
+          },
+          {
+            "from": "At work",
+            "text": "“Do I wear gloves for this?”",
+            "answer": "Closed",
+            "flags": "Fine to confirm a detail.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: the jobs you never see advertised",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What did Jobs and Skills Australia find about word of mouth?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O3-KK8"
+            ]
+          },
+          {
+            "q": "Why might country employers use word of mouth more?",
+            "lines": 2,
+            "vc": [
+              "WRS-U3O3-KK8"
+            ]
+          },
+          {
+            "q": {
+              "support": "How could you build your network this term?",
+              "core": "Who might miss out on jobs that aren’t advertised? Why?",
+              "extend": "How do diverse networks help with the equity problem of unadvertised jobs?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U3O3-KS4",
+              "WRS-U3O3-KS7"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Plan my interview",
+        "pagebreak": true,
+        "instructions": "Write five open questions and one follow-up. Then do the interview and take notes.",
+        "vc": [
+          "WRS-U3O3-KK6",
+          "WRS-U3O3-KS3",
+          "WRS-U3O3-KS6"
+        ],
+        "items": [
+          {
+            "q": "Who I’ll interview, and their job:",
+            "lines": 1
+          },
+          {
+            "q": "My five open questions:",
+            "lines": 5
+          },
+          {
+            "q": "A follow-up I might ask:",
+            "lines": 1
+          },
+          {
+            "q": "My notes, and one thing I checked by paraphrasing:",
+            "lines": 5
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Anatomy of a network map",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "Formal or informal?",
+          "How could they help?"
+        ],
+        "instructions": {
+          "support": "For each number, say if it’s formal or informal, and how they could help.",
+          "core": "For each number, explain the type of contact and how they could help Sam’s career."
+        }
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my network map and plan",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U3O3-KK8",
+          "WRS-U3O3-KS7"
+        ],
+        "vcNote": "Proposing strategies to build and maintain professional relationships and networks.",
+        "prompt": {
+          "support": "Draw or list your network. Put **3 formal** and **3 informal** contacts. Write **how you’ll keep in touch**.",
+          "core": "Make your network map: formal and informal contacts, how each could help, one gap, and your plan to build and keep these relationships.",
+          "extend": "Map your formal and informal networks, identify gaps (including diversity), and justify strategies to build and maintain professional relationships."
+        },
+        "plan": [
+          {
+            "label": "The industry I’m interested in:",
+            "lines": 1
+          },
+          {
+            "label": "A gap in my network:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Formal:",
+          "Informal:",
+          "A gap:",
+          "To keep in touch, I will…"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "formal",
+          "informal",
+          "how they help",
+          "a gap",
+          "keep in touch"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: grow it",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "My thank-you message:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O3-KS7"
+            ]
+          },
+          {
+            "q": "Who they suggested I talk to next:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U3O3-KK8"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can ask open questions.",
+          "I can listen actively.",
+          "I know who is in my network.",
+          "I have a plan to grow it."
+        ],
+        "questions": [
+          "The best answer I got in my interview:",
+          "One person I’ll reconnect with:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students learn to choose communication methods for different people and industries, use open questions and active listening, and understand the benefits of diverse teams and formal and informal networks. The case study is Jobs and Skills Australia data showing about 30% of recruiting employers used word of mouth in 2022 and about one in seven didn’t advertise. Students conduct an information interview and create a network map and plan. WRS Unit 3, Outcome 3.",
+    "prep": [
+      "Print workbooks.",
+      "Help students find someone to interview (family, school staff, local business, placement supervisor). Check your school’s rules for contacting adults.",
+      "Model an interview with a colleague in Lesson 2.",
+      "Prepare a short role-play script for practising active listening."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Ask and listen",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** instructions game: one person gives quick instructions, the other can’t ask questions.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** open or closed?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — Networks",
+        "minutes": 50,
+        "steps": [
+          "**Case study (15 min):** jobs never advertised.",
+          "**Model interview (15 min).**",
+          "**Plan interview (20 min).**"
+        ]
+      },
+      {
+        "title": "Lesson 3 — Interview (in own time or class)",
+        "minutes": 50,
+        "steps": [
+          "**Conduct interview** (in person, phone, video or email).",
+          "**Write notes and paraphrase check.**"
+        ]
+      },
+      {
+        "title": "Lesson 4 — Map and plan",
+        "minutes": 50,
+        "steps": [
+          "**Annotate (10 min):** network map.",
+          "**Final mission (30 min).**",
+          "**Reflect + sign-off (10 min).**"
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Match the communication method to purpose, person and industry.",
+      "Open questions (what, how, why, tell me about) clarify and solve problems; closed questions confirm details.",
+      "Active listening: focus, show attention, don’t interrupt, paraphrase, follow up.",
+      "Diverse teams and networks bring more skills, ideas and contacts.",
+      "Formal networks (official roles) and informal networks (family, friends, community); maintain them by being reliable and staying in touch."
+    ],
+    "differentiation": {
+      "support": [
+        "Question bank to choose from.",
+        "Interview a staff member at school.",
+        "Drawn network map."
+      ],
+      "extend": [
+        "Probing follow-ups.",
+        "Analyse equity in hidden job markets.",
+        "Ask for a referral (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U3O3-KK2",
+        "evidence": "Chooses communication methods for different people and purposes (questions, quiz)."
+      },
+      {
+        "vc": "WRS-U3O3-KK3",
+        "evidence": "Describes active listening techniques (questions)."
+      },
+      {
+        "vc": "WRS-U3O3-KK4",
+        "evidence": "Explains benefits of diverse teams and networks (questions, case study)."
+      },
+      {
+        "vc": "WRS-U3O3-KK6",
+        "evidence": "Uses open questions (sort, interview plan)."
+      },
+      {
+        "vc": "WRS-U3O3-KK8",
+        "evidence": "Explains formal and informal networks (map, case study)."
+      },
+      {
+        "vc": "WRS-U3O3-KS3",
+        "evidence": "Applies active listening (interview notes, paraphrase)."
+      },
+      {
+        "vc": "WRS-U3O3-KS6",
+        "evidence": "Applies open questioning (interview)."
+      },
+      {
+        "vc": "WRS-U3O3-KS7",
+        "evidence": "Proposes strategies to build and maintain relationships and networks (map and plan)."
+      },
+      {
+        "vc": "WRS-U3O3-KK7",
+        "evidence": "Explains the benefit of effective working relationships.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U3O3-KS4",
+        "evidence": "Researches and discusses the benefits of diverse networks (case study).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** delivery — closed (“What’s arrived so far?”); shelves — open; did I do it right — closed (“What could I do better?”); first thing you check — open; busiest day — open; gloves — closed (fine for confirming).\n\n**Case study:** in 2022 about 63% of recruiting employers used internet job boards, about 30% used word of mouth, and about 14% (one in seven) didn’t advertise their most recent vacancy; word of mouth increases with remoteness; people with smaller networks can miss out, so diverse networks, placements and mentoring help.",
+    "resources": [
+      {
+        "label": "Jobs and Skills Australia — Recruitment methods (2022 data)",
+        "url": "https://www.jobsandskills.gov.au/sites/default/files/2023-05/recruitment_methods_-_australia_3.pdf"
+      },
+      {
+        "label": "Jobs and Skills Australia — Recruitment methods used by employers",
+        "url": "https://www.jobsandskills.gov.au/data/recruitment-experiences-and-outlook-survey/recruitment-methods-used-by-employers"
+      }
+    ],
+    "realityCheck": [
+      "**Not every student has contacts.** Arrange interviewees for students without family networks; that is the equity point in the case study.",
+      "**Safety:** students should interview adults they know, or with school arrangement, in public or by phone/email.",
+      "**Data dates:** the 2022 figures are the clearest published; check JSA for newer survey results.",
+      "**One task, one unit:** this is a WRS Unit 3 task, separate from Literacy speaking and listening work."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a question bank and a school-based interview.",
+      "core": "Aimed at about Years 5–6 reading: open questions, active listening, networks and an interview with a network plan.",
+      "extend": "Aimed at about Year 7 and up: probing follow-ups, equity and diversity in networks, and justified strategies."
+    }
+  }
+}

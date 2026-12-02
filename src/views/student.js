@@ -7,7 +7,7 @@ import { rubricTable } from './workbook.js';
 import { uploadBox, uploadList } from './uploads.js';
 import { listFor as uploadsFor } from '../uploads.js';
 import {
-  content, skillList, zoneSkills, skillState, doneSet, requirements, allBadges, coverage, STEPS, audioFor, readUnits, workbookBlocks, plainText, usedStudies,
+  content, skillList, zoneSkills, skillState, doneSet, requirements, allBadges, coverage, STEPS, audioFor, readUnits, workbookBlocks, plainText, usedStudies, curriculumLabel,
 } from '../content.js';
 
 const STATE_LABEL = {
@@ -449,7 +449,7 @@ export function skillPage(req, { skill, progress, step, quizResult, passPct }) {
       </div>
       <aside class="hero-card">
         <p><span class="kicker">${icon('lucide:hand-heart')} Real-life skill</span>${skill.realLife}</p>
-        <p><span class="kicker">${icon('lucide:graduation-cap')} ${PROGRAMS[skill.program].name}</span></p>
+        <p><span class="kicker">${icon('lucide:graduation-cap')} ${curriculumLabel(skill, { full: true })}</span></p>
         ${student
           ? html`<div class="vc-list">${dedupe(skill.vcNow.core, c).map((e) => vcChip(e, { hideLevel: true }))}${dedupe(skill.vcNow.extend, c).filter((e) => !dedupe(skill.vcNow.core, c).some((x) => x.substrand === e.substrand)).map((e) => vcChip(e, { extend: true, hideLevel: true }))}</div>`
           : staffVcList(skill, c)}
@@ -575,7 +575,7 @@ export function myCurriculumPage(req, { progress, level, program = 'f10' }) {
   const areas = studies.flatMap((st) => Object.entries(st.curriculum.focusAreas).map(([k, fa]) => [k, { ...fa, strand: studies.length > 1 ? `${st.name} · ${fa.strand}` : fa.strand }]));
   const body = html`<section class="page-head"><p class="eyebrow">My Curriculum</p>
     <h1>What you’ve <span class="hl">shown you can do</span></h1>
-    <p class="lede">${sd ? `Every skill links to the ${PROGRAMS[program].part.toLowerCase()}s in ${PROGRAMS[program].curriculumShort}. Here’s what your finished skills count towards.` : 'Every skill links to the Victorian Curriculum for English. Here’s what your finished skills count towards.'}</p></section>
+    <p class="lede">${sd ? `Every skill links to the ${PROGRAMS[program].part.toLowerCase()}s in ${studies.length > 1 ? `the VCE Vocational Major (${studies.map((st) => st.name).join(', ').replace(/, ([^,]*)$/, ' and $1')})` : PROGRAMS[program].curriculumShort}. Here’s what your finished skills count towards.` : 'Every skill links to the Victorian Curriculum for English. Here’s what your finished skills count towards.'}</p></section>
   ${Object.keys(bySub).length ? '' : empty('Finish your first skill and it will show up here.', 'lucide:graduation-cap')}
   ${(sd ? [...new Set(areas.map(([, fa]) => fa.strand))] : ['Literacy', 'Language', 'Literature']).map((strand) => html`
     <h2 class="section-title">${icon(sd ? 'lucide:layers' : strand === 'Literacy' ? 'lucide:book-open' : strand === 'Language' ? 'lucide:message-square-quote' : 'lucide:feather')} ${strand}</h2>

@@ -1,0 +1,814 @@
+{
+  "id": "vm-reach-out",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "Your mate has gone quiet. They stopped coming to footy. They’re not replying in the group chat. Do you say something? What do you say? A simple question can help a lot.",
+      "core": "A workmate who’s usually chatty has gone quiet. A mate has stopped turning up to training and isn’t replying in the group chat. You notice. But what do you say, and what if you say the wrong thing? Reading people, and knowing how to reach out, face to face and online, is a skill. You can learn it.",
+      "extend": "Social awareness is noticing how others are going, and understanding why. People skills are what you do next: how you talk, listen and support. Both matter in every job and friendship. Both need a bit of change when the talk happens online."
+    },
+    "why": {
+      "support": "Asking “Are you OK?” can help a friend feel less alone.",
+      "core": "People who notice and reach out make workplaces, teams and friendships stronger. It can also help someone get support when they need it.",
+      "extend": "Reading people and getting on with them help teams work, leaders lead and people stay well, online and off."
+    },
+    "canDo": {
+      "support": [
+        "I can notice when someone is not OK.",
+        "I can ask in a kind way.",
+        "I can listen without judging.",
+        "I can check in with someone online, too."
+      ],
+      "core": [
+        "I can explain what social awareness is.",
+        "I can use verbal and non-verbal skills to support someone.",
+        "I can follow the steps of a supportive conversation.",
+        "I can reach out respectfully online."
+      ],
+      "extend": [
+        "I can describe social awareness and interpersonal skills.",
+        "I can analyse what influences them and where they’re used.",
+        "I can apply and evaluate strategies when using digital technology.",
+        "I can show leadership in a supportive conversation."
+      ]
+    },
+    "showIt": "Plan, practise and reflect on a supportive conversation, in person and online.",
+    "vocab": [
+      {
+        "word": "social awareness",
+        "meaning": "noticing how others feel and understanding why",
+        "example": "Social awareness helped me see my mate was upset."
+      },
+      {
+        "word": "empathy",
+        "meaning": "understanding how someone else feels",
+        "example": "She showed empathy when I failed my test."
+      },
+      {
+        "word": "interpersonal skills",
+        "meaning": "skills for getting on with people",
+        "example": "Listening is an interpersonal skill."
+      },
+      {
+        "word": "non-verbal",
+        "meaning": "without words, like your face and body",
+        "example": "Nodding is non-verbal communication."
+      },
+      {
+        "word": "judgement",
+        "meaning": "deciding someone is good or bad",
+        "example": "Listen without judgement."
+      },
+      {
+        "word": "check in",
+        "meaning": "contact someone again to see how they are",
+        "example": "I checked in with him a week later."
+      },
+      {
+        "word": "perspective",
+        "meaning": "the way someone sees things",
+        "example": "I tried to see it from his perspective.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "conflict resolution",
+        "meaning": "sorting out a disagreement fairly",
+        "example": "Conflict resolution helped us fix the roster fight.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Reach Out in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Reach Out",
+        "sub": "Notice, ask, and back your mates.",
+        "icon": "lucide:hand-heart",
+        "say": "Reach out. Notice, ask, and back your mates."
+      },
+      {
+        "kind": "big",
+        "title": "Notice",
+        "text": "Quieter? Angrier? Not turning up?",
+        "icon": "lucide:eye",
+        "say": "It starts with noticing. Is someone quieter than usual? Angrier? Not turning up?",
+        "vc": [
+          "PDS-U3O1-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "R U OK?",
+        "pillIcon": "lucide:message-circle",
+        "title": "Ask",
+        "text": "“How are you going? You seem a bit flat.”",
+        "icon": "lucide:message-circle-question",
+        "say": "R U OK has four steps. One. Ask. How are you going? You seem a bit flat.",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "R U OK?",
+        "pillIcon": "lucide:message-circle",
+        "title": "Listen",
+        "text": "Without judgement. Don’t rush.",
+        "icon": "lucide:ear",
+        "say": "Two. Listen without judgement. Don’t rush them.",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "R U OK?",
+        "pillIcon": "lucide:message-circle",
+        "title": "Encourage action",
+        "text": "“What’s helped before?” “Have you thought about talking to someone?”",
+        "icon": "lucide:footprints",
+        "say": "Three. Encourage action. What’s helped before? Have you thought about talking to someone?",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "4",
+        "pill": "R U OK?",
+        "pillIcon": "lucide:message-circle",
+        "title": "Check in",
+        "text": "“Let’s catch up again next week.”",
+        "icon": "lucide:calendar-check",
+        "say": "Four. Check in. Let’s catch up again next week.",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Online, too",
+        "text": "Private message, not the group chat. Offer to talk properly.",
+        "icon": "lucide:smartphone",
+        "say": "Online, use a private message, not the group chat. Keep it simple, and offer to talk properly.",
+        "vc": [
+          "PDS-U3O1-KK7"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Plan and practise a supportive conversation.",
+        "icon": "lucide:heart-handshake",
+        "say": "Your mission. Plan and practise a supportive conversation. In person, and online."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Reading people, reaching out",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "**Social awareness** means noticing how others feel. It also means trying to understand why.\n\nSigns someone might not be OK:\n- they are quieter, or angrier, than usual.\n- they stop doing things they like.\n- they don’t reply to messages.\n\n**Interpersonal skills** help you get on with people.\n- **Words:** kind, clear, simple.\n- **Without words:** look at them, nod, face them.\n\n**How to reach out (R U OK?):**\n1. **Ask.** “How are you going?”\n2. **Listen.** Don’t judge. Don’t rush.\n3. **Encourage action.** “What would help?”\n4. **Check in.** Talk again later.\n\nYou don’t have to fix it. Just listening helps.\n\n**Online:**\n- Send a private message, not a group chat.\n- Keep it short and kind.\n- Offer to talk in person or on the phone.\n\nIf someone is in danger, tell an adult straight away. You can call Lifeline on 13 11 14.",
+          "core": "**Social awareness** is noticing how others are feeling and understanding why. It includes **empathy**, respecting diversity, seeing other **perspectives**, and thinking about how your actions affect others.\n\n**What shapes it?** Family, culture, friends, school, work and your own experiences. Social awareness grows with practice.\n\n**Interpersonal skills** turn awareness into action:\n- **Verbal:** clear, kind words and good questions.\n- **Non-verbal:** eye contact, open body language, nodding, a calm voice.\n- **Collaboration and negotiation:** working with others and finding fair solutions.\n- **Conflict resolution:** sorting out disagreements without blame.\n\n**Where you use them:** at work, at school, in sport, at home, and online.\n\n**A supportive conversation** (from R U OK?):\n1. **Ask.** Pick a good time and place. Mention what you noticed.\n2. **Listen without judgement.** Let them talk. Don’t interrupt or rush.\n3. **Encourage action.** Ask what’s helped before. Suggest talking to someone they trust or a professional.\n4. **Check in.** Follow up in a few days.\n\n**Online:** use a private message. Keep your tone gentle and simple. Messages can be misread. Offer to talk by phone or in person. Respect privacy: never screenshot or share what they tell you.\n\nIf someone is at risk, tell a trusted adult now, or call Lifeline (13 11 14) or 000 in an emergency.",
+          "extend": "**Social awareness** is noticing and understanding how others feel, think and what they need. It includes valuing diversity and showing empathy. It means giving back, building relationships and thinking about what’s fair and right.\n\nFamily, culture, friends, school, work, media and life all shape your social awareness. It shows up differently in different **contexts**: a workplace, a sports team, a family, an online community.\n\n**Interpersonal skills** help people treat each other with respect. They include talking, body language, teamwork, negotiating, sorting out conflict and making decisions. Effective **leaders** model these skills. They notice when someone is struggling and create space for them to speak.\n\n**A supportive conversation.** R U OK? suggests four steps: **Ask**, **Listen without judgement**, **Encourage action**, and **Check in**. You don’t need to be an expert. The aim is to connect, not to fix.\n\n**Digital contexts** need extra care. Tone is easy to misread. Group chats can expose people. Messages can be shared. Strategies include messaging privately and keeping language simple and warm. Avoid jokes that could be misread, and offer a call or catch-up. Respect privacy and consent.\n\n**Know your limits.** If someone may be at risk, involve a trusted adult or professional straight away (Lifeline 13 11 14; 000 in an emergency)."
+        },
+        "vc": [
+          "PDS-U3O1-KK1",
+          "PDS-U3O1-KK2",
+          "PDS-U3O1-KK4",
+          "PDS-U3O1-KK5",
+          "PDS-U3O1-KK7",
+          "PDS-U3O1-KS1"
+        ],
+        "vcNote": "Characteristics of social awareness, interpersonal skills, influences and contexts, and strategies for digital interactions."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Four words that started a movement",
+        "icon": "lucide:message-circle-heart",
+        "body": {
+          "support": "**Gavin Larkin** worked in advertising. In 1996, his dad, **Barry**, took his own life.\n\nIn **2009**, Gavin started **R U OK?**. He wanted people to check on each other. He wanted people to ask a simple question: “Are you OK?”\n\nR U OK? gives four steps:\n1. **Ask.**\n2. **Listen** without judging.\n3. **Encourage action.**\n4. **Check in.**\n\nGavin died in 2011. His family kept R U OK? going.\n\nNow schools, workplaces and sports clubs all over Australia hold **R U OK? Day** each year.",
+          "core": "**Gavin Larkin** was an advertising executive. In 1996, his father, **Barry Larkin**, took his own life. Years later, Gavin wanted to honour him by helping others.\n\nIn **2009**, he founded **R U OK?**, a charity that encourages people to reach out to anyone who may be struggling. The name is a simple question anyone can ask.\n\nR U OK? teaches four steps for a conversation:\n1. **Ask** R U OK?\n2. **Listen** without judgement.\n3. **Encourage action.**\n4. **Check in.**\n\nThe key idea: you don’t need to be an expert. You just need to notice, ask and listen.\n\nGavin died of cancer in 2011. His family has kept the movement going. Today, R U OK? Day is marked by schools, workplaces and sports clubs across Australia.",
+          "extend": "**Gavin Larkin**, an advertising executive, founded **R U OK?** in **2009** in memory of his father, **Barry**, who took his own life in 1996. Larkin used his advertising skills to turn a simple question into a national campaign. It encourages people to connect with anyone who may be struggling.\n\nThe organisation’s approach has four steps: **Ask**, **Listen without judgement**, **Encourage action** and **Check in**. It deliberately puts the role within everyone’s reach. Friends, workmates and teammates don’t need clinical training to start a conversation. But they are encouraged to point people towards professional help.\n\nLarkin died in 2011. His family continued his work, and R U OK? Day is now marked across Australian workplaces, schools and communities.\n\nThe case shows social awareness and interpersonal skills turned into a simple, teachable process. It also shows leadership: one person used his skills and story to change how a country talks about checking in."
+        },
+        "source": {
+          "name": "R U OK? — How to ask R U OK?",
+          "url": "https://www.ruok.org.au/how-to-ask"
+        },
+        "think": {
+          "support": [
+            "Why did Gavin start R U OK?",
+            "What are the four steps?"
+          ],
+          "core": [
+            "Why does R U OK? say you don’t need to be an expert?",
+            "Which step do you think is hardest? Why?",
+            "Where could you use these steps?"
+          ],
+          "extend": [
+            "Which interpersonal skills does each step use?",
+            "How did Larkin show leadership?",
+            "How would you adapt the steps for an online conversation?"
+          ]
+        },
+        "vc": [
+          "PDS-U3O1-KK1",
+          "PDS-U3O1-KK2",
+          "PDS-U3O1-KS2"
+        ],
+        "vcNote": "A real example of social awareness and interpersonal skills made into a simple, practical process."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Before you ask",
+      "vc": [
+        "PDS-U3O1-KK1",
+        "PDS-U3O1-KK2"
+      ],
+      "steps": [
+        {
+          "title": "Be ready",
+          "text": "Are you in a good headspace? Do you have time?",
+          "icon": "lucide:battery-full"
+        },
+        {
+          "title": "Be prepared",
+          "text": "You don’t have to fix it. Just listen.",
+          "icon": "lucide:heart"
+        },
+        {
+          "title": "Pick your moment",
+          "text": "Somewhere private. Side by side can be easier.",
+          "icon": "lucide:map-pin"
+        }
+      ]
+    },
+    {
+      "type": "phone-anatomy",
+      "title": "Reaching out by message",
+      "sender": "You → Ash (private chat)",
+      "text": "Hey Ash, haven’t seen you at training for a bit. No pressure, just wanted to check you’re OK. Up for a walk or a call this week?",
+      "vc": [
+        "PDS-U3O1-KK7",
+        "PDS-U3O1-KS3"
+      ],
+      "vcNote": "Strategies for social awareness and interpersonal skills in digital communication.",
+      "callouts": [
+        {
+          "flag": "Rush",
+          "label": "Private, not group",
+          "note": "Protects their privacy."
+        },
+        {
+          "flag": "Reaction",
+          "label": "What you noticed",
+          "note": "Specific, not blaming."
+        },
+        {
+          "flag": "Request",
+          "label": "“No pressure”",
+          "note": "Gentle tone, easy to answer."
+        },
+        {
+          "flag": "Random",
+          "label": "Offer to talk",
+          "note": "Moves it offline."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "What is **social awareness**?",
+        "options": [
+          "Noticing how others feel and understanding why",
+          "Having lots of followers",
+          "Knowing the news",
+          "Being popular"
+        ],
+        "answer": 0,
+        "explain": "It’s about noticing and understanding others.",
+        "vc": [
+          "PDS-U3O1-KK1"
+        ]
+      },
+      {
+        "q": "Which is a **non-verbal** skill?",
+        "options": [
+          "Nodding and eye contact",
+          "Asking a question",
+          "Sending a text",
+          "Saying “thanks”"
+        ],
+        "answer": 0,
+        "explain": "Non-verbal means without words.",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "q": "What are the four R U OK? steps?",
+        "options": [
+          "Ask, listen, encourage action, check in",
+          "Ask, fix, forget, post",
+          "Tell, judge, leave, repeat",
+          "Ignore, wait, hope, move on"
+        ],
+        "answer": 0,
+        "explain": "The four steps from R U OK?",
+        "vc": [
+          "PDS-U3O1-KK2"
+        ]
+      },
+      {
+        "q": "Your mate’s gone quiet. Where should you message them?",
+        "options": [
+          "In a private chat",
+          "In the big group chat",
+          "In a public comment",
+          "On their story for everyone to see"
+        ],
+        "answer": 0,
+        "explain": "Private messages protect privacy.",
+        "vc": [
+          "PDS-U3O1-KK7"
+        ]
+      },
+      {
+        "q": "A friend tells you something private. What should you do?",
+        "options": [
+          "Keep it private, unless they’re at risk",
+          "Screenshot it",
+          "Share it with the group",
+          "Post about it"
+        ],
+        "answer": 0,
+        "explain": "Respect privacy; get help from a trusted adult if they’re at risk.",
+        "vc": [
+          "PDS-U3O1-KK7"
+        ]
+      },
+      {
+        "q": "Who started R U OK?, and why?",
+        "options": [
+          "Gavin Larkin, in memory of his father",
+          "A government department, as a law",
+          "A sports team, for fun",
+          "A phone company, to sell phones"
+        ],
+        "answer": 0,
+        "explain": "Larkin founded it in 2009 in memory of his father, Barry.",
+        "vc": [
+          "PDS-U3O1-KK1"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Plan a talk with a friend who seems down. Write what you would say for each R U OK? step. Practise it. Then write a kind message you could send. Say what went well.",
+      "core": "Plan and practise a supportive conversation using the four R U OK? steps, including verbal and non-verbal skills. Then write a respectful check-in message for the same situation. Reflect on what worked in each.",
+      "extend": "Plan, role-play and evaluate a supportive conversation using the four steps, showing social awareness and leadership. Then design and justify a digital check-in strategy, and compare how your skills change online."
+    },
+    "checklist": [
+      "I described what I noticed",
+      "I planned what to say for each of the four steps",
+      "I included non-verbal skills",
+      "I wrote a private, kind check-in message",
+      "I reflected on what worked, in person and online"
+    ],
+    "levelUp": "Lead a short R U OK? moment with your team, class or club: share the four steps and why they matter.",
+    "vc": [
+      "PDS-U3O1-KK1",
+      "PDS-U3O1-KK2",
+      "PDS-U3O1-KK7",
+      "PDS-U3O1-KS1",
+      "PDS-U3O1-KS3"
+    ],
+    "solo": "Write the conversation as a script, record yourself reading your lines aloud, and write your check-in message. Reflect on both.",
+    "model": {
+      "kind": "Example conversation plan",
+      "text": "**What I noticed:** Jordan, who I work with at the bakery, has been quiet and short with customers for two weeks.\n\n**Moment:** after our shift, walking to the bus.\n\n**1. Ask:** “Hey, you’ve seemed a bit flat lately. How are you going?”\n**2. Listen:** let him talk. Nod. Don’t jump in with my own stories. “That sounds really hard.”\n**3. Encourage action:** “What’s helped before? Have you talked to anyone else about it?”\n**4. Check in:** “Can I check in with you on Friday?”\n\n**Non-verbal:** walk side by side, phone away, calm voice.\n\n**Message version:** “Hey, just checking in after our chat. No need to reply if you don’t feel like it. Still on for Friday?”",
+      "why": [
+        "It starts from a specific thing the writer noticed, not a guess.",
+        "Each of the four steps has real words to say, plus non-verbal skills.",
+        "The message is private, gentle and easy to answer."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Social awareness",
+        "start": "No clear reason to reach out.",
+        "good": "Specific signs noticed.",
+        "great": "Considers their perspective."
+      },
+      {
+        "skill": "The conversation",
+        "start": "Steps missing.",
+        "good": "All four steps, with words and body language.",
+        "great": "Natural, warm and realistic."
+      },
+      {
+        "skill": "Online and reflection",
+        "start": "Message missing or public.",
+        "good": "Private, kind message; reflection.",
+        "great": "Compares in-person and online skills."
+      }
+    ],
+    "choices": {
+      "prompt": "Who is your conversation with?",
+      "options": [
+        "A workmate",
+        "A teammate or club mate",
+        "A friend at school",
+        "A family member"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Reading people, reaching out",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What is social awareness? Give an example.",
+            "lines": 2,
+            "vc": [
+              "PDS-U3O1-KK1"
+            ]
+          },
+          {
+            "q": "Name **two** verbal and **two** non-verbal skills.",
+            "lines": 2,
+            "vc": [
+              "PDS-U3O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "How should you check on someone online?",
+              "core": "Why do you need extra care when reaching out online? Give two tips.",
+              "extend": "How do interpersonal skills need to change in digital contexts? Why?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U3O1-KK7"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: four words that started a movement",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Who started R U OK?, and why?",
+            "lines": 2,
+            "vc": [
+              "PDS-U3O1-KK1"
+            ]
+          },
+          {
+            "q": "Write the four steps in your own words.",
+            "lines": 3,
+            "vc": [
+              "PDS-U3O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "Which step would be hardest for you? Why?",
+              "core": "Why does R U OK? say you don’t need to be an expert?",
+              "extend": "Which interpersonal skills does each step use? How did Larkin show leadership?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U3O1-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "phone-annotate",
+        "title": "Reaching out by message",
+        "diagram": 1,
+        "pagebreak": true,
+        "instructions": "Label four things this message does well."
+      },
+      {
+        "type": "scenarios",
+        "title": "What would you say?",
+        "pagebreak": true,
+        "instructions": "For each one, write what you’d say to start the conversation.",
+        "vc": [
+          "PDS-U3O1-KK5",
+          "PDS-U3O1-KS1"
+        ],
+        "items": [
+          {
+            "q": "A workmate has been snapping at customers and seems exhausted.",
+            "lines": 2
+          },
+          {
+            "q": "A teammate hasn’t come to training for three weeks.",
+            "lines": 2
+          },
+          {
+            "q": "A friend posted something sad late at night, then deleted it.",
+            "lines": 2
+          }
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my conversation plan",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U3O1-KK1",
+          "PDS-U3O1-KK2",
+          "PDS-U3O1-KS1"
+        ],
+        "vcNote": "Applying social awareness and interpersonal skills in a supportive conversation.",
+        "prompt": {
+          "support": "Plan your talk. Write: **what I noticed**, **Ask**, **Listen**, **Encourage action**, **Check in**. Then write a **kind message**.",
+          "core": "Plan your conversation: what you noticed, the moment you’d choose, words for each of the four steps, your non-verbal skills, and a private check-in message.",
+          "extend": "Plan your conversation showing social awareness and leadership: what you noticed and their perspective, the four steps, non-verbal skills, and a justified digital check-in strategy."
+        },
+        "plan": [
+          {
+            "label": "Who, and what I noticed:",
+            "lines": 1
+          },
+          {
+            "label": "When and where:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "1. Ask:",
+          "2. Listen:",
+          "3. Encourage action:",
+          "4. Check in:",
+          "Message:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "what I noticed",
+          "four steps",
+          "body language",
+          "private message",
+          "reflection"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "After the role-play",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U3O1-KS3"
+        ],
+        "items": [
+          {
+            "q": "What worked well in person?",
+            "lines": 2
+          },
+          {
+            "q": "What’s different about doing this by message?",
+            "lines": 2
+          },
+          {
+            "q": "One thing I’d do differently:",
+            "lines": 2
+          }
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: lead it",
+        "pagebreak": true,
+        "instructions": "Lead a short R U OK? moment with your team, class or club.",
+        "items": [
+          {
+            "q": "Who I shared it with, and what I said:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "PDS-U3O1-KS4"
+            ]
+          },
+          {
+            "q": "How people responded:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "PDS-U3O1-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I notice when someone isn’t OK.",
+          "I know the four steps.",
+          "I can use body language to show I’m listening.",
+          "I can check in respectfully online."
+        ],
+        "questions": [
+          "Someone I could check in with this week:",
+          "Where I’d go for help if I was worried about someone:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students explore social awareness (empathy, diversity, perspectives) and interpersonal skills (verbal and non-verbal communication, collaboration, conflict resolution), the influences and contexts that shape them, and strategies for respectful digital interactions. The case study is R U OK?, founded by Gavin Larkin in 2009 in memory of his father, with its four-step conversation guide. Students plan, role-play and reflect on a supportive conversation in person and by message. PDS Unit 3, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "**The case study mentions suicide.** Brief your wellbeing team, give a content warning and keep support details visible (Lifeline 13 11 14; Kids Helpline 1800 55 1800; 000 in an emergency).",
+      "Set role-play norms: use made-up scenarios, not real people in the class.",
+      "Check the current R U OK? conversation guide at ruok.org.au."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Social awareness",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** what are the signs a mate isn’t OK?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Scenarios (20 min):** what would you say?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — The conversation",
+        "minutes": 50,
+        "steps": [
+          "**Content warning, then case study (20 min).**",
+          "**Annotate (10 min):** reaching out by message.",
+          "**Plan (20 min):** final mission."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Practise and reflect",
+        "minutes": 50,
+        "steps": [
+          "**Role-play in pairs (25 min).**",
+          "**After the role-play (10 min).**",
+          "**Level Up + reflect (15 min):** sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Social awareness: noticing and understanding others’ feelings and perspectives; empathy; diversity; ethics.",
+      "Interpersonal skills: verbal, non-verbal, collaboration, negotiation, conflict resolution, decision making.",
+      "Influences: family, culture, peers, school, work, media, experience.",
+      "R U OK?: Ask, Listen without judgement, Encourage action, Check in.",
+      "Online: private message, gentle tone, offer to talk, respect privacy; get help if someone is at risk."
+    ],
+    "differentiation": {
+      "support": [
+        "Sentence starters for each step.",
+        "Teacher-modelled role-play first.",
+        "Message template."
+      ],
+      "extend": [
+        "Analyse influences and contexts.",
+        "Compare in-person and online strategies.",
+        "Lead an R U OK? moment (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U3O1-KK1",
+        "evidence": "Describes characteristics of social awareness (questions, plan)."
+      },
+      {
+        "vc": "PDS-U3O1-KK2",
+        "evidence": "Uses verbal and non-verbal interpersonal skills (plan, role-play)."
+      },
+      {
+        "vc": "PDS-U3O1-KK4",
+        "evidence": "Identifies influences on social awareness (article questions)."
+      },
+      {
+        "vc": "PDS-U3O1-KK5",
+        "evidence": "Applies skills across everyday contexts (scenarios)."
+      },
+      {
+        "vc": "PDS-U3O1-KK7",
+        "evidence": "Uses strategies for social awareness in digital communication (message, annotation)."
+      },
+      {
+        "vc": "PDS-U3O1-KS1",
+        "evidence": "Describes social awareness and interpersonal concepts (plan, scenarios)."
+      },
+      {
+        "vc": "PDS-U3O1-KS3",
+        "evidence": "Applies and evaluates strategies when using digital technologies (after role-play)."
+      },
+      {
+        "vc": "PDS-U3O1-KS2",
+        "evidence": "Compares and analyses influences and contexts (case study).",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "PDS-U3O1-KS4",
+        "evidence": "Demonstrates leadership in communication (Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Annotation:** private chat protects privacy; names a specific change without blame; gentle, low-pressure tone; offers to talk offline.\n\n**Case study:** Gavin Larkin founded R U OK? in 2009 in memory of his father Barry, who took his own life in 1996; four steps: Ask, Listen without judgement, Encourage action, Check in; you don’t need to be an expert, just connect and point to help; Larkin died in 2011 and his family continued the work.",
+    "resources": [
+      {
+        "label": "R U OK? — How to ask",
+        "url": "https://www.ruok.org.au/how-to-ask"
+      },
+      {
+        "label": "R U OK? — Our story",
+        "url": "https://www.ruok.org.au/our-story"
+      },
+      {
+        "label": "headspace",
+        "url": "https://headspace.org.au/"
+      },
+      {
+        "label": "Lifeline (13 11 14)",
+        "url": "https://www.lifeline.org.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Content warning needed.** The case study involves suicide. Avoid detail, watch for distress and follow your wellbeing process.",
+      "**Role-plays, not real cases.** Students shouldn’t role-play situations about real classmates.",
+      "**Limits matter.** Teach students that their job is to connect and get help, not to counsel. If someone may be at risk, involve an adult straight away.",
+      "**One task, one unit:** this is a PDS Unit 3 task."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, sentence starters and a message template.",
+      "core": "Aimed at about Years 5–6 reading: social awareness, interpersonal skills, the four steps and a digital check-in.",
+      "extend": "Aimed at about Year 7 and up: influences and contexts, leadership and comparing online and offline strategies."
+    }
+  }
+}

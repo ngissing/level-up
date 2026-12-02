@@ -58,6 +58,17 @@ export function usedStudies(c) {
   const ids = new Set([...Object.values(c.skills).flatMap((s) => [...(s.vc?.core || []), ...(s.vc?.extend || [])]), ...fromProjects].map((id) => c.vc[id]?.study));
   return c.studies.filter((st, i) => i === 0 || ids.has(st.id));
 }
+// The study a skill links to (VM programs can link to Literacy, WRS or PDS), and how to name it.
+export function skillStudy(skill) {
+  const c = content(skill.program);
+  const id = [...(skill.vc?.core || []), ...(skill.vc?.extend || [])][0];
+  return (c.studies || []).find((st) => st.id === c.vc[id]?.study) || null;
+}
+export function curriculumLabel(skill, { full = false } = {}) {
+  const P = PROGRAMS[skill.program], st = skillStudy(skill);
+  if (!st || st.id === 'lit') return full ? P.name : P.curriculumShort;
+  return full ? `VCE VM ${st.name} Units ${P.units.join(' & ')}` : `VCE VM ${st.name}`;
+}
 // Skill, zone and badge ids are unique across programs, so lookups can search them all.
 export const skillList = (program) => (program ? Object.values(content(program).skills) : allPrograms().flatMap((c) => Object.values(c.skills)));
 export const getSkill = (id) => allPrograms().find((c) => c.skills[id])?.skills[id];

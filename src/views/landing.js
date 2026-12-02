@@ -3,7 +3,7 @@
 // from the course content, so the page never drifts from the app.
 import { html, icon, md, mdInline, raw, mdLines } from '../html.js';
 import { head, asset, logo } from './layout.js';
-import { allPrograms, getSkill, courseFor, STEPS, plainText } from '../content.js';
+import { allPrograms, getSkill, courseFor, STEPS, plainText, curriculumLabel } from '../content.js';
 import { PROGRAMS } from '../programs.js';
 
 // The opening message of "Spot the Scam", cut into the four red flags the course teaches.
@@ -116,7 +116,7 @@ export function landingPage(req) {
         <p class="lp-specimen">${specimen}</p>
         <h3>${icon(s.icon)} ${s.title}</h3>
         <p>${s.tagline}</p>
-        <small>${PROGRAMS[s.program].curriculumShort}</small>
+        <small>${curriculumLabel(s)}</small>
       </article>`; })}
     </div>
   </section>
