@@ -63,6 +63,24 @@
       "units": "Unit 4 · Outcome 2"
     },
     {
+      "id": "vm34-career",
+      "color": "#F5C542",
+      "name": "Career Ready",
+      "icon": "lucide:briefcase-business",
+      "ink": "#3A2A00",
+      "pitch": "Healthy workplaces, a fair go, and a portfolio that gets you the job.",
+      "units": "Work Related Skills · Units 3 & 4"
+    },
+    {
+      "id": "vm34-lead",
+      "color": "#F49AC1",
+      "name": "Lead & Connect",
+      "icon": "lucide:users",
+      "ink": "#3D0A22",
+      "pitch": "Listen well, look out for people, and lead the way.",
+      "units": "Work Related Skills Unit 3 · Personal Development Skills Unit 3"
+    },
+    {
       "id": "vm34-capstone",
       "name": "Capstones",
       "icon": "lucide:trophy",
@@ -679,6 +697,226 @@
       "badge": {
         "name": "Showcase",
         "icon": "lucide:award"
+      }
+    },
+    {
+      "id": "vm-healthy-workplace",
+      "zone": "vm34-career",
+      "tier": 1,
+      "status": "ready",
+      "title": "Healthy Workplaces",
+      "tagline": "What a good place to work looks like.",
+      "icon": "lucide:sprout",
+      "realLife": "Spot a healthy workplace culture, and know your part in keeping it that way.",
+      "literacy": "Workplace culture, wellbeing, expectations and rights; policy bodies.",
+      "vc": {
+        "core": [
+          "WRS-U3O1-KK2",
+          "WRS-U3O1-KK4",
+          "WRS-U3O1-KK5",
+          "WRS-U3O1-KK6",
+          "WRS-U3O1-KK7",
+          "WRS-U3O1-KS2",
+          "WRS-U3O1-KS3",
+          "WRS-U3O1-KS4"
+        ],
+        "extend": [
+          "WRS-U3O1-KK8",
+          "WRS-U3O1-KK10"
+        ]
+      },
+      "badge": {
+        "name": "Good Culture",
+        "icon": "lucide:sun"
+      }
+    },
+    {
+      "id": "vm-fair-go-at-work",
+      "zone": "vm34-career",
+      "tier": 1,
+      "status": "ready",
+      "title": "Fair Go at Work",
+      "tagline": "Pay rules, bullying and how to speak up.",
+      "icon": "lucide:scale",
+      "realLife": "Know how pay is set, what bullying, discrimination and harassment are, and how to report them.",
+      "literacy": "National Employment Standards, awards and agreements; bullying, discrimination, harassment; grievance processes.",
+      "vc": {
+        "core": [
+          "WRS-U3O2-KK1",
+          "WRS-U3O2-KK3",
+          "WRS-U3O2-KK5",
+          "WRS-U3O2-KK7",
+          "WRS-U3O2-KK8",
+          "WRS-U3O2-KK9",
+          "WRS-U3O2-KK11",
+          "WRS-U3O2-KS4"
+        ],
+        "extend": [
+          "WRS-U3O2-KK10",
+          "WRS-U3O2-KK12",
+          "WRS-U3O2-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Fair Go",
+        "icon": "lucide:shield-check"
+      }
+    },
+    {
+      "id": "vm-build-your-portfolio",
+      "zone": "vm34-career",
+      "tier": 2,
+      "status": "ready",
+      "title": "Build Your Portfolio",
+      "tagline": "Proof of what you can do.",
+      "icon": "lucide:book-open-check",
+      "realLife": "Collect the best evidence of your skills and choose the right kind of portfolio for your field.",
+      "literacy": "Purpose, types, evidence and quality of physical, digital and hybrid portfolios.",
+      "vc": {
+        "core": [
+          "WRS-U4O1-KK1",
+          "WRS-U4O1-KK2",
+          "WRS-U4O1-KK3",
+          "WRS-U4O1-KK4",
+          "WRS-U4O1-KK7",
+          "WRS-U4O1-KS1",
+          "WRS-U4O1-KS2",
+          "WRS-U4O1-KS5",
+          "WRS-U4O1-KS6"
+        ],
+        "extend": [
+          "WRS-U4O1-KK9",
+          "WRS-U4O1-KK11",
+          "WRS-U4O1-KS3",
+          "WRS-U4O1-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Curator",
+        "icon": "lucide:gallery-vertical-end"
+      }
+    },
+    {
+      "id": "vm-panel-ready",
+      "zone": "vm34-career",
+      "tier": 3,
+      "status": "ready",
+      "title": "Panel Ready",
+      "tagline": "Show your skills to a panel.",
+      "icon": "lucide:mic-vocal",
+      "realLife": "Present yourself and your portfolio to an interview panel, then use feedback to get better.",
+      "literacy": "Communicating skills to a panel; using a portfolio; evaluating a presentation.",
+      "vc": {
+        "core": [
+          "WRS-U4O2-KK1",
+          "WRS-U4O2-KK3",
+          "WRS-U4O2-KK4",
+          "WRS-U4O2-KK6",
+          "WRS-U4O2-KS1",
+          "WRS-U4O2-KS4",
+          "WRS-U4O2-KS5",
+          "WRS-U4O2-KS6"
+        ],
+        "extend": [
+          "WRS-U4O2-KK5",
+          "WRS-U4O2-KS3"
+        ]
+      },
+      "badge": {
+        "name": "Panel Pro",
+        "icon": "lucide:award"
+      }
+    },
+    {
+      "id": "vm-ask-and-listen",
+      "zone": "vm34-lead",
+      "tier": 1,
+      "status": "ready",
+      "title": "Ask, Listen, Connect",
+      "tagline": "Questions, listening and networks.",
+      "icon": "lucide:ear",
+      "realLife": "Ask good questions, really listen, and build the work contacts that open doors.",
+      "literacy": "Active listening, open questions, diverse teams and networks.",
+      "vc": {
+        "core": [
+          "WRS-U3O3-KK2",
+          "WRS-U3O3-KK3",
+          "WRS-U3O3-KK4",
+          "WRS-U3O3-KK6",
+          "WRS-U3O3-KK8",
+          "WRS-U3O3-KS3",
+          "WRS-U3O3-KS6",
+          "WRS-U3O3-KS7"
+        ],
+        "extend": [
+          "WRS-U3O3-KK7",
+          "WRS-U3O3-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Connector",
+        "icon": "lucide:network"
+      }
+    },
+    {
+      "id": "vm-reach-out",
+      "zone": "vm34-lead",
+      "tier": 1,
+      "status": "ready",
+      "title": "Reach Out",
+      "tagline": "Notice, ask and back your mates.",
+      "icon": "lucide:hand-heart",
+      "realLife": "Read how people are going, and have a supportive conversation, face to face or online.",
+      "literacy": "Social awareness; interpersonal skills; respectful interactions online.",
+      "vc": {
+        "core": [
+          "PDS-U3O1-KK1",
+          "PDS-U3O1-KK2",
+          "PDS-U3O1-KK4",
+          "PDS-U3O1-KK5",
+          "PDS-U3O1-KK7",
+          "PDS-U3O1-KS1",
+          "PDS-U3O1-KS3"
+        ],
+        "extend": [
+          "PDS-U3O1-KS2",
+          "PDS-U3O1-KS4"
+        ]
+      },
+      "badge": {
+        "name": "Good Mate",
+        "icon": "lucide:heart-handshake"
+      }
+    },
+    {
+      "id": "vm-lead-the-way",
+      "zone": "vm34-lead",
+      "tier": 2,
+      "status": "ready",
+      "title": "Lead the Way",
+      "tagline": "Leaders, styles and stepping up.",
+      "icon": "lucide:flag",
+      "realLife": "Understand what makes leadership work, and pick the right style for the moment.",
+      "literacy": "Characteristics of effective leadership; leadership styles and contexts.",
+      "vc": {
+        "core": [
+          "PDS-U3O2-KK1",
+          "PDS-U3O2-KK2",
+          "PDS-U3O2-KK3",
+          "PDS-U3O2-KK4",
+          "PDS-U3O2-KK5",
+          "PDS-U3O2-KS1",
+          "PDS-U3O2-KS2",
+          "PDS-U3O2-KS3"
+        ],
+        "extend": [
+          "PDS-U3O2-KK6",
+          "PDS-U3O2-KK7"
+        ]
+      },
+      "badge": {
+        "name": "Leader",
+        "icon": "lucide:crown"
       }
     },
     {

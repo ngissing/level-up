@@ -1,0 +1,934 @@
+{
+  "id": "vm-lead-the-way",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "You don’t need to be the boss to be a leader. A leader can be the person who gets the team going. Or the one who stays calm when things go wrong. There are different ways to lead. Let’s find yours.",
+      "core": "Think of a good leader you’ve known. A coach, a boss, a teacher, a mate. What made them good? Now think of a bad one. Leadership isn’t just about being in charge. It’s about how you bring people with you. There are different styles, and the best leaders know which one a moment needs.",
+      "extend": "Leadership happens everywhere. At work, in sport, in community groups and in campaigns. It matters most when things change. Good leaders mix personal qualities with a style that fits the moment. Learn the main styles. Look closely at real leaders. Then practise choosing and judging your own approach."
+    },
+    "why": {
+      "support": "Leading well helps your team do better. Everyone can learn to lead.",
+      "core": "Employers want people who can step up. Knowing leadership styles helps you lead well, and work well with leaders.",
+      "extend": "Knowing what makes leaders work helps you lead with purpose, cope with change and judge your own impact."
+    },
+    "canDo": {
+      "support": [
+        "I can name what makes a good leader.",
+        "I can name different ways to lead.",
+        "I can pick a way to lead for a job.",
+        "I can say how I went as a leader."
+      ],
+      "core": [
+        "I can describe the qualities of effective leaders.",
+        "I can explain five leadership styles.",
+        "I can analyse how leaders act in different situations.",
+        "I can apply and evaluate a leadership style."
+      ],
+      "extend": [
+        "I can describe concepts and characteristics of effective leadership.",
+        "I can compare leadership styles across contexts, including times of change.",
+        "I can explain how ethics and innovation shape leadership.",
+        "I can apply and evaluate leadership styles in a real situation."
+      ]
+    },
+    "showIt": "Lead a small real activity using a style you choose, then evaluate how it went.",
+    "vocab": [
+      {
+        "word": "leadership",
+        "meaning": "guiding and inspiring people towards a goal",
+        "example": "Her leadership kept the team together."
+      },
+      {
+        "word": "autocratic",
+        "meaning": "a leader who makes the decisions alone",
+        "example": "In an emergency, autocratic leadership can work."
+      },
+      {
+        "word": "charismatic",
+        "meaning": "a leader whose energy and personality inspire people",
+        "example": "He was a charismatic captain."
+      },
+      {
+        "word": "transformational",
+        "meaning": "a leader who inspires people to change and grow",
+        "example": "A transformational leader helped us dream bigger."
+      },
+      {
+        "word": "distributed",
+        "meaning": "leadership shared across a team",
+        "example": "Distributed leadership gave everyone a role."
+      },
+      {
+        "word": "laissez-faire",
+        "meaning": "a leader who steps back and lets the team decide",
+        "example": "Laissez-faire leadership works with experts."
+      },
+      {
+        "word": "ethics",
+        "meaning": "ideas about what is right and fair",
+        "example": "Good leaders think about ethics.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "innovation",
+        "meaning": "a new idea or way of doing things",
+        "example": "The fundraiser was an innovation.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Lead the Way in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Lead the Way",
+        "sub": "Leaders, styles and stepping up.",
+        "icon": "lucide:flag",
+        "say": "Lead the way. Leaders, styles, and stepping up."
+      },
+      {
+        "kind": "big",
+        "title": "What good leaders do",
+        "text": "Listen. Set a clear goal. Stay calm. Back their people. Do the right thing.",
+        "icon": "lucide:star",
+        "say": "Good leaders listen. They set a clear goal. They stay calm. They back their people. And they do the right thing.",
+        "vc": [
+          "PDS-U3O2-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Style",
+        "pillIcon": "lucide:flag",
+        "title": "Autocratic",
+        "text": "“Do this, now.” Good in emergencies.",
+        "icon": "lucide:siren",
+        "say": "Five styles. Autocratic. The leader decides. Good in an emergency.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Style",
+        "pillIcon": "lucide:flag",
+        "title": "Charismatic",
+        "text": "Energy that makes people want to follow.",
+        "icon": "lucide:sparkles",
+        "say": "Charismatic. Energy and personality that make people want to follow.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Style",
+        "pillIcon": "lucide:flag",
+        "title": "Transformational",
+        "text": "Inspires people to change and grow.",
+        "icon": "lucide:sprout",
+        "say": "Transformational. Inspires people to change and grow.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "4",
+        "pill": "Style",
+        "pillIcon": "lucide:flag",
+        "title": "Distributed",
+        "text": "Everyone leads a part.",
+        "icon": "lucide:users",
+        "say": "Distributed. Leadership is shared, and everyone leads a part.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "5",
+        "pill": "Style",
+        "pillIcon": "lucide:flag",
+        "title": "Laissez-faire",
+        "text": "Steps back. Lets skilled people decide.",
+        "icon": "lucide:armchair",
+        "say": "Laissez-faire. The leader steps back, and lets skilled people decide.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Leading through change",
+        "text": "After his MND diagnosis, Neale Daniher led a fight for a cure.",
+        "icon": "lucide:snowflake",
+        "say": "Leadership matters most in times of change. After his motor neurone disease diagnosis, AFL coach Neale Daniher led a national fight for a cure.",
+        "vc": [
+          "PDS-U3O2-KK3"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Lead a small activity. Then evaluate.",
+        "icon": "lucide:flag",
+        "say": "Your mission. Lead a small real activity. Then evaluate how you went."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Five ways to lead",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "A **leader** helps a group reach a goal. You don’t have to be the boss to lead.\n\n**Good leaders:**\n- listen to people.\n- set a clear goal.\n- stay calm.\n- are fair and honest.\n- help others do their best.\n\n**Five ways to lead:**\n1. **Autocratic.** The leader decides. Good in an emergency.\n2. **Charismatic.** The leader’s energy makes people want to follow.\n3. **Transformational.** The leader helps people grow and change.\n4. **Distributed.** Everyone leads a part of the job.\n5. **Laissez-faire.** The leader steps back. The team decides.\n\nNo style is best every time. A good leader picks the right one for the moment.\n\n**Leaders step up when things change.** That could be a new boss, a flood, or a hard time in someone’s life.\n\nAfter you lead, ask: What worked? What would I do differently?",
+          "core": "**Leadership** is guiding and inspiring people towards a goal. You can lead without a title: as a team captain, a shift leader, an older sibling or a volunteer.\n\n**Characteristics of effective leaders:**\n- Communicate clearly and listen.\n- Set a clear goal, and a plan to reach it.\n- Stay calm under pressure.\n- Act with honesty and fairness (**ethics**).\n- Show **social awareness**: notice how people are going.\n- Back their team and share credit.\n\n**Five leadership styles:**\n1. **Autocratic.** The leader makes decisions alone. Fast and clear. Useful in emergencies, but can shut people out.\n2. **Charismatic.** Energy and personality inspire people. Great for motivation, but can depend too much on one person.\n3. **Transformational.** Inspires people to change and grow towards a big goal.\n4. **Distributed.** Leadership is shared, with people leading different parts. It builds ownership.\n5. **Laissez-faire.** The leader steps back and trusts the team. Works with skilled, motivated people, but can drift.\n\n**Context matters.** Leaders tackle issues in local and global communities. They also lead through change, like a business closing, a disaster or a personal crisis. The best leaders adapt their style to the moment.\n\n**Evaluate your leadership:** What style did I use? Did it suit the situation? What did my team say?",
+          "extend": "**Leadership** is helping others reach a shared goal. You don’t need a title. Captains, shift leaders, volunteers and mates can all lead.\n\n**Effective leaders** talk clearly and listen. They have a vision and a plan. They stay calm under pressure. They are honest, show **social awareness** and empathy, share credit and help others grow.\n\n**Leadership styles:**\n- **Autocratic:** decisions made by the leader alone. Fast and clear in a crisis, but can lower commitment.\n- **Charismatic:** influence through personality and passion. Highly motivating, but at risk if the leader leaves.\n- **Transformational:** inspires people towards a vision and helps them grow.\n- **Distributed:** responsibility shared across the group. It builds capability and ownership.\n- **Laissez-faire:** minimal direction. Suits expert, self-motivated teams, but risks drift.\n\n**Contexts.** Leaders address issues in local and global communities. They lead through **change**: restructures, disasters, illness. Effective leaders read the situation and adapt.\n\n**Ethics and democracy.** Good leaders think about what’s fair and honest. They listen to the people affected. Asking people and voting can build trust.\n\n**Innovation.** Leaders back new ideas to solve problems, like new ways to raise money or get people involved.\n\n**Evaluate** your leadership against the goal, the style’s fit to the context, and feedback from the group."
+        },
+        "vc": [
+          "PDS-U3O2-KK1",
+          "PDS-U3O2-KK2",
+          "PDS-U3O2-KK3",
+          "PDS-U3O2-KK4",
+          "PDS-U3O2-KK5",
+          "PDS-U3O2-KS1"
+        ],
+        "vcNote": "Characteristics of effective leadership, contexts including change, five leadership styles, and the role of social awareness."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Neale Daniher and the fight against MND",
+        "icon": "lucide:snowflake",
+        "body": {
+          "support": "**Neale Daniher** was an AFL player and coach. He coached **Melbourne** for nearly ten years.\n\nIn **2013**, doctors told him he had **motor neurone disease (MND)**. MND slowly stops your muscles working. There is no cure.\n\nNeale decided to fight back. In **2014**, he helped start a charity called **FightMND**. It raises money for research.\n\nOne big event is the **Big Freeze**. Famous people slide into icy water to raise money.\n\nFightMND has put more than **$115 million** into research.\n\nIn **2025**, Neale was named **Australian of the Year**.\n\nNeale died in **May 2026**. He was 65. His work goes on.",
+          "core": "**Neale Daniher** played AFL and later coached **Melbourne** for nearly a decade.\n\nIn **2013**, he was diagnosed with **motor neurone disease (MND)**. MND gradually stops nerves controlling the muscles. There is no cure.\n\nInstead of stepping back, he stepped up. In **2014**, he went public with his illness and co-founded **FightMND**, a charity that funds research and care. Its best-known event is the **Big Freeze**, where well-known people slide into icy water to raise money and awareness.\n\nFightMND has invested more than **$115 million** in MND research. In **2025**, Neale was named **Australian of the Year** for his leadership and advocacy.\n\nNeale died in **May 2026**, aged 65. The Big Freeze continued that year in his honour.\n\nHis story shows leadership through change. He used his profile, his energy and a new idea to bring a whole country into the fight.",
+          "extend": "**Neale Daniher** played AFL and later coached **Melbourne** for nearly ten years.\n\nIn **2013** he was told he had **motor neurone disease (MND)**. It gets worse over time and has no cure. In **2014**, he told the public and co-founded **FightMND**, to fund research and care.\n\nFightMND’s **Big Freeze** became a yearly national event. Well-known people slide into icy water. It turned a fun, new idea into serious money for research. FightMND has put more than **15 million** into MND research.\n\nIn **2025**, Daniher was named **Australian of the Year** for his leadership and advocacy. He died in **May 2026**, aged 65.\n\nThe case shows several features of leadership. He led through change in his own life. He used his fame to tackle a community issue. He backed a new idea, and he inspired others to act. You could call his style **transformational** and **charismatic**. You could also argue the movement became **distributed**, as thousands of people ran their own Big Freeze events."
+        },
+        "source": {
+          "name": "AFL — “Fighter, fundraiser, family: Neale Daniher leaves a legacy greater than just football” (2026)",
+          "url": "https://www.afl.com.au/news/1528051/fighter-fundraiser-family-neale-daniher-leaves-a-legacy-greater-than-just-football"
+        },
+        "think": {
+          "support": [
+            "What did Neale do after he found out he had MND?",
+            "What is the Big Freeze?"
+          ],
+          "core": [
+            "How did Neale lead through change?",
+            "Which leadership styles can you see? Explain one.",
+            "Why did the Big Freeze work so well?"
+          ],
+          "extend": [
+            "How did innovation help FightMND succeed?",
+            "In what sense did the movement become distributed?",
+            "What can a local leader learn from this case?"
+          ]
+        },
+        "vc": [
+          "PDS-U3O2-KK2",
+          "PDS-U3O2-KK3",
+          "PDS-U3O2-KK4",
+          "PDS-U3O2-KS2"
+        ],
+        "vcNote": "A real Australian leader addressing a community issue through a time of change."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Pick the style for the moment",
+      "vc": [
+        "PDS-U3O2-KK4",
+        "PDS-U3O2-KS2"
+      ],
+      "steps": [
+        {
+          "title": "Read the situation",
+          "text": "Urgent? Skilled team? Big change?",
+          "icon": "lucide:eye"
+        },
+        {
+          "title": "Choose a style",
+          "text": "Emergency → autocratic. Experts → laissez-faire. Big project → distributed.",
+          "icon": "lucide:shuffle"
+        },
+        {
+          "title": "Check and adapt",
+          "text": "Is it working? Ask the team. Adjust.",
+          "icon": "lucide:rotate-cw"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "A leadership reflection",
+      "docTitle": "LEADERSHIP LOG: RUNNING THE JUNIOR TRAINING DRILL (EXAMPLE)",
+      "vc": [
+        "PDS-U3O2-KS3"
+      ],
+      "vcNote": "Applying and evaluating a leadership style.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Goal",
+          "value": "Run a 20-minute passing drill for 12 under-10s.",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Style I chose",
+          "value": "Distributed: two kids led each group."
+        },
+        {
+          "n": 3,
+          "label": "Why",
+          "value": "The older kids know the drill and like responsibility."
+        },
+        {
+          "n": 4,
+          "label": "What happened",
+          "value": "Groups ran well. One group argued; I stepped in."
+        },
+        {
+          "n": 5,
+          "label": "Feedback",
+          "value": "Coach: good idea, set clearer rules first."
+        },
+        {
+          "n": 6,
+          "label": "Next time",
+          "value": "Explain the rules to the leaders before we start."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Goal",
+          "note": "Clear and specific."
+        },
+        {
+          "n": 2,
+          "label": "Style",
+          "note": "Named."
+        },
+        {
+          "n": 3,
+          "label": "Reason",
+          "note": "Fits the situation."
+        },
+        {
+          "n": 4,
+          "label": "Evidence",
+          "note": "Honest, with a problem."
+        },
+        {
+          "n": 5,
+          "label": "Feedback",
+          "note": "From someone else."
+        },
+        {
+          "n": 6,
+          "label": "Adapt",
+          "note": "A specific change."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is a characteristic of an **effective leader**?",
+        "options": [
+          "Listens and sets a clear goal",
+          "Takes all the credit",
+          "Never changes plans",
+          "Ignores the team"
+        ],
+        "answer": 0,
+        "explain": "Good leaders communicate and give direction.",
+        "vc": [
+          "PDS-U3O2-KK1"
+        ]
+      },
+      {
+        "q": "A fire alarm goes off at work. Which style fits best?",
+        "options": [
+          "Autocratic",
+          "Laissez-faire",
+          "Distributed",
+          "None"
+        ],
+        "answer": 0,
+        "explain": "In an emergency, fast clear decisions matter.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "q": "Everyone in the team leads one part of the project. That’s…",
+        "options": [
+          "Distributed leadership",
+          "Autocratic leadership",
+          "No leadership",
+          "Charismatic leadership"
+        ],
+        "answer": 0,
+        "explain": "Distributed means leadership is shared.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "q": "A leader steps back and lets a team of experts decide. That’s…",
+        "options": [
+          "Laissez-faire",
+          "Autocratic",
+          "Charismatic",
+          "Bullying"
+        ],
+        "answer": 0,
+        "explain": "Laissez-faire suits skilled, motivated teams.",
+        "vc": [
+          "PDS-U3O2-KK4"
+        ]
+      },
+      {
+        "q": "What did Neale Daniher co-found after his MND diagnosis?",
+        "options": [
+          "FightMND",
+          "A footy club",
+          "A TV show",
+          "A political party"
+        ],
+        "answer": 0,
+        "explain": "FightMND funds MND research and care.",
+        "vc": [
+          "PDS-U3O2-KK3"
+        ]
+      },
+      {
+        "q": "Why does **social awareness** matter for leaders?",
+        "options": [
+          "It helps them notice how their team is going",
+          "It doesn’t",
+          "It makes them more famous",
+          "It lets them skip listening"
+        ],
+        "answer": 0,
+        "explain": "Leaders need to read people to lead them well.",
+        "vc": [
+          "PDS-U3O2-KK5"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Lead a small real job, like a game, a drill or a class task. Pick a way to lead. Say why. Then write what went well and what you’d change.",
+      "core": "Lead a small real activity. Choose a leadership style and justify it for the situation, lead the activity, get feedback, and evaluate how well your style worked.",
+      "extend": "Plan and lead a real activity. Justify your leadership style for the context, apply it, collect feedback, and evaluate your leadership against the characteristics of effective leadership, including ethics or innovation."
+    },
+    "checklist": [
+      "I set a clear goal for the activity",
+      "I chose a leadership style and said why it fits",
+      "I led the activity",
+      "I got feedback from someone involved",
+      "I evaluated how it went and what I’d change"
+    ],
+    "levelUp": "Lead the same kind of activity again with a different style. Compare the two. Which worked better, and why?",
+    "vc": [
+      "PDS-U3O2-KK1",
+      "PDS-U3O2-KK4",
+      "PDS-U3O2-KS1",
+      "PDS-U3O2-KS2",
+      "PDS-U3O2-KS3"
+    ],
+    "solo": "Lead an activity outside school instead, such as a family task, a game with younger kids or a club job. Ask one person involved for feedback.",
+    "model": {
+      "kind": "Example leadership evaluation",
+      "text": "**Activity:** setting up the stalls for our school market day, with five Year 9 helpers.\n\n**Goal:** all ten stalls set up by 8:30 am.\n\n**Style:** distributed. I gave each helper two stalls to own. I checked in on everyone.\n\n**Why:** the helpers knew the layout from last year. Giving them ownership kept them keen.\n\n**What happened:** eight stalls were ready by 8:30. Two were late, because one helper didn’t turn up and nobody covered.\n\n**Feedback:** a teacher said I stayed calm, but I should have had a backup plan.\n\n**Next time:** name a backup person for each pair of stalls. I’d stay distributed, but plan for gaps.",
+      "why": [
+        "The style is named and justified for this situation.",
+        "It’s honest about what went wrong, with evidence.",
+        "Feedback leads to a specific change, keeping what worked."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Choosing a style",
+        "start": "No style named.",
+        "good": "Style named and justified.",
+        "great": "Justified against the context."
+      },
+      {
+        "skill": "Leading",
+        "start": "Little evidence of leading.",
+        "good": "Led the activity with a clear goal.",
+        "great": "Adapted when things changed."
+      },
+      {
+        "skill": "Evaluation",
+        "start": "“It went well.”",
+        "good": "Feedback and one change.",
+        "great": "Measured against leadership qualities."
+      }
+    ],
+    "choices": {
+      "prompt": "What will you lead?",
+      "options": [
+        "A training drill or game for younger kids",
+        "A group task in class",
+        "A shift task or job at work",
+        "A small community or school event"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Five ways to lead",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "List **four** characteristics of effective leaders.",
+            "lines": 2,
+            "vc": [
+              "PDS-U3O2-KK1"
+            ]
+          },
+          {
+            "q": "Describe the five leadership styles in a few words each.",
+            "lines": 4,
+            "vc": [
+              "PDS-U3O2-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "Why do leaders matter when things change?",
+              "core": "Give an example of leadership during a time of change.",
+              "extend": "How should a leader’s style change during a crisis? Give an example."
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U3O2-KK3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Which style fits?",
+        "pagebreak": true,
+        "choices": [
+          "Autocratic",
+          "Charismatic",
+          "Transformational",
+          "Distributed",
+          "Laissez-faire"
+        ],
+        "reasonLabel": "Why does it fit?",
+        "instructions": "Which leadership style fits each situation best? Explain why.",
+        "vc": [
+          "PDS-U3O2-KK4",
+          "PDS-U3O2-KS2"
+        ],
+        "cards": [
+          {
+            "from": "Work",
+            "text": "A gas leak in the kitchen. Everyone needs to get out now.",
+            "answer": "Autocratic",
+            "flags": "Emergency: fast, clear orders."
+          },
+          {
+            "from": "Sport",
+            "text": "The team is down at half-time and needs a lift.",
+            "answer": "Charismatic",
+            "flags": "Energy and belief."
+          },
+          {
+            "from": "Community",
+            "text": "A youth group wants to change how the town treats young people.",
+            "answer": "Transformational",
+            "flags": "Vision and growth.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          },
+          {
+            "from": "School",
+            "text": "Six students run a market day with lots of stalls.",
+            "answer": "Distributed",
+            "flags": "Share the load."
+          },
+          {
+            "from": "Work",
+            "text": "A team of experienced electricians on a job they know well.",
+            "answer": "Laissez-faire",
+            "flags": "Skilled, self-motivated."
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: Neale Daniher and the fight against MND",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What did Neale Daniher do after his diagnosis?",
+            "lines": 2,
+            "vc": [
+              "PDS-U3O2-KK3"
+            ]
+          },
+          {
+            "q": "Which leadership style(s) can you see? Give evidence.",
+            "lines": 3,
+            "vc": [
+              "PDS-U3O2-KK4",
+              "PDS-U3O2-KS2"
+            ]
+          },
+          {
+            "q": {
+              "support": "What is one thing you could learn from Neale?",
+              "core": "How did Neale use leadership to address a community issue?",
+              "extend": "How did innovation and distributed leadership help FightMND grow?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U3O2-KK2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "A leadership reflection",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it matter?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the log. Say what it shows.",
+          "core": "Each number marks part of the log. Explain why it makes a strong evaluation."
+        }
+      },
+      {
+        "type": "table",
+        "title": "Plan my leadership",
+        "pagebreak": true,
+        "instructions": "Plan the activity you’ll lead.",
+        "vc": [
+          "PDS-U3O2-KS3"
+        ],
+        "columns": [
+          "Plan",
+          "Mine"
+        ],
+        "rows": [
+          [
+            "Activity and team",
+            ""
+          ],
+          [
+            "Goal",
+            ""
+          ],
+          [
+            "Style I’ll use",
+            ""
+          ],
+          [
+            "Why it fits",
+            ""
+          ],
+          [
+            "What could go wrong (and plan B)",
+            ""
+          ],
+          [
+            "Who I’ll ask for feedback",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my leadership evaluation",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U3O2-KK1",
+          "PDS-U3O2-KS1",
+          "PDS-U3O2-KS3"
+        ],
+        "vcNote": "Applying and evaluating a leadership style in a real activity.",
+        "prompt": {
+          "support": "Write about what you led. Say **the goal**, **your style and why**, **what happened**, **feedback** and **next time**.",
+          "core": "Write your evaluation: activity and goal, your style and why it fit, what happened, the feedback you got, and what you’d change.",
+          "extend": "Evaluate your leadership: the context and goal, your justified style, what happened, feedback, and how you measured up to the characteristics of effective leadership, including ethics or innovation."
+        },
+        "plan": [
+          {
+            "label": "Activity:",
+            "lines": 1
+          },
+          {
+            "label": "Feedback from:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Activity:",
+          "Goal:",
+          "Style:",
+          "Why:",
+          "What happened:",
+          "Next time:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "goal",
+          "style + why",
+          "what happened",
+          "feedback",
+          "next time"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: two styles",
+        "pagebreak": true,
+        "instructions": "Lead the same kind of activity again with a different style.",
+        "items": [
+          {
+            "q": "The second style, and what changed:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "PDS-U3O2-KS3"
+            ]
+          },
+          {
+            "q": "Which worked better, and why:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "PDS-U3O2-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know what makes a good leader.",
+          "I know five leadership styles.",
+          "I can choose a style for a situation.",
+          "I can evaluate my leadership."
+        ],
+        "questions": [
+          "A leader I admire, and why:",
+          "The style that suits me best:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students describe the characteristics of effective leadership, explore contexts including leadership during change and leadership on community issues, compare five leadership styles (autocratic, charismatic, transformational, distributed, laissez-faire), and apply and evaluate a style while leading a real activity. The case study is Neale Daniher, who co-founded FightMND after his MND diagnosis and was 2025 Australian of the Year. PDS Unit 3, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "Arrange leadership opportunities: junior sport, buddy programs, class tasks, school events or workplace tasks.",
+      "Neale Daniher died in May 2026. Be sensitive if students have experienced illness or loss in their families.",
+      "Prepare a feedback slip students can give to someone in their activity."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Leaders and styles",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** best and worst leader you’ve had: what was the difference?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** which style fits?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — Leading through change",
+        "minutes": 50,
+        "steps": [
+          "**Case study (25 min):** Neale Daniher and FightMND.",
+          "**Annotate (10 min):** leadership log.",
+          "**Plan (15 min):** plan my leadership."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Lead it (in class or outside)",
+        "minutes": 50,
+        "steps": [
+          "**Students lead their activity.**",
+          "**Collect feedback.**"
+        ]
+      },
+      {
+        "title": "Lesson 4 — Evaluate",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min).**",
+          "**Level Up (10 min):** two styles.",
+          "**Reflect + sign-off (10 min).**"
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Effective leaders: communicate, listen, set goals, stay calm, act ethically, show social awareness, develop others.",
+      "Styles: autocratic, charismatic, transformational, distributed, laissez-faire; each fits some contexts better.",
+      "Leadership matters in community issues and times of change.",
+      "Ethics, democracy and innovation shape good leadership.",
+      "Evaluate against the goal, the style’s fit and feedback."
+    ],
+    "differentiation": {
+      "support": [
+        "A simple, structured activity (e.g. running a game).",
+        "Style cards.",
+        "Sentence starters."
+      ],
+      "extend": [
+        "Analyse ethics and innovation.",
+        "Compare two styles (Level Up).",
+        "Lead a more complex event."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U3O2-KK1",
+        "evidence": "Describes characteristics of effective leadership (questions, evaluation)."
+      },
+      {
+        "vc": "PDS-U3O2-KK2",
+        "evidence": "Describes leadership addressing community issues (case study)."
+      },
+      {
+        "vc": "PDS-U3O2-KK3",
+        "evidence": "Describes leadership during times of change (questions, case study)."
+      },
+      {
+        "vc": "PDS-U3O2-KK4",
+        "evidence": "Explains leadership styles (sort, questions)."
+      },
+      {
+        "vc": "PDS-U3O2-KK5",
+        "evidence": "Links social awareness and interpersonal skills to leadership (quiz, evaluation)."
+      },
+      {
+        "vc": "PDS-U3O2-KS1",
+        "evidence": "Describes concepts relating to leadership (evaluation)."
+      },
+      {
+        "vc": "PDS-U3O2-KS2",
+        "evidence": "Compares and analyses styles and contexts (sort, case study)."
+      },
+      {
+        "vc": "PDS-U3O2-KS3",
+        "evidence": "Applies and evaluates a leadership style (plan, evaluation)."
+      },
+      {
+        "vc": "PDS-U3O2-KK6",
+        "evidence": "Considers ethics or democracy in leadership.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "PDS-U3O2-KK7",
+        "evidence": "Explains how innovation helps leaders solve problems (case study).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** gas leak — autocratic; half-time — charismatic; youth group — transformational; market day — distributed; experienced electricians — laissez-faire.\n\n**Case study:** coached Melbourne for nearly a decade; diagnosed with MND in 2013; went public and co-founded FightMND in 2014; the Big Freeze raises money and awareness; FightMND has invested more than $115 million in research; 2025 Australian of the Year; died May 2026 aged 65. Styles: transformational, charismatic; the movement became distributed as others ran their own events; innovation in fundraising.\n\n**Annotation:** 1 clear goal; 2 style named; 3 justified for context; 4 honest evidence; 5 feedback from others; 6 specific adaptation.",
+    "resources": [
+      {
+        "label": "AFL — Neale Daniher leaves a legacy greater than just football",
+        "url": "https://www.afl.com.au/news/1528051/fighter-fundraiser-family-neale-daniher-leaves-a-legacy-greater-than-just-football"
+      },
+      {
+        "label": "FightMND",
+        "url": "https://fightmnd.org.au/"
+      },
+      {
+        "label": "Australian of the Year Awards — Neale Daniher AO",
+        "url": "https://www.australianoftheyear.org.au/recipients/neale-daniher-ao"
+      }
+    ],
+    "realityCheck": [
+      "**Recent death.** Neale Daniher died in May 2026; some students may connect this to family illness. Handle with care.",
+      "**Everyone can lead.** Quiet students can lead small, structured tasks; leadership isn’t about being loud.",
+      "**Real activities need setting up.** Line up opportunities early so every student leads something real.",
+      "**One task, one unit:** this is a PDS Unit 3 task, separate from any team project assessed for Outcome 3."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, style cards and a simple activity to lead.",
+      "core": "Aimed at about Years 5–6 reading: five styles, leadership through change and a justified, evaluated activity.",
+      "extend": "Aimed at about Year 7 and up: ethics, democracy and innovation, and comparing two styles."
+    }
+  }
+}

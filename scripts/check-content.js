@@ -45,6 +45,9 @@ for (const id of [...Object.keys(c.skills), ...Object.keys(c.zones), ...c.milest
 
 for (const s of Object.values(c.skills)) {
   for (const id of [...s.vc.core, ...s.vc.extend, ...(s.vc.support || [])]) if (!vcIds.has(id)) err(s.id, `unknown VC id ${id}`);
+  // One task, one VM unit or study: a course links to Literacy, WRS or PDS, never a mix.
+  const studiesUsed = [...new Set([...s.vc.core, ...s.vc.extend].map((id) => c.vc[id]?.study).filter(Boolean))];
+  if (studiesUsed.length > 1) err(s.id, `links to more than one study (${studiesUsed.join(', ')}): one assessment task can only count for one VM study`);
   if (!c.zones[s.zone]) err(s.id, `unknown zone ${s.zone}`);
   if (s.status === 'ready' && !s.course) err(s.id, `status is "ready" but content/${program}/skills/${s.id}.json is missing`);
   if (!s.course) continue;

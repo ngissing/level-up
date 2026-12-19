@@ -1,0 +1,841 @@
+{
+  "id": "vm-where-you-belong",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "You belong to more groups than you think. Your town. Your footy club. Your family. Your culture. Your group chat. These are all communities. Each one needs people to get involved.",
+      "core": "Your town, your footy club, your culture, your gaming crew, your country: they’re all communities. Some you’re born into. Some you choose. Every one of them only works if people turn up and pitch in. So what makes a community, and how do you get more people involved?",
+      "extend": "Communities form around place, culture, shared interests and shared needs. They exist at local, national and global levels. Being a citizen brings rights and responsibilities. Strong communities need people to take part. Learn what shapes a community, who’s in it, and how to bring more people in."
+    },
+    "why": {
+      "support": "Being part of a community helps you feel like you belong.",
+      "core": "People who belong to a community are often happier and healthier. Communities also need young people to keep them going.",
+      "extend": "Getting involved builds your wellbeing, your contacts and your skills. It helps the community too."
+    },
+    "canDo": {
+      "support": [
+        "I can name communities I belong to.",
+        "I can say what makes a community.",
+        "I can name some rights and duties of citizens.",
+        "I can help get people involved."
+      ],
+      "core": [
+        "I can explain local, national and global communities.",
+        "I can explain what shapes a community and the groups in it.",
+        "I can describe the rights and responsibilities of citizens.",
+        "I can use a strategy to get more people involved."
+      ],
+      "extend": [
+        "I can describe concepts of community and citizenship.",
+        "I can analyse the factors that shape communities and groups, including First Nations communities.",
+        "I can explain active citizenship and community engagement.",
+        "I can apply and justify strategies to promote participation."
+      ]
+    },
+    "showIt": "Make a community map, then create an invite that gets more people involved in a real local group.",
+    "vocab": [
+      {
+        "word": "community",
+        "meaning": "a group of people who share a place, interest or culture",
+        "example": "Our netball club is a community."
+      },
+      {
+        "word": "citizen",
+        "meaning": "a full member of a country, with rights and duties",
+        "example": "Australian citizens over 18 must vote."
+      },
+      {
+        "word": "rights",
+        "meaning": "what you are allowed or entitled to",
+        "example": "We have the right to free speech."
+      },
+      {
+        "word": "responsibilities",
+        "meaning": "what you are expected to do",
+        "example": "Obeying the law is a responsibility."
+      },
+      {
+        "word": "volunteer",
+        "meaning": "someone who helps without being paid",
+        "example": "She’s a volunteer at the food bank."
+      },
+      {
+        "word": "participation",
+        "meaning": "taking part",
+        "example": "Participation in the club has grown."
+      },
+      {
+        "word": "demographics",
+        "meaning": "facts about the people in a place, like age and background",
+        "example": "The town’s demographics show lots of young families.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "active citizenship",
+        "meaning": "getting involved to make your community better",
+        "example": "Joining a clean-up day is active citizenship.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Where You Belong in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Where You Belong",
+        "sub": "Communities, citizens and getting involved.",
+        "icon": "lucide:map-pinned",
+        "say": "Where you belong. Communities, citizens, and getting involved."
+      },
+      {
+        "kind": "steps",
+        "title": "Three sizes of community",
+        "steps": [
+          "Local: your town, school or club",
+          "National: Australia",
+          "Global: the whole world"
+        ],
+        "say": "Communities come in three sizes. Local, like your town or club. National, like Australia. And global, the whole world.",
+        "vc": [
+          "PDS-U2O1-KK1"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "What brings people together?",
+        "text": "Place. Culture. Interests. Age. Shared needs.",
+        "icon": "lucide:magnet",
+        "say": "What brings people together? Living in the same place. Sharing a culture, an interest, an age, or a need.",
+        "vc": [
+          "PDS-U2O1-KK2"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Citizens",
+        "text": "Rights, like free speech. Responsibilities, like obeying the law and voting.",
+        "icon": "lucide:landmark",
+        "say": "Citizens have rights, like free speech. And responsibilities, like obeying the law, and voting from age eighteen.",
+        "vc": [
+          "PDS-U2O1-KK4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "1,297",
+        "title": "Men’s, Women’s and Community Sheds belong to the Australian Men’s Shed Association",
+        "sub": "Source: Australian Men’s Shed Association",
+        "say": "Men’s Sheds started in Australia. Now one thousand, two hundred and ninety-seven sheds belong to the Australian Men’s Shed Association.",
+        "vc": [
+          "PDS-U2O1-KK2",
+          "PDS-U2O1-KK3"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Get people involved",
+        "text": "Ask them. Make it easy. Make it fun. Say thanks.",
+        "icon": "lucide:hand-helping",
+        "say": "Want more people involved? Ask them personally. Make it easy. Make it fun. And say thanks.",
+        "vc": [
+          "PDS-U2O1-KK6"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Make an invite that gets people involved in a local group.",
+        "icon": "lucide:mail-open",
+        "say": "Your mission. Make an invite that gets more people involved in a real local group."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "What makes a community",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "A **community** is a group of people who share something. It could be a place, a culture, an interest or a need.\n\n**Three sizes:**\n- **Local.** Your town, school, club or street.\n- **National.** All of Australia.\n- **Global.** The whole world.\n\n**What brings people together?**\n- Living in the same place.\n- Sharing a culture or language.\n- Liking the same thing, like a sport.\n- Being the same age.\n- Needing the same help.\n\n**Groups in a community.** A town has lots of groups. There are young people and old people. There are First Nations people. There are people from other countries. There are clubs and churches.\n\n**Citizens** have **rights**. You can speak freely. You can get a fair trial.\nCitizens also have **responsibilities**. They obey the law. At 18, they must vote.\n\n**Getting people involved:**\n- Ask people yourself.\n- Make it easy to join.\n- Make it fun.\n- Say thank you.",
+          "core": "A **community** is a group of people who share something: a place, a culture, an interest or a need. You belong to many at once.\n\n**Levels of community:**\n- **Local.** Your town, school, club or neighbourhood.\n- **National.** Australia.\n- **Global.** People across the world, linked by issues like climate.\n\n**What shapes a community?**\n- **Geography.** Where people live. Country towns and cities are different.\n- **Demographics.** Age, culture, language and income.\n- **Shared interests.** Sport, music, faith, gaming.\n- **Shared needs.** Support groups, food relief, parents’ groups.\n\n**Groups within a community** include young and old people and First Nations communities. They also include migrants, people with disability, clubs and faith groups. Different things affect each group. For example, a drought hits farming families hardest.\n\n**Citizens’ rights** include free speech, freedom of religion, and a fair trial. **Responsibilities** include obeying the law, enrolling and voting from 18, and serving on a jury if asked.\n\n**Active citizenship** means getting involved: volunteering, joining a club, speaking up.\n\n**How to boost participation:**\n- Ask people personally.\n- Make it easy: a clear time, place and contact.\n- Make it welcoming and fun.\n- Give people a real job.\n- Thank them.",
+          "extend": "A **community** is a group of people who share a place, culture, interest or need. Communities exist at **local**, **national** and **global** levels. Most people belong to many at once.\n\n**What shapes a community?**\n- **Geography.** Country and city communities differ in distance, climate and services.\n- **Demographics.** Age, culture, language, income and family types.\n- **Shared interests and values.** Sport, faith, causes and online interests.\n- **Shared needs.** Support services, mutual help and advocacy groups.\n\nDifferent things affect each **group** in a community. A drought hits farming families hardest. A factory closing hits workers and their families. For First Nations communities, connection to Country, culture and kin is central. The effects of colonisation still shape access to services and chances.\n\n**Citizenship** brings rights and responsibilities. Rights include free speech, freedom of religion and a fair trial. Responsibilities include obeying the law, enrolling and voting from 18, and serving on a jury if asked.\n\n**Community engagement** includes active citizenship, leadership, empathy and connection to culture.\n\n**Ways to boost participation:**\n- Invite people personally.\n- Remove barriers, like cost, transport and timing.\n- Welcome newcomers.\n- Give people real roles.\n- Team up with groups that already exist.\n- Use the channels your audience already uses.\n- Thank people for what they do."
+        },
+        "vc": [
+          "PDS-U2O1-KK1",
+          "PDS-U2O1-KK2",
+          "PDS-U2O1-KK3",
+          "PDS-U2O1-KK4",
+          "PDS-U2O1-KK6",
+          "PDS-U2O1-KS1"
+        ],
+        "vcNote": "Levels of community, factors shaping communities, groups within them, citizens’ rights and responsibilities, and strategies to promote participation."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "The shed that started a movement",
+        "icon": "lucide:hammer",
+        "body": {
+          "support": "A **Men’s Shed** is a place where people meet to make and fix things. They also talk, have a cuppa and make friends.\n\nThe first Men’s Shed started in **1993**. It was in **Goolwa**, a small town in South Australia.\n\nThe idea spread. In **2007**, a group was set up to help all the sheds. It is called the **Australian Men’s Shed Association**.\n\nNow **1,297** sheds are members. Some are Women’s Sheds and Community Sheds too.\n\nThere are more than **2,500** sheds in **12 countries**.\n\nSheds help people feel less lonely. They give people a place to belong.",
+          "core": "A **Men’s Shed** is a community space where people meet to make, fix and learn. They share skills, have a cuppa and talk. Many sheds also do projects for their town.\n\nThe movement started in **Goolwa**, South Australia, in **1993**. The idea spread across the country. In **2007**, the **Australian Men’s Shed Association** (AMSA) was formed to support the sheds and reduce social isolation.\n\nBy its 30th anniversary, AMSA said **1,297** Men’s, Women’s and Community Sheds were members. Worldwide, there were more than **2,500** sheds in **12 countries**.\n\nWhy does it work? A shed brings people together around a shared interest. It gives them a real job to do. And it’s welcoming. For many older men, it’s a place to connect when work or family life changes.\n\nAMSA calls the Men’s Shed “an Australian made icon”.",
+          "extend": "**Men’s Sheds** are community spaces. People gather to make, repair and learn side by side. Talking and connecting happen around the work. Many sheds do projects for local schools, councils and charities.\n\nThe movement began in **Goolwa**, South Australia, in **1993**. It grew from the ground up. In **2007**, the **Australian Men’s Shed Association** (AMSA) was formed to support sheds and reduce social isolation, especially among older men.\n\nAt the movement’s 30-year mark, AMSA reported **1,297** member sheds, including Women’s and Community Sheds. Worldwide, the movement had grown to more than **2,500** sheds in **12 countries**.\n\nThe case shows what helps a community form. There is a shared interest: making and fixing. There is a shared need: connection after retirement or loss. And there is geography: sheds matter in small towns with few other services. It also shows ways to boost participation. Sheds have a clear purpose, real jobs to do and a welcoming culture."
+        },
+        "source": {
+          "name": "Australian Men’s Shed Association — “An Australian-made icon: celebrating 30 years”",
+          "url": "https://mensshed.org/an-australian-made-icon-celebrating-30-years-of-connection-community-and-camaraderie/"
+        },
+        "think": {
+          "support": [
+            "Where did the first Men’s Shed start?",
+            "How do sheds help people?"
+          ],
+          "core": [
+            "What brings people together in a shed?",
+            "Why might sheds matter more in small towns?",
+            "What could your community learn from sheds?"
+          ],
+          "extend": [
+            "Which factors of community formation does this case show?",
+            "Which participation strategies help sheds grow?",
+            "Which group in your community could benefit from a similar idea?"
+          ]
+        },
+        "vc": [
+          "PDS-U2O1-KK2",
+          "PDS-U2O1-KK3",
+          "PDS-U2O1-KK6",
+          "PDS-U2O1-KS2"
+        ],
+        "vcNote": "A real example of how communities form and how participation is promoted."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Community at three levels",
+      "vc": [
+        "PDS-U2O1-KK1"
+      ],
+      "steps": [
+        {
+          "title": "Local",
+          "text": "Your town, school, club, street.",
+          "icon": "lucide:house"
+        },
+        {
+          "title": "National",
+          "text": "Australia: laws, voting, shared events.",
+          "icon": "lucide:flag"
+        },
+        {
+          "title": "Global",
+          "text": "Linked by issues like climate and health.",
+          "icon": "lucide:globe"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Anatomy of a good invite",
+      "docTitle": "COME HELP AT THE COMMUNITY GARDEN! (EXAMPLE)",
+      "vc": [
+        "PDS-U2O1-KK6",
+        "PDS-U2O1-KS3"
+      ],
+      "vcNote": "Strategies to promote community participation.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Hook",
+          "value": "Grow food, meet people, get your hands dirty.",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "What you’ll do",
+          "value": "Plant seedlings and help with the BBQ."
+        },
+        {
+          "n": 3,
+          "label": "When and where",
+          "value": "Saturday 10 am–12 pm, behind the library."
+        },
+        {
+          "n": 4,
+          "label": "Barriers removed",
+          "value": "Free. No experience needed. Gloves provided."
+        },
+        {
+          "n": 5,
+          "label": "How to join",
+          "value": "Just turn up, or text Kim on 0400 000 000."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Why come?",
+          "note": "What’s in it for them."
+        },
+        {
+          "n": 2,
+          "label": "A real job",
+          "note": "People like a role."
+        },
+        {
+          "n": 3,
+          "label": "Details",
+          "note": "Clear time and place."
+        },
+        {
+          "n": 4,
+          "label": "Easy",
+          "note": "Removes reasons to say no."
+        },
+        {
+          "n": 5,
+          "label": "Contact",
+          "note": "One simple next step."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is a **local** community?",
+        "options": [
+          "Your footy club",
+          "Australia",
+          "The United Nations",
+          "The whole internet"
+        ],
+        "answer": 0,
+        "explain": "Local communities are close to home.",
+        "vc": [
+          "PDS-U2O1-KK1"
+        ]
+      },
+      {
+        "q": "Which is a **responsibility** of Australian citizens?",
+        "options": [
+          "Voting from age 18",
+          "Free speech",
+          "A fair trial",
+          "Freedom of religion"
+        ],
+        "answer": 0,
+        "explain": "The others are rights.",
+        "vc": [
+          "PDS-U2O1-KK4"
+        ]
+      },
+      {
+        "q": "What brings people together into a community?",
+        "options": [
+          "A shared place, culture, interest or need",
+          "Nothing",
+          "Only money",
+          "Only age"
+        ],
+        "answer": 0,
+        "explain": "Communities form around many shared things.",
+        "vc": [
+          "PDS-U2O1-KK2"
+        ]
+      },
+      {
+        "q": "Where did the Men’s Shed movement start?",
+        "options": [
+          "Goolwa, South Australia",
+          "London",
+          "Sydney Opera House",
+          "New York"
+        ],
+        "answer": 0,
+        "explain": "It began in Goolwa in 1993.",
+        "vc": [
+          "PDS-U2O1-KK2"
+        ]
+      },
+      {
+        "q": "Which is the **best** way to get more people to join a club?",
+        "options": [
+          "Ask them personally and make it easy",
+          "Keep the time a secret",
+          "Charge a big fee",
+          "Only invite your best friend"
+        ],
+        "answer": 0,
+        "explain": "Personal invites and removing barriers work.",
+        "vc": [
+          "PDS-U2O1-KK6"
+        ]
+      },
+      {
+        "q": "Joining a clean-up day to improve your town is an example of…",
+        "options": [
+          "Active citizenship",
+          "A responsibility you can be fined for",
+          "Demographics",
+          "Geography"
+        ],
+        "answer": 0,
+        "explain": "Active citizenship is getting involved.",
+        "vc": [
+          "PDS-U2O1-KK5"
+        ],
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make a map of the communities you belong to. Then pick a real local group. Make an invite to get more people to join it.",
+      "core": "Make a community map showing your local, national and global communities. Then create an invite (poster, post or flyer) that gets more people involved in a real local group, using at least three participation strategies.",
+      "extend": "Create a community map that analyses what shapes each of your communities. Then design an invite for a real local group that targets a specific audience, uses and justifies participation strategies, and removes barriers to joining."
+    },
+    "checklist": [
+      "My map shows local, national and global communities",
+      "I chose a real local group",
+      "My invite says what, when, where and how to join",
+      "I used at least three ways to get people involved",
+      "I checked the details with the group (or my teacher)"
+    ],
+    "levelUp": "Share your invite with the group, or with five people who might join. Record what happened.",
+    "vc": [
+      "PDS-U2O1-KK1",
+      "PDS-U2O1-KK3",
+      "PDS-U2O1-KK6",
+      "PDS-U2O1-KS1",
+      "PDS-U2O1-KS3"
+    ],
+    "model": {
+      "kind": "Example invite and strategy notes",
+      "text": "**JUNIOR CRICKET NEEDS YOU!**\nLove cricket? Want to help kids learn?\n\n**What:** help coach the Under 10s. No experience needed. We’ll train you.\n**When:** Saturdays 9–10 am, from February.\n**Where:** Rec Reserve, main oval.\n**Cost:** free. You get a club shirt and a sausage after.\n**Join:** message Coach Lee on the club Facebook page.\n\n**My strategies:**\n1. A real job (coaching), so people feel useful.\n2. Barriers removed: free, no experience, training given.\n3. Shared on the club page, where families already look.",
+      "why": [
+        "It tells people what’s in it for them, straight away.",
+        "Every detail is clear: what, when, where, cost and how to join.",
+        "The strategies are named and explained, not just used."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Community map",
+        "start": "One or two communities.",
+        "good": "Local, national and global.",
+        "great": "Explains what shapes each one."
+      },
+      {
+        "skill": "The invite",
+        "start": "Missing key details.",
+        "good": "Clear what, when, where, how.",
+        "great": "Written for a specific audience."
+      },
+      {
+        "skill": "Participation strategies",
+        "start": "No clear strategy.",
+        "good": "Three strategies used.",
+        "great": "Strategies named and justified."
+      }
+    ],
+    "choices": {
+      "prompt": "Which local group will your invite be for?",
+      "options": [
+        "A sports club",
+        "A volunteer group (like food relief or Landcare)",
+        "A youth group or youth council",
+        "A cultural or faith group"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: What makes a community",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Give an example of a local, a national and a global community.",
+            "lines": 3,
+            "vc": [
+              "PDS-U2O1-KK1"
+            ]
+          },
+          {
+            "q": "Name **two** rights and **two** responsibilities of citizens.",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O1-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "Name three groups in your town.",
+              "core": "Name three groups in your community. How might a drought or a factory closing affect one of them?",
+              "extend": "Choose two groups in your community. How do social, cultural, environmental or economic factors affect each one differently?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U2O1-KK3",
+              "PDS-U2O1-KK7"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My community map",
+        "pagebreak": true,
+        "instructions": "List communities you belong to. Say what brings people together. Row 1 is an example.",
+        "vc": [
+          "PDS-U2O1-KK1",
+          "PDS-U2O1-KK2"
+        ],
+        "columns": [
+          "Community",
+          "Level",
+          "What brings us together?",
+          "My role"
+        ],
+        "rows": [
+          [
+            "Netball club",
+            "Local",
+            "Shared interest: netball",
+            "Player, help at canteen"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: the shed that started a movement",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What is a Men’s Shed, and where did the first one start?",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O1-KK2"
+            ]
+          },
+          {
+            "q": "Why do sheds help people feel like they belong?",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O1-KK3"
+            ]
+          },
+          {
+            "q": {
+              "support": "Could your town use an idea like this? For who?",
+              "core": "What participation strategies help sheds grow?",
+              "extend": "Analyse the factors that helped this community form and grow."
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U2O1-KK6",
+              "PDS-U2O1-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Anatomy of a good invite",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it get people involved?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the invite. Use the word bank. Say what it does.",
+          "core": "Each number marks a strategy. Say what it is, and why it helps get people involved."
+        },
+        "wordBank": {
+          "support": [
+            "why come",
+            "a real job",
+            "time and place",
+            "makes it easy",
+            "how to join"
+          ]
+        }
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my invite",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U2O1-KK6",
+          "PDS-U2O1-KS3"
+        ],
+        "vcNote": "Applying strategies to promote community participation.",
+        "prompt": {
+          "support": "Make an invite for a real local group. Say **what**, **when**, **where** and **how to join**. Make it easy and fun.",
+          "core": "Create an invite for a real local group. Include what, when, where and how to join, and use at least three participation strategies. Then list your strategies.",
+          "extend": "Design an invite for a real local group aimed at a specific audience. Use and justify participation strategies, including how you remove barriers to joining."
+        },
+        "plan": [
+          {
+            "label": "The group:",
+            "lines": 1
+          },
+          {
+            "label": "Who I want to involve:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Love … ? Come and…",
+          "What:",
+          "When and where:",
+          "Join:",
+          "My strategies:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "what",
+          "when + where",
+          "how to join",
+          "three strategies",
+          "details checked"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: share it",
+        "pagebreak": true,
+        "instructions": "Share your invite with the group, or with five people who might join.",
+        "items": [
+          {
+            "q": "Who I shared it with, and how:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "PDS-U2O1-KS3"
+            ]
+          },
+          {
+            "q": "What happened, and what I’d change:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "PDS-U2O1-KS3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can name my communities.",
+          "I know what shapes a community.",
+          "I know citizens’ rights and responsibilities.",
+          "I can get people involved."
+        ],
+        "questions": [
+          "A community I’d like to be more involved in:",
+          "One way I could help it:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students explore community at local, national and global levels, the factors that shape communities (geography, demographics, shared interests and needs), groups within communities including First Nations communities, and citizens’ rights and responsibilities. The case study is the Men’s Shed movement, which began in Goolwa, SA, in 1993. Students make a community map and an invite that promotes participation in a real local group. PDS Unit 2, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "List real local groups students could choose (sports clubs, Landcare, food relief, youth council, cultural groups).",
+      "If a student will share their invite, check details with the group first.",
+      "Know local First Nations organisations and your school’s protocols for referring to them."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Communities",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** how many communities do you belong to? Count them.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Community map (20 min).**"
+        ]
+      },
+      {
+        "title": "Lesson 2 — Belonging and participation",
+        "minutes": 50,
+        "steps": [
+          "**Case study (20 min):** Men’s Sheds.",
+          "**Annotate (15 min):** a good invite.",
+          "**Choose a group (15 min):** research details."
+        ]
+      },
+      {
+        "title": "Lesson 3 — The invite",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min).**",
+          "**Level Up (10 min):** share it.",
+          "**Check & reflect (10 min):** sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Community: people connected by place, culture, interest or need; local, national, global.",
+      "Factors: geography, demographics, shared interests and values, shared needs.",
+      "Citizens: rights (free speech, religion, fair trial) and responsibilities (law, voting from 18, jury service).",
+      "Participation strategies: personal invites, remove barriers, real roles, welcome, use existing channels, thank people."
+    ],
+    "differentiation": {
+      "support": [
+        "Drawn community map.",
+        "Invite template.",
+        "Teacher-chosen local group."
+      ],
+      "extend": [
+        "Analyse factors affecting a First Nations community (with care and local guidance).",
+        "Target a specific audience.",
+        "Share and evaluate (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U2O1-KK1",
+        "evidence": "Describes local, national and global communities (map, questions)."
+      },
+      {
+        "vc": "PDS-U2O1-KK2",
+        "evidence": "Explains characteristics that influence community formation (map, case study)."
+      },
+      {
+        "vc": "PDS-U2O1-KK3",
+        "evidence": "Identifies different groups within the community (questions, case study)."
+      },
+      {
+        "vc": "PDS-U2O1-KK4",
+        "evidence": "Describes citizens’ rights and responsibilities (questions)."
+      },
+      {
+        "vc": "PDS-U2O1-KK6",
+        "evidence": "Identifies strategies to promote participation (annotation, invite)."
+      },
+      {
+        "vc": "PDS-U2O1-KS1",
+        "evidence": "Describes concepts of community and citizenship (map, questions)."
+      },
+      {
+        "vc": "PDS-U2O1-KS3",
+        "evidence": "Applies strategies to promote participation (invite, Level Up)."
+      },
+      {
+        "vc": "PDS-U2O1-KK7",
+        "evidence": "Analyses how social, cultural, environmental or economic factors affect groups.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "PDS-U2O1-KS2",
+        "evidence": "Analyses the formation of community (case study).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Annotation:** 1 benefit/hook; 2 meaningful role; 3 clear time and place; 4 barriers removed; 5 simple contact/next step.\n\n**Case study:** Men’s Sheds are community spaces to make, fix and connect; began in Goolwa, SA, in 1993; AMSA formed 2007; 1,297 member sheds (including Women’s and Community Sheds) at the 30-year mark; over 2,500 sheds in 12 countries; factors: shared interest, shared need for connection, geography; strategies: purpose, real roles, welcome.",
+    "resources": [
+      {
+        "label": "Australian Men’s Shed Association — 30 years",
+        "url": "https://mensshed.org/an-australian-made-icon-celebrating-30-years-of-connection-community-and-camaraderie/"
+      },
+      {
+        "label": "Department of Home Affairs — Our common bond (citizenship)",
+        "url": "https://immi.homeaffairs.gov.au/citizenship"
+      },
+      {
+        "label": "Volunteering Victoria",
+        "url": "https://www.volunteeringvictoria.org.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Not every student is a citizen.** Talk about ‘people in Australia’ where it matters, and don’t ask about visa status.",
+      "**First Nations content:** speak about communities respectfully and locally; invite your Koorie Engagement Support Officer if you go deeper.",
+      "**Real groups:** check details with the group before anything is shared publicly.",
+      "**Link to projects:** if your class is doing a community project, this invite can be practice, but the project is assessed separately."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a drawn map and an invite template.",
+      "core": "Aimed at about Years 5–6 reading: levels of community, citizenship and an invite with three strategies.",
+      "extend": "Aimed at about Year 7 and up: factors shaping communities, First Nations perspectives and justified strategies."
+    }
+  }
+}

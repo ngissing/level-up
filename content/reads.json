@@ -162,7 +162,22 @@
     "vpc-check-the-course": "money",
     "vpc-apply-for-real": "work",
     "vpc-pitch-your-project": "voice",
-    "vpc-showcase": "screen"
+    "vpc-showcase": "screen",
+    "vm-jobs-on-the-rise": "work",
+    "vm-skills-that-travel": "work",
+    "vm-map-your-pathway": "work",
+    "vm-land-the-job": "work",
+    "vm-who-am-i": "safety",
+    "vm-screens-and-health": "online",
+    "vm-where-you-belong": "voice",
+    "vm-bring-people-together": "voice",
+    "vm-healthy-workplace": "safety",
+    "vm-fair-go-at-work": "law",
+    "vm-build-your-portfolio": "work",
+    "vm-panel-ready": "work",
+    "vm-ask-and-listen": "work",
+    "vm-reach-out": "safety",
+    "vm-lead-the-way": "voice"
   },
   "kinds": [
     "Book",

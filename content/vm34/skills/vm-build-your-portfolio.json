@@ -1,0 +1,911 @@
+{
+  "id": "vm-build-your-portfolio",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "Anyone can say “I work hard.” A portfolio proves it. It holds your best work. Photos. Certificates. Your resume. A boss can see what you can do.",
+      "core": "Anyone can write “I’m a hard worker” on a resume. A portfolio proves it. Photos of things you’ve built, certificates, references, a resume and a cover letter, all in one place. It might be a folder, a website or both. Done well, it does the talking for you.",
+      "extend": "A portfolio is a set of your best evidence, chosen for one audience. That might be an employer, a TAFE or a uni. It can be on paper, online, or both. The right type depends on your industry and what your audience expects. Choose well, pick your best pieces, and keep it up to date."
+    },
+    "why": {
+      "support": "A portfolio helps you show an employer what you can do.",
+      "core": "Employers and courses want proof. A portfolio gives it to them, and gives you confidence in interviews.",
+      "extend": "A strong portfolio makes you stand out when you apply. It also gives you real examples to talk about in interviews."
+    },
+    "canDo": {
+      "support": [
+        "I can say what a portfolio is for.",
+        "I can name types of portfolios.",
+        "I can choose my best work for it.",
+        "I can start my portfolio."
+      ],
+      "core": [
+        "I can explain the purpose and audience of a portfolio.",
+        "I can compare physical, digital and hybrid portfolios.",
+        "I can choose the best evidence for my industry.",
+        "I can build a portfolio that meets quality standards."
+      ],
+      "extend": [
+        "I can explain the purpose, audience and uses of portfolios.",
+        "I can evaluate physical, digital and hybrid portfolios for an industry.",
+        "I can research current industry practice for portfolios.",
+        "I can select, curate and justify my artefacts and format."
+      ]
+    },
+    "showIt": "Build the first version of your portfolio: choose its type, collect at least five artefacts, and justify your choices.",
+    "vocab": [
+      {
+        "word": "portfolio",
+        "meaning": "a collection of your best work and evidence of your skills",
+        "example": "I showed my portfolio at the interview."
+      },
+      {
+        "word": "artefact",
+        "meaning": "one piece of evidence in a portfolio",
+        "example": "My welding photo is an artefact."
+      },
+      {
+        "word": "digital portfolio",
+        "meaning": "a portfolio online, like a website or shared folder",
+        "example": "My digital portfolio has videos of my work."
+      },
+      {
+        "word": "physical portfolio",
+        "meaning": "a portfolio on paper, in a folder",
+        "example": "I bring my physical portfolio to interviews."
+      },
+      {
+        "word": "hybrid portfolio",
+        "meaning": "a portfolio that is part paper, part online",
+        "example": "My hybrid portfolio has a QR code to my videos."
+      },
+      {
+        "word": "cover letter",
+        "meaning": "a short letter that goes with your resume",
+        "example": "My cover letter says why I want the job."
+      },
+      {
+        "word": "curate",
+        "meaning": "choose only the best pieces and arrange them well",
+        "example": "I curated my portfolio down to ten pieces.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "selection criteria",
+        "meaning": "what an employer or course says they are looking for",
+        "example": "I matched my artefacts to the selection criteria.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Build Your Portfolio in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Build Your Portfolio",
+        "sub": "Proof of what you can do.",
+        "icon": "lucide:book-open-check",
+        "say": "Build your portfolio. Proof of what you can do."
+      },
+      {
+        "kind": "big",
+        "title": "Who is it for?",
+        "text": "An employer? A TAFE? A uni? Build it for them.",
+        "icon": "lucide:users",
+        "say": "First, who is it for? An employer, a TAFE, a uni? Build it for them.",
+        "vc": [
+          "WRS-U4O1-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Type",
+        "pillIcon": "lucide:folder",
+        "title": "Physical",
+        "text": "A folder you hand over. Great in person.",
+        "icon": "lucide:folder",
+        "say": "Type one. Physical. A folder you hand over. Great for face-to-face interviews.",
+        "vc": [
+          "WRS-U4O1-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Type",
+        "pillIcon": "lucide:folder",
+        "title": "Digital",
+        "text": "A website or shared folder. Easy to send. Can hold video.",
+        "icon": "lucide:monitor",
+        "say": "Type two. Digital. A website or shared folder. Easy to send, and it can hold videos.",
+        "vc": [
+          "WRS-U4O1-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Type",
+        "pillIcon": "lucide:folder",
+        "title": "Hybrid",
+        "text": "Paper, with QR codes to videos and more.",
+        "icon": "lucide:qr-code",
+        "say": "Type three. Hybrid. Paper pages, with QR codes that link to videos and more.",
+        "vc": [
+          "WRS-U4O1-KK2"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "What goes in",
+        "steps": [
+          "Cover letter and resume",
+          "Photos of your work",
+          "Certificates and tickets",
+          "References",
+          "Written work"
+        ],
+        "say": "What goes in? A cover letter and resume. Photos of your work. Certificates and tickets. References. And written work.",
+        "vc": [
+          "WRS-U4O1-KK3"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Quality counts",
+        "text": "Relevant. Neat. No spelling mistakes. Meets the criteria.",
+        "icon": "lucide:badge-check",
+        "say": "Quality counts. Keep it relevant and neat, with no spelling mistakes. And make sure it meets what they asked for.",
+        "vc": [
+          "WRS-U4O1-KK4"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Build version one of your portfolio.",
+        "icon": "lucide:hammer",
+        "say": "Your mission. Build version one of your portfolio."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Show, don’t tell",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "A **portfolio** is a collection of your best work. It shows what you can do.\n\n**Who is it for?** An employer, a TAFE or a uni. Think about what they want to see.\n\n**Three types:**\n- **Physical.** Paper in a folder. You hand it over at an interview.\n- **Digital.** Online, like a website or a shared folder. Easy to send. It can have videos.\n- **Hybrid.** Paper, plus QR codes to videos or photos online.\n\n**What goes in:**\n- a cover letter.\n- your resume.\n- photos of your work.\n- certificates, like first aid or a white card.\n- references.\n- some writing you’re proud of.\n\n**A good portfolio is:**\n- about the job you want.\n- neat and easy to look through.\n- free of spelling mistakes.\n- up to date.\n\nKeep adding to it. When you learn a new skill, add the proof.",
+          "core": "A **portfolio** is a collection of evidence that shows your skills and achievements. It backs up what you say in your resume and interview.\n\n**Purpose and audience.** Build it for a specific audience: an employer, an apprenticeship provider, a TAFE or a university. Each wants different things.\n\n**Types of portfolio:**\n- **Physical.** A folder or display book. Good for interviews and trades where people want to see and touch the work. But it’s harder to send and update.\n- **Digital.** A website, shared drive or online profile. Easy to share and update, and it can hold video. But it needs internet, and you must protect your privacy.\n- **Hybrid.** Paper pages with QR codes linking to videos and photos. It mixes the best of both.\n\n**Artefacts** (pieces of evidence) can include a cover letter, resume, photos of your work, certificates and tickets, references, awards, and written work.\n\n**Signs of a high-quality portfolio:**\n- Relevant to the industry.\n- Clear layout and a neat look.\n- Correct spelling and grammar.\n- Meets any set criteria or entry requirements.\n\n**Industry practice varies.** Designers often use websites. Trades often use photos and tickets. Uni applicants may follow strict rules.\n\nKeep it **curated** (only your best) and **current** (update it often).",
+          "extend": "A **portfolio** is a chosen set of evidence of your skills and achievements. Its **purpose** is to persuade a specific **audience**: an employer, an apprenticeship provider, a TAFE or a university. You can use it to apply, at interview, or for a promotion.\n\n**Physical, digital or hybrid?**\n- **Physical** portfolios are tangible and work well face to face. But they are hard to copy, send or update.\n- **Digital** portfolios are easy to share and update, and they can hold video and links. But they rely on technology and access. They also raise privacy issues.\n- **Hybrid** portfolios combine printed pages with QR codes or links. They suit industries that value hands-on evidence and digital skills.\n\nPick what your **industry** and employers expect. Creative fields often expect online portfolios. Trades value photos, tickets and references. Tertiary courses may set formats and deadlines.\n\n**Artefacts** include a cover letter, resume, photographic evidence, certificates, references and written work. Each should earn its place.\n\n**Quality** means it suits the industry. The layout is clear and the design looks good. Spelling and grammar are correct. And it meets any rules you were given.\n\n**Curate continually.** Add new evidence, remove weaker pieces, and tailor the selection for each application."
+        },
+        "vc": [
+          "WRS-U4O1-KK1",
+          "WRS-U4O1-KK2",
+          "WRS-U4O1-KK3",
+          "WRS-U4O1-KK4",
+          "WRS-U4O1-KK7",
+          "WRS-U4O1-KS2"
+        ],
+        "vcNote": "Purpose and audience of portfolios; physical, digital and hybrid types and their pros and cons; artefacts; quality characteristics."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Apprentice of the Year",
+        "icon": "lucide:flame",
+        "body": {
+          "support": "**Amber Leyshan** was going to be a teacher. She put her uni course on hold. She took a job in the trades area at **Bunnings**.\n\nThen she started a **boilermaker apprenticeship**. Boilermakers cut, shape and weld metal. She worked at **Loy Yang Power Station** in Gippsland. She studied at **TAFE Gippsland**.\n\nShe was very good at welding. She won a **WorldSkills** regional competition. She got the **highest welding score in Victoria**.\n\nIn **2025**, she was named **Apprentice of the Year** at the Victorian Training Awards.\n\nShe also speaks up for women in trades.\n\nThink about it: what proof of her skills could Amber put in a portfolio?",
+          "core": "**Amber Leyshan** didn’t plan to be a tradie. She put her teaching degree on hold. She took a job running part of the trades area at **Bunnings**. That led her to metalwork.\n\nShe became a **boilermaker apprentice** at **Loy Yang Power Station** in Gippsland. Boilermakers cut, shape and weld metal. She studied at **TAFE Gippsland**.\n\nHer skills stood out. She won a regional **WorldSkills** competition. She had the **highest welding score in Victoria**. She won a Community Impact Award at TAFE Gippsland. And in **2025**, she was named **Apprentice of the Year** at the Victorian Training Awards.\n\nShe also speaks up for women in trades.\n\nLook at the evidence in Amber’s story. There’s her apprenticeship, her competition result and her awards. There’s her work history and her community work. Each could be an artefact. Add photos of her welds and a reference from her boss. Together, they’d make a strong portfolio.",
+          "extend": "**Amber Leyshan** put a teaching degree on hold. She took a management job in the trades area at **Bunnings**. That led her into metal fabrication.\n\nShe became a **boilermaker apprentice** at **Loy Yang Power Station**, studying at **TAFE Gippsland**. She won a regional **WorldSkills** competition, with the **highest welding score in Victoria**. She won a Community Impact Award at TAFE Gippsland. In 2025, she was named **Apprentice of the Year** at the Victorian Training Awards. She speaks up for women in trades.\n\nHer career shows the range of evidence a strong portfolio can hold. Her welds and scores show technical skill. Her apprenticeship is a qualification. Her awards show others rate her. Her Bunnings job shows skills that transfer. Her advocacy shows what she gives back.\n\nIt also raises a format question. Welding is visual and hands-on, so photos and samples matter. But judges and employers may want to see evidence online before they meet you. A hybrid portfolio might do both jobs."
+        },
+        "source": {
+          "name": "Victorian Government — “Amber Leyshan: Victorian Training Awards 2025 Apprentice of the Year”",
+          "url": "https://www.vic.gov.au/victorian-skills-plan-implementation-update-2025-publication/victorian-skills-plans-guide-development-new-skills-support-productivity-and-economic-growth/amber-leyshan-victorian-training-awards-2025-apprentice-year"
+        },
+        "think": {
+          "support": [
+            "What trade did Amber choose?",
+            "Name one thing Amber could put in a portfolio."
+          ],
+          "core": [
+            "List five artefacts Amber could include.",
+            "Which type of portfolio would suit a welder? Why?",
+            "How did her Bunnings job help her?"
+          ],
+          "extend": [
+            "How does Amber’s evidence show technical, transferable and personal skills?",
+            "Why might a hybrid portfolio suit her industry?",
+            "Which artefact would you put first, and why?"
+          ]
+        },
+        "vc": [
+          "WRS-U4O1-KK3",
+          "WRS-U4O1-KK9",
+          "WRS-U4O1-KS1"
+        ],
+        "vcNote": "A real Victorian apprentice’s achievements, used to propose portfolio evidence and format for an industry."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Build it",
+      "vc": [
+        "WRS-U4O1-KS6"
+      ],
+      "steps": [
+        {
+          "title": "Choose",
+          "text": "Audience and type: physical, digital or hybrid.",
+          "icon": "lucide:target"
+        },
+        {
+          "title": "Collect",
+          "text": "Gather more than you need.",
+          "icon": "lucide:package-plus"
+        },
+        {
+          "title": "Curate",
+          "text": "Keep the best. Order it. Check it.",
+          "icon": "lucide:filter"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Anatomy of a portfolio contents page",
+      "docTitle": "PORTFOLIO: JAMIE NGUYEN, APPRENTICE CHEF (EXAMPLE)",
+      "vc": [
+        "WRS-U4O1-KK3",
+        "WRS-U4O1-KK4"
+      ],
+      "vcNote": "Types of artefacts and characteristics of a high-quality portfolio.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "1. Cover letter",
+          "value": "Why I want to work at your restaurant",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "2. Resume",
+          "value": "One page, skills first"
+        },
+        {
+          "n": 3,
+          "label": "3. Photos",
+          "value": "Five dishes I made at work placement (scan QR for video)"
+        },
+        {
+          "n": 4,
+          "label": "4. Certificates",
+          "value": "Food handling; first aid"
+        },
+        {
+          "n": 5,
+          "label": "5. Reference",
+          "value": "Head chef, work placement"
+        },
+        {
+          "n": 6,
+          "label": "6. Written work",
+          "value": "My recipe card for a vegan dish"
+        }
+      ],
+      "note": "Example of a hybrid portfolio.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Purpose",
+          "note": "Speaks to the audience."
+        },
+        {
+          "n": 2,
+          "label": "Summary",
+          "note": "Skills up front."
+        },
+        {
+          "n": 3,
+          "label": "Proof",
+          "note": "Photos + video link."
+        },
+        {
+          "n": 4,
+          "label": "Tickets",
+          "note": "Industry requirements."
+        },
+        {
+          "n": 5,
+          "label": "Someone else says so",
+          "note": "Credible."
+        },
+        {
+          "n": 6,
+          "label": "Written",
+          "note": "Shows communication."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "What is a portfolio **for**?",
+        "options": [
+          "Showing evidence of your skills to an audience",
+          "Storing old homework",
+          "Paying bills",
+          "Posting memes"
+        ],
+        "answer": 0,
+        "explain": "It persuades an employer, TAFE or uni.",
+        "vc": [
+          "WRS-U4O1-KK1"
+        ]
+      },
+      {
+        "q": "Which is a **disadvantage** of a physical portfolio?",
+        "options": [
+          "It’s hard to send and update",
+          "You can touch it",
+          "It works well in interviews",
+          "It can hold samples"
+        ],
+        "answer": 0,
+        "explain": "Paper is harder to copy, send and update.",
+        "vc": [
+          "WRS-U4O1-KK7"
+        ]
+      },
+      {
+        "q": "A **hybrid** portfolio is…",
+        "options": [
+          "Paper pages with links or QR codes to online work",
+          "Only online",
+          "Only paper",
+          "A type of car"
+        ],
+        "answer": 0,
+        "explain": "It combines physical and digital.",
+        "vc": [
+          "WRS-U4O1-KK2"
+        ]
+      },
+      {
+        "q": "Which is an **artefact**?",
+        "options": [
+          "A photo of a deck you built",
+          "Your favourite song",
+          "A selfie at the beach",
+          "Your password"
+        ],
+        "answer": 0,
+        "explain": "Artefacts are evidence of your skills.",
+        "vc": [
+          "WRS-U4O1-KK3"
+        ]
+      },
+      {
+        "q": "Which makes a portfolio **high quality**?",
+        "options": [
+          "Relevant, neat and no spelling mistakes",
+          "As many pages as possible",
+          "Lots of different fonts",
+          "Old work only"
+        ],
+        "answer": 0,
+        "explain": "Quality beats quantity.",
+        "vc": [
+          "WRS-U4O1-KK4"
+        ]
+      },
+      {
+        "q": "A graphic designer applies for a job. What type of portfolio do employers usually expect?",
+        "options": [
+          "Digital, like a website",
+          "A single photo",
+          "None",
+          "A handwritten letter"
+        ],
+        "answer": 0,
+        "explain": "Industry practice varies; creative fields often expect online portfolios.",
+        "vc": [
+          "WRS-U4O1-KK9"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Start your portfolio. Pick a type: paper, online, or both. Put in at least 5 pieces, like your resume and photos of your work. Say why you chose them.",
+      "core": "Build version one of your portfolio. Choose physical, digital or hybrid and say why it suits your industry. Collect at least five artefacts, including a resume and cover letter, and check it against the quality checklist.",
+      "extend": "Build version one of your portfolio for a chosen industry or course. Research current industry practice, justify your format, curate at least five artefacts against selection criteria, and evaluate it against quality standards."
+    },
+    "checklist": [
+      "I chose an audience and an industry",
+      "I chose a type and said why it suits them",
+      "I have at least five artefacts, including a resume and cover letter",
+      "Each artefact has a short caption",
+      "I checked layout, spelling and relevance"
+    ],
+    "levelUp": "Ask someone who works in your industry what they’d want to see in a portfolio. Change one thing because of their advice.",
+    "vc": [
+      "WRS-U4O1-KK3",
+      "WRS-U4O1-KK4",
+      "WRS-U4O1-KS1",
+      "WRS-U4O1-KS5",
+      "WRS-U4O1-KS6"
+    ],
+    "model": {
+      "kind": "Example portfolio plan",
+      "text": "**Audience:** a landscaping business, for an apprenticeship.\n**Type:** hybrid. Landscapers like to see real work. So I’ll bring a printed folder. A QR code links to a short video of a garden I built.\n\n**My artefacts:**\n1. A cover letter to the business.\n2. A one-page resume.\n3. Before and after photos of my nan’s garden. I redid it.\n4. My white card and first aid certificates.\n5. A reference from my work placement boss.\n6. My plan drawing for the garden.\n\n**Left out:** my footy trophy. It’s not about this job.\n**Checked:** spelling, page order, and a caption on every photo.",
+      "why": [
+        "The type is chosen for the audience, with a clear reason.",
+        "Every artefact proves a skill the employer cares about.",
+        "It shows curating: something left out, and a final quality check."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Type and audience",
+        "start": "Type chosen, no reason.",
+        "good": "Type justified for the audience.",
+        "great": "Based on research into industry practice."
+      },
+      {
+        "skill": "Artefacts",
+        "start": "Fewer than five, or not relevant.",
+        "good": "Five relevant artefacts with captions.",
+        "great": "Curated against criteria."
+      },
+      {
+        "skill": "Quality",
+        "start": "Messy or errors.",
+        "good": "Neat, clear, correct.",
+        "great": "Polished and easy to navigate."
+      }
+    ],
+    "choices": {
+      "prompt": "Who is your portfolio for?",
+      "options": [
+        "An apprenticeship or trade job",
+        "A TAFE course",
+        "A job in retail, hospitality or care",
+        "A creative or tech job"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Show, don’t tell",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What is a portfolio for? Name two possible audiences.",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O1-KK1"
+            ]
+          },
+          {
+            "q": "List **five** kinds of artefacts.",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O1-KK3"
+            ]
+          },
+          {
+            "q": "What makes a portfolio high quality? Give three things.",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O1-KK4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Physical, digital or hybrid?",
+        "pagebreak": true,
+        "instructions": "Fill in one advantage and one disadvantage of each type.",
+        "vc": [
+          "WRS-U4O1-KK7",
+          "WRS-U4O1-KS2"
+        ],
+        "columns": [
+          "Type",
+          "Advantage",
+          "Disadvantage",
+          "Suits which jobs?"
+        ],
+        "rows": [
+          [
+            "Physical",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Digital",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Hybrid",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: Apprentice of the Year",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What trade did Amber choose, and what did she achieve?",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O1-KK3"
+            ]
+          },
+          {
+            "q": "List **five** artefacts Amber could put in her portfolio.",
+            "lines": 3,
+            "vc": [
+              "WRS-U4O1-KS1"
+            ]
+          },
+          {
+            "q": {
+              "support": "Should Amber’s portfolio be paper, online or both? Why?",
+              "core": "Which type of portfolio would suit Amber? Justify your choice.",
+              "extend": "Evaluate physical, digital and hybrid formats for Amber’s industry. Which would you recommend, and why?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U4O1-KK9"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Anatomy of a portfolio contents page",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is it?",
+          "What skill does it prove?"
+        ],
+        "instructions": {
+          "support": "Each number is one artefact. Say what it is and what it shows.",
+          "core": "Each number is one artefact. Say what it is, and what it proves to an employer."
+        }
+      },
+      {
+        "type": "table",
+        "title": "My artefact list",
+        "pagebreak": true,
+        "instructions": "List the artefacts you’ll collect. Take photos or scans and upload them on the app. Row 1 is an example.",
+        "vc": [
+          "WRS-U4O1-KS1",
+          "WRS-U4O1-KS5"
+        ],
+        "columns": [
+          "Artefact",
+          "Skill it proves",
+          "Have it?",
+          "Keep or cut?"
+        ],
+        "rows": [
+          [
+            "White card",
+            "Safety on site",
+            "Yes",
+            "Keep"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my portfolio plan",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U4O1-KK4",
+          "WRS-U4O1-KS6"
+        ],
+        "vcNote": "Justifying the selection of a portfolio type and its artefacts.",
+        "prompt": {
+          "support": "Write your plan. Say **who it’s for**, **which type** and **why**, and list your **5 artefacts**.",
+          "core": "Write your portfolio plan: audience, type and why, your artefacts in order, anything you left out and why, and your quality check.",
+          "extend": "Write your portfolio plan: audience and selection criteria, the format justified by industry practice, curated artefacts in order, and an evaluation against quality standards."
+        },
+        "plan": [
+          {
+            "label": "Audience and industry:",
+            "lines": 1
+          },
+          {
+            "label": "Type, and why:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Audience:",
+          "Type:",
+          "My artefacts:",
+          "Left out:",
+          "Checked:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "audience",
+          "type + why",
+          "five artefacts",
+          "captions",
+          "quality check"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: ask the industry",
+        "pagebreak": true,
+        "instructions": "Ask someone who works in your industry what they’d want to see.",
+        "items": [
+          {
+            "q": "Who I asked, and what they said:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "WRS-U4O1-KK11"
+            ]
+          },
+          {
+            "q": "What I changed because of their advice:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U4O1-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know what a portfolio is for.",
+          "I can compare portfolio types.",
+          "I chose my best artefacts.",
+          "My portfolio looks professional."
+        ],
+        "questions": [
+          "The artefact I’m proudest of:",
+          "What I’ll add next:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students learn the purpose, audience and uses of portfolios; compare physical, digital and hybrid portfolios; identify artefacts and quality characteristics; and build version one of their own portfolio, justifying its type and contents. The case study is Amber Leyshan, a boilermaker apprentice at Loy Yang Power Station and 2025 Victorian Training Awards Apprentice of the Year. WRS Unit 4, Outcome 1. Panel Ready (Unit 4, Outcome 2) builds on this portfolio.",
+    "prep": [
+      "Print workbooks.",
+      "Ask students to bring certificates, photos of work and any references.",
+      "Decide on digital tools (school OneDrive or Google Drive, a simple site builder) and check privacy settings.",
+      "Display books or folders for physical portfolios."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — What and why",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** “I’m a hard worker.” Prove it.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Table (20 min):** physical, digital, hybrid."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Evidence",
+        "minutes": 50,
+        "steps": [
+          "**Case study (20 min):** Amber Leyshan.",
+          "**Annotate (10 min):** contents page.",
+          "**Artefact list (20 min).**"
+        ]
+      },
+      {
+        "title": "Lesson 3 — Build",
+        "minutes": 50,
+        "steps": [
+          "**Collect and upload (35 min):** photos, scans, resume and cover letter drafts.",
+          "**Plan (15 min):** final mission."
+        ]
+      },
+      {
+        "title": "Lesson 4 — Curate",
+        "minutes": 50,
+        "steps": [
+          "**Curate and caption (30 min).**",
+          "**Quality check (10 min).**",
+          "**Reflect + sign-off (10 min).**"
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Purpose: persuade a specific audience (employer, apprenticeship provider, TAFE, university).",
+      "Types: physical (tangible, harder to share), digital (easy to share, needs tech, privacy), hybrid (both).",
+      "Artefacts: cover letter, resume, photos, certificates, references, written work.",
+      "Quality: relevance, layout, design, spelling and grammar, meets criteria.",
+      "Curate and update continually; tailor for each application."
+    ],
+    "differentiation": {
+      "support": [
+        "Portfolio template with six slots.",
+        "Help gathering evidence from placement, sport and home.",
+        "Physical portfolio is fine."
+      ],
+      "extend": [
+        "Research industry practice.",
+        "Curate against real selection criteria.",
+        "Industry feedback (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U4O1-KK1",
+        "evidence": "Explains purpose and audience of a portfolio (questions, plan)."
+      },
+      {
+        "vc": "WRS-U4O1-KK2",
+        "evidence": "Identifies physical, digital and hybrid types (table)."
+      },
+      {
+        "vc": "WRS-U4O1-KK3",
+        "evidence": "Identifies types of artefacts (questions, case study)."
+      },
+      {
+        "vc": "WRS-U4O1-KK4",
+        "evidence": "Applies quality characteristics (plan, quality check)."
+      },
+      {
+        "vc": "WRS-U4O1-KK7",
+        "evidence": "Weighs advantages and disadvantages of each type (table)."
+      },
+      {
+        "vc": "WRS-U4O1-KS1",
+        "evidence": "Proposes relevant evidence (case study, artefact list)."
+      },
+      {
+        "vc": "WRS-U4O1-KS2",
+        "evidence": "Explains characteristics of portfolio types (table)."
+      },
+      {
+        "vc": "WRS-U4O1-KS5",
+        "evidence": "Collects current, relevant artefacts (uploads)."
+      },
+      {
+        "vc": "WRS-U4O1-KS6",
+        "evidence": "Justifies the selection of a portfolio type (plan)."
+      },
+      {
+        "vc": "WRS-U4O1-KK9",
+        "evidence": "Gives reasons for format choice linked to industry requirements.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U4O1-KS4",
+        "evidence": "Researches current industry practice (Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Table:** physical — tangible/good in person; hard to send/update; trades, interviews. Digital — easy to share/update, holds video; needs tech, privacy; creative/tech. Hybrid — both; more work to set up; trades and creative fields.\n\n**Case study:** boilermaker (engineering fabrication) apprentice at AGL Loy Yang, TAFE Gippsland; WorldSkills Regional win with highest welding score in Victoria; Community Impact Award; 2025 VTA Apprentice of the Year; artefacts: weld photos, competition result, award certificates, supervisor reference, Bunnings management experience, advocacy work; hybrid suits a visual trade plus digital review.",
+    "resources": [
+      {
+        "label": "Victorian Government — Amber Leyshan, 2025 Apprentice of the Year",
+        "url": "https://www.vic.gov.au/victorian-skills-plan-implementation-update-2025-publication/victorian-skills-plans-guide-development-new-skills-support-productivity-and-economic-growth/amber-leyshan-victorian-training-awards-2025-apprentice-year"
+      },
+      {
+        "label": "TAFE Gippsland — Apprentice success at the 2025 Victorian Training Awards",
+        "url": "https://www.tafegippsland.edu.au/about/mediacentre/2025/apprentice_success_at_the_2025_victorian_training_awards"
+      }
+    ],
+    "realityCheck": [
+      "**Privacy:** digital portfolios shouldn’t show home addresses, phone numbers publicly, or other people’s faces without consent.",
+      "**Thin evidence:** some students have little to show. Placement photos, school projects, sport and caring roles all count.",
+      "**Keep it going:** this is version one. Panel Ready uses it, so keep files somewhere students can access later.",
+      "**One task, one unit:** if students also do Job-Ready Kit (Literacy), the portfolio here is a separate WRS Unit 4 task."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a six-slot template and a physical portfolio option.",
+      "core": "Aimed at about Years 5–6 reading: types, artefacts, quality and a justified portfolio plan.",
+      "extend": "Aimed at about Year 7 and up: industry practice research, curating against criteria and industry feedback."
+    }
+  }
+}

@@ -1,0 +1,940 @@
+{
+  "id": "vm-map-your-pathway",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "You want a job. But how do you get there? There is more than one way. You could do an apprenticeship. You could do a TAFE course. You could start work and learn on the job. Let’s map your way.",
+      "core": "Say you want to be a nurse, a sparky or a chef. There’s more than one road there. Apprenticeship? TAFE? Uni? Start working and train on the job? Each road takes a different time, costs a different amount, and suits different people. Let’s map yours.",
+      "extend": "A career goal is only useful if you know how to reach it. Most jobs have several pathways, each with its own time, cost, entry requirements and lifestyle. Research them, compare them against your own strengths, get feedback from someone qualified, and present a plan you can defend."
+    },
+    "why": {
+      "support": "A plan helps you take the first step.",
+      "core": "Knowing your options means you can choose the pathway that suits you, not just the one your mates are taking.",
+      "extend": "Comparing pathways, and acting on expert feedback, turns a vague goal into a plan with a first step."
+    },
+    "canDo": {
+      "support": [
+        "I can set a goal for my future job.",
+        "I can name my strengths.",
+        "I can find two ways to get to a job.",
+        "I can share my plan."
+      ],
+      "core": [
+        "I can set a SMART goal for work or study.",
+        "I can name my strengths and challenges.",
+        "I can research and compare two pathways to a job.",
+        "I can present my plan and act on feedback."
+      ],
+      "extend": [
+        "I can set goals based on my aspirations, skills and strengths.",
+        "I can research and evaluate education and training pathways.",
+        "I can communicate my findings to a target audience.",
+        "I can seek, reflect on and act on feedback from a qualified source."
+      ]
+    },
+    "showIt": "Present your pathway plan: the job, why it suits you, two pathways compared, your goal and the feedback you got.",
+    "vocab": [
+      {
+        "word": "pathway",
+        "meaning": "the steps from now to a job",
+        "example": "My pathway is a TAFE course, then an apprenticeship."
+      },
+      {
+        "word": "apprenticeship",
+        "meaning": "a paid job where you train for a trade",
+        "example": "She’s doing a plumbing apprenticeship."
+      },
+      {
+        "word": "TAFE",
+        "meaning": "a public college for job training",
+        "example": "I’m doing a Certificate III at TAFE."
+      },
+      {
+        "word": "qualification",
+        "meaning": "a certificate that proves you finished training",
+        "example": "A Certificate III is a qualification."
+      },
+      {
+        "word": "goal",
+        "meaning": "something you want to achieve",
+        "example": "My goal is to start an apprenticeship next year."
+      },
+      {
+        "word": "feedback",
+        "meaning": "advice on how to make something better",
+        "example": "My careers adviser gave me feedback on my plan."
+      },
+      {
+        "word": "SMART goal",
+        "meaning": "a goal that is Specific, Measurable, Achievable, Relevant and Time-bound",
+        "example": "Apply for three apprenticeships by June.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "entry requirements",
+        "meaning": "what you need before you can start a course",
+        "example": "The entry requirements include Year 12.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Map Your Pathway in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Map Your Pathway",
+        "sub": "From here to the job you want.",
+        "icon": "lucide:route",
+        "say": "Map your pathway. From here, to the job you want."
+      },
+      {
+        "kind": "big",
+        "title": "Start with you",
+        "text": "What do you like? What are you good at? What’s hard for you?",
+        "icon": "lucide:user",
+        "say": "Start with you. What do you like? What are you good at? And what do you find hard?",
+        "vc": [
+          "WRS-U1O2-KK2",
+          "WRS-U1O2-KK3"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "S",
+        "pill": "SMART goal",
+        "pillIcon": "lucide:target",
+        "title": "Specific",
+        "text": "Not “a good job”. Name it.",
+        "icon": "lucide:crosshair",
+        "say": "Set a SMART goal. S is for specific. Not just a good job. Name the job.",
+        "vc": [
+          "WRS-U1O2-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "T",
+        "pill": "SMART goal",
+        "pillIcon": "lucide:target",
+        "title": "Time-bound",
+        "text": "Give it a date.",
+        "icon": "lucide:calendar",
+        "say": "Make it measurable, achievable and relevant. And T, time-bound. Give it a date.",
+        "vc": [
+          "WRS-U1O2-KK1"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "Many roads",
+        "steps": [
+          "Apprenticeship or traineeship",
+          "TAFE certificate or diploma",
+          "University degree",
+          "Start work, train on the job"
+        ],
+        "say": "Most jobs have many roads. An apprenticeship or traineeship. A TAFE course. A uni degree. Or start work and train on the job.",
+        "vc": [
+          "WRS-U1O2-KK4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "229,200",
+        "title": "students have done Free TAFE in Victoria since 2019",
+        "sub": "Victorian Government, March 2026",
+        "say": "In Victoria, two hundred and twenty-nine thousand students have done a Free TAFE course since twenty nineteen.",
+        "vc": [
+          "WRS-U1O2-KK4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Get feedback",
+        "text": "Show your plan to a careers adviser. Then make it better.",
+        "icon": "lucide:message-circle",
+        "say": "Then get feedback. Show your plan to a careers adviser, and use their advice to make it better.",
+        "vc": [
+          "WRS-U1O2-KS4"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Present your pathway plan.",
+        "icon": "lucide:presentation",
+        "say": "Your mission. Present your pathway plan."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Many roads to one job",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "**Step 1: Start with you.** What do you like? What are you good at? What is hard for you? Your answers help you pick a job.\n\n**Step 2: Set a goal.** A good goal names the job. It has a date. For example: “Start a carpentry apprenticeship by next year.”\n\n**Step 3: Find the roads.** Most jobs have more than one way in.\n- **Apprenticeship.** You get paid while you learn a trade. You work and go to TAFE.\n- **Traineeship.** Like an apprenticeship, for jobs like office work or aged care.\n- **TAFE course.** You study for a certificate. Some courses are free.\n- **University.** You study for a degree. It takes three years or more.\n\n**Step 4: Compare.** How long does it take? Does it cost money? Do you get paid?\n\n**Step 5: Get feedback.** Show your plan to a careers adviser. Ask what to change. Then change it.",
+          "core": "**1. Start with you.** Think about what you enjoy, what you’re good at, and what you find hard. A good pathway uses your strengths and has a plan for your challenges.\n\n**2. Set a SMART goal.** It should be **S**pecific, **M**easurable, **A**chievable, **R**elevant and **T**ime-bound. “Get a good job” is not SMART. “Apply for three hairdressing apprenticeships by the end of Term 3” is.\n\n**3. Research the pathways.** Most jobs have more than one way in.\n- **Apprenticeship.** A paid job where you train for a trade, like plumbing. You work and do some study at TAFE. It usually takes three to four years.\n- **Traineeship.** Like an apprenticeship, for jobs like aged care, office work or retail.\n- **TAFE.** Certificates and diplomas. In Victoria, many priority courses are free.\n- **School-based apprenticeship.** Start an apprenticeship while you finish school.\n- **University.** A degree, usually three years or more.\n\n**4. Compare.** Look at time, cost, pay while you learn, and what you need to get in.\n\n**5. Communicate it.** Share your plan with the right audience, in a way that suits them.\n\n**6. Get feedback.** Ask a careers adviser, a TAFE or an employer. Think about their advice, then improve your plan.",
+          "extend": "**Goals come from you.** A realistic career goal combines your aspirations (what you want), your skills and capabilities, and your strengths and challenges. Be honest about challenges, such as travel, money or a subject you struggle with. Plan around them.\n\n**Set SMART goals.** Make them **S**pecific, **M**easurable, **A**chievable, **R**elevant and **T**ime-bound. Pair a long-term goal (qualified electrician) with short-term steps (finish a pre-apprenticeship this year).\n\n**Research the pathways.**\n- **Apprenticeships and traineeships** combine paid work with training. Apprenticeships suit trades. Traineeships suit fields like aged care and business.\n- **School-based apprenticeships** let you start while still at school.\n- **TAFE certificates and diplomas** are practical. Victoria’s Free TAFE covers many priority courses.\n- **University degrees** lead to professional jobs. Some TAFE diplomas count as credit toward a degree.\n\nCompare them on time, cost, income while studying, entry requirements and how well they match the job.\n\n**Communicate for your audience.** A presentation to a careers adviser needs evidence and detail. One to Year 9 students needs to be short and clear.\n\n**Use feedback well.** Ask a qualified source, such as a careers adviser, TAFE or employer. Write down what they said. Decide what to change, and explain why."
+        },
+        "vc": [
+          "WRS-U1O2-KK1",
+          "WRS-U1O2-KK2",
+          "WRS-U1O2-KK3",
+          "WRS-U1O2-KK4",
+          "WRS-U1O2-KS1"
+        ],
+        "vcNote": "Goal setting, personal strengths and challenges, and researching education and training pathways."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Seven years of Free TAFE",
+        "icon": "lucide:graduation-cap",
+        "body": {
+          "support": "In **2019**, Victoria started **Free TAFE**. Some TAFE courses cost nothing.\n\nThe courses are for jobs Victoria needs workers for. That includes jobs like nursing, aged care and building.\n\nBy **2026**, about **229,200 students** had done a Free TAFE course.\n\nThey saved about **$777 million** in fees.\n\nThree popular courses were:\n- a **Diploma of Nursing**.\n- a **Certificate IV in Accounting and Bookkeeping**.\n- a **Certificate IV in Cyber Security**.\n\nFree TAFE can be a cheap way to start a pathway to a job.",
+          "core": "In **2019**, the Victorian Government started **Free TAFE**. It made some TAFE courses free. The courses are for jobs where Victoria needs more workers.\n\nIn March **2026**, the government said Free TAFE had helped about **229,200 students**. Together, they saved about **$777 million** in course fees.\n\nThe most popular courses included:\n- the **Diploma of Nursing**.\n- the **Certificate IV in Accounting and Bookkeeping**.\n- the **Certificate IV in Cyber Security**.\n\nFree TAFE is one pathway, not the only one. Some jobs need an apprenticeship. Others need a degree. And not every course is free. The list changes, so always check the Free TAFE website for the current courses.",
+          "extend": "Victoria’s **Free TAFE** program began in **2019**. It removed fees for priority courses. These are courses for jobs where the state needs more skilled workers.\n\nA government update in March **2026** said the program had benefited about **229,200 students** and saved them about **$777 million** in tuition fees. The most popular courses included the Diploma of Nursing, the Certificate IV in Accounting and Bookkeeping, and the Certificate IV in Cyber Security.\n\nThe program shows how government policy can shape pathways. When a course is free, cost is less of a barrier. But students still weigh up other things. How long will it take? Can I earn while I study? Can I get there? Are there jobs in my area?\n\nThe priority course list changes over time. Eligibility rules also apply. So a careful researcher checks the current list before building a plan around it."
+        },
+        "source": {
+          "name": "Victorian Government — “Seven years of Free TAFE in Victoria” (2026)",
+          "url": "https://www.vic.gov.au/seven-years-free-tafe-victoria"
+        },
+        "think": {
+          "support": [
+            "When did Free TAFE start?",
+            "Name one popular Free TAFE course."
+          ],
+          "core": [
+            "Why are some courses free?",
+            "Why should you check the website before you plan?",
+            "Would Free TAFE be part of your pathway? Why?"
+          ],
+          "extend": [
+            "How does government policy shape the pathways open to you?",
+            "Apart from cost, what else should you weigh up?",
+            "How could Free TAFE fit into a longer pathway, such as to a degree?"
+          ]
+        },
+        "vc": [
+          "WRS-U1O2-KK4",
+          "WRS-U1O2-KS2"
+        ],
+        "vcNote": "A real education pathway option, used to research and evaluate pathways."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Build your plan",
+      "vc": [
+        "WRS-U1O2-KK1",
+        "WRS-U1O2-KK4"
+      ],
+      "steps": [
+        {
+          "title": "You",
+          "text": "Interests, strengths, challenges.",
+          "icon": "lucide:user"
+        },
+        {
+          "title": "Goal",
+          "text": "A SMART goal with a date.",
+          "icon": "lucide:target"
+        },
+        {
+          "title": "Pathway",
+          "text": "Compare two roads. Pick one. Take step one.",
+          "icon": "lucide:route"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Comparing two pathways",
+      "docTitle": "PATHWAY COMPARISON: BECOMING A CHEF (EXAMPLE)",
+      "vc": [
+        "WRS-U1O2-KK4",
+        "WRS-U1O2-KS2"
+      ],
+      "vcNote": "Comparing education pathways for a career goal.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Goal",
+          "value": "Work as a qualified chef",
+          "strong": true
+        },
+        {
+          "table": {
+            "n": 2,
+            "columns": [
+              "",
+              "Apprenticeship",
+              "TAFE course first"
+            ],
+            "rows": [
+              [
+                "Time",
+                "About 3–4 years",
+                "1 year, then find work"
+              ],
+              [
+                "Paid while learning?",
+                "Yes",
+                "No (part-time job?)"
+              ],
+              [
+                "Cost",
+                "Low",
+                "Check if it’s free"
+              ],
+              [
+                "Get in",
+                "Find an employer",
+                "Apply to TAFE"
+              ]
+            ]
+          }
+        },
+        {
+          "n": 3,
+          "label": "My choice",
+          "value": "Apprenticeship: I want to earn while I learn."
+        },
+        {
+          "n": 4,
+          "label": "Step one",
+          "value": "Ask three restaurants about apprenticeships by 30 June."
+        }
+      ],
+      "note": "Example only. Check real details with a TAFE or careers adviser.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "The goal",
+          "note": "One clear job."
+        },
+        {
+          "n": 2,
+          "label": "Compare",
+          "note": "Same questions for each road."
+        },
+        {
+          "n": 3,
+          "label": "Decide",
+          "note": "Choice + reason."
+        },
+        {
+          "n": 4,
+          "label": "Act",
+          "note": "A SMART first step."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which goal is the most **SMART**?",
+        "options": [
+          "Apply for three apprenticeships by June",
+          "Get a good job one day",
+          "Be rich",
+          "Try my best"
+        ],
+        "answer": 0,
+        "explain": "It’s specific, measurable and has a date.",
+        "vc": [
+          "WRS-U1O2-KK1"
+        ]
+      },
+      {
+        "q": "What is an **apprenticeship**?",
+        "options": [
+          "A paid job where you train for a trade",
+          "A uni degree",
+          "An unpaid holiday",
+          "A type of exam"
+        ],
+        "answer": 0,
+        "explain": "You earn while you learn, at work and at TAFE.",
+        "vc": [
+          "WRS-U1O2-KK4"
+        ]
+      },
+      {
+        "q": "Why think about your **challenges** when you plan?",
+        "options": [
+          "So you can plan around them",
+          "So you can give up",
+          "They don’t matter",
+          "To make the plan longer"
+        ],
+        "answer": 0,
+        "explain": "A good plan uses your strengths and plans for challenges.",
+        "vc": [
+          "WRS-U1O2-KK3"
+        ]
+      },
+      {
+        "q": "Who is a **qualified source** of feedback on your career plan?",
+        "options": [
+          "A careers adviser",
+          "A random gamer online",
+          "An ad on social media",
+          "Nobody"
+        ],
+        "answer": 0,
+        "explain": "Careers advisers, TAFEs and employers know the pathways.",
+        "vc": [
+          "WRS-U1O2-KS4"
+        ]
+      },
+      {
+        "q": "About how many students had done Free TAFE in Victoria by 2026?",
+        "options": [
+          "About 229,200",
+          "About 200",
+          "About 2,000",
+          "Nobody yet"
+        ],
+        "answer": 0,
+        "explain": "The Victorian Government reported this in March 2026.",
+        "vc": [
+          "WRS-U1O2-KK4"
+        ]
+      },
+      {
+        "q": "You’re presenting your plan to Year 9s. What should you do?",
+        "options": [
+          "Keep it short and clear",
+          "Use lots of jargon",
+          "Read 10 pages aloud",
+          "Skip the main point"
+        ],
+        "answer": 0,
+        "explain": "Communicate in a way that suits your audience.",
+        "vc": [
+          "WRS-U1O2-KK6"
+        ],
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Present your plan. Say the job you want and why. Show two ways to get there. Give your goal and a date. Say what your careers adviser told you.",
+      "core": "Present your pathway plan (slides, poster or video). Include the job, why it suits your strengths, two pathways compared, a SMART goal, and the feedback you got from a qualified person and what you changed.",
+      "extend": "Present a researched pathway plan to a target audience. Justify the job using your aspirations, skills and strengths; evaluate at least two pathways; set short- and long-term SMART goals; and show how you acted on feedback from a qualified source."
+    },
+    "checklist": [
+      "I named one job and said why it suits me",
+      "I compared two pathways",
+      "I set a SMART goal with a date",
+      "I got feedback from a qualified person",
+      "I said what I changed because of the feedback"
+    ],
+    "levelUp": "Add a plan B: a second job that uses the same skills, and how your pathway could lead there too.",
+    "vc": [
+      "WRS-U1O2-KK1",
+      "WRS-U1O2-KK2",
+      "WRS-U1O2-KK4",
+      "WRS-U1O2-KS1",
+      "WRS-U1O2-KS3",
+      "WRS-U1O2-KS4"
+    ],
+    "solo": "Record your presentation as a short video or voice memo for your teacher. Still get feedback from a careers adviser, TAFE or employer, by email if you can’t meet.",
+    "model": {
+      "kind": "Example pathway plan (slide notes)",
+      "text": "**Slide 1. My goal:** become a dental assistant.\n\n**Slide 2. Why it suits me:** I like helping people. I’m good with my hands. I stay calm. My challenge: I don’t drive yet.\n\n**Slide 3. Two pathways:**\n1. Traineeship at a dental clinic. Paid. About 1–2 years.\n2. TAFE Certificate III first, then find work. Not paid while I study.\n\n**Slide 4. My choice:** the traineeship, because I can earn while I learn.\n\n**Slide 5. SMART goal:** email three local clinics about traineeships by 1 August.\n\n**Slide 6. Feedback:** my careers adviser said to do work experience first. So I added: book work experience in Term 3.",
+      "why": [
+        "The goal is one clear job, linked to real strengths and an honest challenge.",
+        "Two pathways are compared on the same things: pay and time.",
+        "It shows the feedback and the change it led to."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Goal and fit",
+        "start": "A job, but no reasons.",
+        "good": "Job linked to strengths, SMART goal.",
+        "great": "Short- and long-term goals, challenges planned for."
+      },
+      {
+        "skill": "Pathways",
+        "start": "One pathway described.",
+        "good": "Two pathways compared.",
+        "great": "Pathways evaluated with researched detail."
+      },
+      {
+        "skill": "Feedback",
+        "start": "No feedback.",
+        "good": "Feedback from a qualified person.",
+        "great": "Clear change made, and explained."
+      }
+    ],
+    "choices": {
+      "prompt": "What job will your plan aim for?",
+      "options": [
+        "A trade (like electrician, chef or mechanic)",
+        "A care job (like nurse, aged care or youth worker)",
+        "A business or tech job",
+        "A creative or outdoors job"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Many roads to one job",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **three** different pathways to a job.",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O2-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "Write a goal for your future job. Give it a date.",
+              "core": "Rewrite “get a good job” as a SMART goal.",
+              "extend": "Write one long-term and one short-term SMART goal for your career."
+            },
+            "lines": 2,
+            "vc": [
+              "WRS-U1O2-KK1"
+            ]
+          },
+          {
+            "q": "Why is feedback from a careers adviser useful?",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O2-KK5"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Start with you",
+        "pagebreak": true,
+        "instructions": "Fill in each column. Row 1 is an example.",
+        "vc": [
+          "WRS-U1O2-KK2",
+          "WRS-U1O2-KK3"
+        ],
+        "columns": [
+          "I like…",
+          "I’m good at…",
+          "I find hard…",
+          "Jobs that might fit"
+        ],
+        "rows": [
+          [
+            "Being outdoors",
+            "Fixing things",
+            "Sitting still all day",
+            "Landscaper, mechanic"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Comparing two pathways",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it help?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the plan. Use the word bank. Say what it does.",
+          "core": "Each number marks a feature of the comparison. Say what it is, and why it helps someone decide."
+        },
+        "wordBank": {
+          "support": [
+            "the goal",
+            "comparing",
+            "the choice",
+            "first step"
+          ]
+        }
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: seven years of Free TAFE",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What is Free TAFE, and when did it start?",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O2-KK4"
+            ]
+          },
+          {
+            "q": "Name one popular Free TAFE course. What job could it lead to?",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O2-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "Could Free TAFE help you? How?",
+              "core": "Apart from cost, what else should you think about when choosing a course?",
+              "extend": "Evaluate Free TAFE as part of your own pathway. What are its strengths and limits for you?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U1O2-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "Compare my two pathways",
+        "pagebreak": true,
+        "instructions": "Research two pathways to your job. Use TAFE, Your Career or a careers adviser.",
+        "vc": [
+          "WRS-U1O2-KK4",
+          "WRS-U1O2-KS2"
+        ],
+        "columns": [
+          "",
+          "Pathway 1:",
+          "Pathway 2:"
+        ],
+        "rows": [
+          [
+            "How long?",
+            "",
+            ""
+          ],
+          [
+            "Paid while I learn?",
+            "",
+            ""
+          ],
+          [
+            "Cost?",
+            "",
+            ""
+          ],
+          [
+            "How do I get in?",
+            "",
+            ""
+          ],
+          [
+            "Where is it near me?",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: plan my presentation",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U1O2-KK6",
+          "WRS-U1O2-KS1",
+          "WRS-U1O2-KS3"
+        ],
+        "vcNote": "Presenting research on career and education goals to an audience.",
+        "prompt": {
+          "support": "Plan your talk. Write what goes on each slide: **my job**, **why it suits me**, **two ways to get there**, **my goal**, **my feedback**.",
+          "core": "Plan your presentation, slide by slide: the job, why it suits you, two pathways compared, your choice, your SMART goal, and the feedback you got.",
+          "extend": "Plan your presentation for a target audience you choose. Justify your goal, evaluate two pathways, set short- and long-term goals, and show how feedback changed your plan."
+        },
+        "plan": [
+          {
+            "label": "My audience:",
+            "lines": 1
+          },
+          {
+            "label": "How I’ll present (slides, poster, video):",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Slide 1. My goal:",
+          "Slide 2. Why it suits me:",
+          "Slide 3. Two pathways:",
+          "Slide 4. My choice:",
+          "Slide 5. SMART goal:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "one job",
+          "strengths",
+          "two pathways",
+          "SMART goal",
+          "feedback"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Feedback: what I heard, what I changed",
+        "pagebreak": true,
+        "instructions": "Show your plan to a careers adviser, TAFE staff member or employer before you present.",
+        "vc": [
+          "WRS-U1O2-KK5",
+          "WRS-U1O2-KS4"
+        ],
+        "items": [
+          {
+            "q": "Who I asked, and their role:",
+            "lines": 1
+          },
+          {
+            "q": "What they said:",
+            "lines": 3
+          },
+          {
+            "q": "What I changed, and why:",
+            "lines": 3
+          }
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: plan B",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "A second job that uses the same skills:",
+            "lines": 1,
+            "levelUp": true,
+            "vc": [
+              "WRS-U1O2-KK2"
+            ]
+          },
+          {
+            "q": "How my pathway could lead there too:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "WRS-U1O2-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can set a SMART goal.",
+          "I know my strengths and challenges.",
+          "I can compare pathways.",
+          "I used feedback to improve my plan."
+        ],
+        "questions": [
+          "The pathway I’m leaning towards, and why:",
+          "My very next step:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students set career goals based on their interests, strengths and challenges, research and compare education and training pathways (apprenticeships, traineeships, school-based apprenticeships, TAFE, university), seek feedback from a qualified source and present a pathway plan. The case study is Victoria’s Free TAFE program (229,200 students since 2019, per the Victorian Government in March 2026). WRS Unit 1, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "Book time with the school careers adviser, or arrange email feedback, before Lesson 3.",
+      "Check the current Free TAFE course list (vic.gov.au/free-tafe) and local TAFE course pages.",
+      "Have Your Career (yourcareer.gov.au) and the Victorian Skills Gateway bookmarked for research."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Start with you",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** how many ways can you think of to become a chef?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Table (20 min):** interests, strengths, challenges, jobs."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Research pathways",
+        "minutes": 50,
+        "steps": [
+          "**Annotate (10 min):** pathway comparison.",
+          "**Case study (15 min):** Free TAFE.",
+          "**Research (25 min):** compare two pathways for their own job."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Plan and feedback",
+        "minutes": 50,
+        "steps": [
+          "**Plan (25 min):** presentation slide by slide.",
+          "**Feedback (25 min):** careers adviser conversations or emails; record what changed."
+        ]
+      },
+      {
+        "title": "Lesson 4 — Present",
+        "minutes": 50,
+        "steps": [
+          "**Presentations (35 min):** small groups or recorded.",
+          "**Level Up + reflect (15 min):** plan B, reflection, sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Goals combine aspirations, skills and strengths, and plan for challenges.",
+      "SMART: Specific, Measurable, Achievable, Relevant, Time-bound.",
+      "Pathways: apprenticeship, traineeship, school-based apprenticeship, TAFE, university, on-the-job.",
+      "Compare on time, cost, pay while learning, entry and fit.",
+      "Feedback from a qualified source, then act on it."
+    ],
+    "differentiation": {
+      "support": [
+        "Provide a slide template with five headings.",
+        "Pre-research one pathway for them.",
+        "Feedback can be a short conversation scribed by the teacher."
+      ],
+      "extend": [
+        "Short- and long-term goals.",
+        "Evaluate credit transfer (TAFE to degree).",
+        "Plan B (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U1O2-KK1",
+        "evidence": "Sets a SMART career or education goal (questions, plan)."
+      },
+      {
+        "vc": "WRS-U1O2-KK2",
+        "evidence": "Links opportunities to aspirations, skills and capabilities (table, presentation)."
+      },
+      {
+        "vc": "WRS-U1O2-KK3",
+        "evidence": "Identifies personal strengths and challenges (table)."
+      },
+      {
+        "vc": "WRS-U1O2-KK4",
+        "evidence": "Researches pathways and potential employment (comparison table, case study)."
+      },
+      {
+        "vc": "WRS-U1O2-KS1",
+        "evidence": "Explains key ideas about career and educational goals (presentation)."
+      },
+      {
+        "vc": "WRS-U1O2-KS3",
+        "evidence": "Presents research findings (presentation)."
+      },
+      {
+        "vc": "WRS-U1O2-KS4",
+        "evidence": "Seeks and acts on feedback from a qualified source (feedback page)."
+      },
+      {
+        "vc": "WRS-U1O2-KK6",
+        "evidence": "Adapts communication to a target audience.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U1O2-KS2",
+        "evidence": "Compares and evaluates pathway strategies (case study, comparison).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Annotation:** 1 single clear goal; 2 comparison on the same criteria; 3 decision with a reason; 4 SMART first step.\n\n**Case study:** Free TAFE began in 2019, removing tuition fees for priority courses; about 229,200 students and $777 million saved (March 2026); popular courses include the Diploma of Nursing, Certificate IV in Accounting and Bookkeeping and Certificate IV in Cyber Security; other factors include time, income, travel, eligibility and local jobs.",
+    "resources": [
+      {
+        "label": "Victorian Government — Seven years of Free TAFE in Victoria",
+        "url": "https://www.vic.gov.au/seven-years-free-tafe-victoria"
+      },
+      {
+        "label": "Your Career (Australian Government)",
+        "url": "https://www.yourcareer.gov.au/"
+      },
+      {
+        "label": "Victorian Skills Gateway",
+        "url": "https://www.skills.vic.gov.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Free TAFE rules change.** Check the current course list and eligibility each year.",
+      "**Feedback needs organising.** Book the careers adviser early, or set up an email template so every student gets a real response.",
+      "**Some students have no idea yet.** That’s fine: let them plan for a job they’re curious about. The skill is planning, not certainty.",
+      "**One task, one unit:** this presentation is its own WRS Unit 1 task, separate from any Literacy oral presentation."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a slide template and a scribed feedback option.",
+      "core": "Aimed at about Years 5–6 reading: SMART goals, two pathways compared and a presentation with feedback.",
+      "extend": "Aimed at about Year 7 and up: short- and long-term goals, evaluated pathways, audience and plan B."
+    }
+  }
+}

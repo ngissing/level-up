@@ -1,0 +1,861 @@
+{
+  "id": "vm-who-am-i",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "You act one way with your mates. You act another way with your nan. You act another way at work. Are you a different person? No. But it is worth knowing who you really are. And how to handle your feelings in each place.",
+      "core": "You’re one person with your mates. Another with your nan. Another at work, and another online. So who are you really? Knowing yourself is a skill. So is handling your feelings in each place. That second skill is called emotional intelligence. Bosses rate it highly.",
+      "extend": "Identity isn’t fixed. Family, culture, friends, values and life all shape it. It shows up differently at school, at work, at home and online. Emotional intelligence is the skill of reading and managing feelings, yours and other people’s, in all those places. You can build both."
+    },
+    "why": {
+      "support": "Knowing yourself helps you make good choices. Handling your feelings helps at school, at work and at home.",
+      "core": "When you know what matters to you, you make better choices. When you can manage your feelings, you get on better with people. You also bounce back faster.",
+      "extend": "Knowing yourself, and handling feelings well, helps your wellbeing, your relationships and your work. Thinking about how you think is how you get better at both."
+    },
+    "canDo": {
+      "support": [
+        "I can say what makes me who I am.",
+        "I can name the five parts of emotional intelligence.",
+        "I can try a way to handle my feelings.",
+        "I can think about how it went."
+      ],
+      "core": [
+        "I can explain what personal identity is and what shapes it.",
+        "I can explain the five elements of emotional intelligence.",
+        "I can use a strategy to manage my emotions in a real situation.",
+        "I can reflect on what worked and why."
+      ],
+      "extend": [
+        "I can explain how identity and emotional intelligence change across contexts.",
+        "I can analyse the five elements of emotional intelligence.",
+        "I can apply and evaluate strategies to build emotional intelligence.",
+        "I can use metacognition to reflect on my own growth."
+      ]
+    },
+    "showIt": "Make an identity map, then try one emotional intelligence strategy for a week and reflect on it.",
+    "vocab": [
+      {
+        "word": "identity",
+        "meaning": "who you are: what you value, believe and enjoy",
+        "example": "My culture is a big part of my identity."
+      },
+      {
+        "word": "emotional intelligence",
+        "meaning": "the skill of noticing and managing feelings, yours and others’",
+        "example": "Emotional intelligence helps me stay calm at work."
+      },
+      {
+        "word": "self-awareness",
+        "meaning": "knowing what you feel and why",
+        "example": "Self-awareness helped me see I was tired, not angry."
+      },
+      {
+        "word": "self-regulation",
+        "meaning": "staying in control of your feelings and actions",
+        "example": "I took a breath before I replied. That’s self-regulation."
+      },
+      {
+        "word": "empathy",
+        "meaning": "understanding how someone else feels",
+        "example": "She showed empathy when I was upset."
+      },
+      {
+        "word": "resilience",
+        "meaning": "bouncing back when things go wrong",
+        "example": "Resilience helped me keep going after I didn’t get the job."
+      },
+      {
+        "word": "values",
+        "meaning": "the things that matter most to you",
+        "example": "Family and loyalty are my values.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "metacognition",
+        "meaning": "thinking about how you think and learn",
+        "example": "Metacognition helped me see what to do differently.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Who Am I? in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Who Am I?",
+        "sub": "Your identity. Your emotions. Your call.",
+        "icon": "lucide:fingerprint",
+        "say": "Who am I? Your identity. Your emotions. Your call."
+      },
+      {
+        "kind": "big",
+        "title": "Identity",
+        "text": "Family, culture, friends, values, interests. It all shapes you.",
+        "icon": "lucide:user",
+        "say": "Your identity is who you are. Your family, culture, friends, values and interests all shape it.",
+        "vc": [
+          "PDS-U1O1-KK1"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Same you, different places",
+        "text": "School. Work. Home. Online.",
+        "icon": "lucide:layers",
+        "say": "You show up differently at school, at work, at home and online. But it’s still you.",
+        "vc": [
+          "PDS-U1O1-KK2"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "Emotional intelligence: 5 parts",
+        "steps": [
+          "Self-awareness: know what you feel",
+          "Self-regulation: stay in control",
+          "Motivation: keep going",
+          "Empathy: get how others feel",
+          "Social skills: get on with people"
+        ],
+        "say": "Emotional intelligence has five parts. Self-awareness. Self-regulation. Motivation. Empathy. And social skills.",
+        "vc": [
+          "PDS-U1O1-KK3"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Pause, name, choose",
+        "text": "Stop. Name the feeling. Choose what to do.",
+        "icon": "lucide:pause",
+        "say": "Try this. Pause. Name the feeling. Then choose what you do next.",
+        "vc": [
+          "PDS-U1O1-KK4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "What you do isn’t who you are",
+        "text": "Ash Barty’s coach helped her see tennis as what she did, not who she was.",
+        "icon": "lucide:trophy",
+        "say": "Tennis star Ash Barty’s coach helped her see that tennis was what she did. Not who she was.",
+        "vc": [
+          "PDS-U1O1-KK1"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Map your identity. Try one strategy for a week.",
+        "icon": "lucide:map",
+        "say": "Your mission. Map your identity. Then try one emotional intelligence strategy for a week."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Know yourself, manage yourself",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "**Your identity** is who you are. Lots of things shape it:\n- your family and culture.\n- your friends.\n- what you like doing.\n- what matters to you.\n\nYou act a bit differently in different places. You might be loud with mates and quiet at work. That’s normal. It’s still you.\n\n**Emotional intelligence** is the skill of handling feelings. It has five parts.\n1. **Self-awareness.** Know what you feel.\n2. **Self-regulation.** Stay in control.\n3. **Motivation.** Keep going when it’s hard.\n4. **Empathy.** Understand how others feel.\n5. **Social skills.** Get on with people.\n\n**Try these:**\n- **Pause, name, choose.** Stop. Say the feeling in your head. Then choose what to do.\n- **Use your strengths.** Do more of what you’re good at.\n- **Bounce back.** A bad day is not a bad life. Try again tomorrow.\n\nAfter you try something, ask: Did it work? What would I do next time?",
+          "core": "**Personal identity** is your sense of who you are. It’s shaped by your family, culture, friends, values, interests and experiences. It isn’t fixed. It grows as you do.\n\nYou show different sides of yourself in different places. At **school**, at **work**, with **family**, with **friends** and **online**. That’s normal. But your core values should stay the same.\n\n**Emotional intelligence** (EI) is the ability to notice and manage emotions, yours and other people’s. It has five elements.\n1. **Self-awareness.** Knowing what you feel and why.\n2. **Self-regulation.** Managing your feelings and actions.\n3. **Motivation.** Driving yourself towards goals.\n4. **Empathy.** Understanding how others feel.\n5. **Social skills.** Communicating and getting on with people.\n\n**Strategies to build EI:**\n- **Pause, name, choose.** Stop, name the emotion, then choose your response.\n- **Strengths-based thinking.** Focus on what you do well, and use it.\n- **Resilience.** Treat setbacks as a chance to learn.\n- **Clear communication.** Use “I feel… when… because…”.\n- **Problem solving.** Break a problem into steps.\n\n**Reflect.** After you try a strategy, ask: What happened? What did I think and feel? What would I do differently? This is how you get better.",
+          "extend": "**Personal identity** is your sense of self. Family, culture, community, friends, values, interests and life experience all shape it. It keeps developing your whole life.\n\nIdentity shows up differently in different **contexts**. School, work, social life, family and online life each ask for different behaviour. Online, people often show a polished version of themselves. A healthy identity means your core values stay steady, even as you adapt.\n\n**Emotional intelligence** (EI) is the ability to notice, understand and manage feelings, in yourself and in others. It’s often described in five parts.\n1. **Self-awareness:** knowing your feelings and their effect.\n2. **Self-regulation:** managing your impulses and reactions.\n3. **Motivation:** inner drive towards your goals.\n4. **Empathy:** understanding how others think and feel.\n5. **Social skills:** talking, sorting out conflict and building good relationships.\n\n**Building EI.** Useful strategies include resilience, focusing on strengths, clear communication, problem solving, conflict resolution and self-management. A simple tool is **pause, name, choose**. Naming a feeling can make it easier to handle.\n\n**Metacognition** means thinking about your own thinking. After you try a strategy, review it. What did I notice? What worked, and why? What will I change? This turns experience into growth."
+        },
+        "vc": [
+          "PDS-U1O1-KK1",
+          "PDS-U1O1-KK2",
+          "PDS-U1O1-KK3",
+          "PDS-U1O1-KK4",
+          "PDS-U1O1-KS1"
+        ],
+        "vcNote": "Personal identity across contexts, the five elements of emotional intelligence and strategies to develop it."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "What she does, not who she is",
+        "icon": "lucide:trophy",
+        "body": {
+          "support": "**Ash Barty** was one of the best tennis players in the world.\n\nIn 2018, she lost a big match at Wimbledon. After that, she started working with **Ben Crowe**. He is a mindset coach. He helps people with how they think.\n\nCrowe helped Barty see something big. Tennis was **what she did**. It was not **who she was**.\n\nHe asks people three questions:\n- Who am I?\n- What do I want?\n- How do I get there?\n\nIn 2021, Barty won Wimbledon.\n\nIn 2022, she stopped playing tennis. She was ranked number one in the world. She said she wanted to chase other dreams.",
+          "core": "**Ash Barty** was one of Australia’s best ever tennis players. In 2018, she lost in the third round at Wimbledon. After that, she began working with **Ben Crowe**, a mindset coach.\n\nCrowe’s big idea was about identity. As he put it, Barty doesn’t define herself as an athlete. Tennis is **what she does**, not **who she is**.\n\nHe asks people three “simple but not easy” questions:\n- **Who am I?**\n- **What do I want?**\n- **How do I get there?**\n\nCrowe also said success wasn’t winning Wimbledon. It was believing she was worthy of winning it.\n\nIn 2021, Barty won Wimbledon. In March 2022, at 25, she retired. She was still ranked number one in the world. She said she wanted to chase other dreams.\n\nFor Barty, knowing who she was made it easier to choose what she did next.",
+          "extend": "**Ash Barty** became one of Australia’s most successful tennis players. After a third-round loss at Wimbledon in 2018, she began working with mindset coach **Ben Crowe**.\n\nCrowe’s approach separates identity from performance. Barty, he said, doesn’t define herself as an athlete: tennis is what she does, but not who she is. His clients work through three “simple but not easy” questions: Who am I? What do I want? How do I get there?\n\nHe also reframed success. It wasn’t the result at Wimbledon. It was knowing and believing she was worthy of winning it.\n\nBarty won Wimbledon in 2021. In March 2022, aged 25 and ranked world number one, she retired. She said she wanted to chase other dreams.\n\nThe case shows identity, motivation and self-regulation working together. When your sense of self doesn’t depend on one result, a loss hurts less. It also makes it easier to choose a new direction."
+        },
+        "source": {
+          "name": "LSJ — “Six minutes with Ben Crowe”",
+          "url": "https://lsj.com.au/articles/six-minutes-with-ben-crowe"
+        },
+        "think": {
+          "support": [
+            "What did Ben Crowe help Barty see?",
+            "What are his three questions?"
+          ],
+          "core": [
+            "What’s the difference between what you do and who you are?",
+            "How might this idea help after a setback?",
+            "How would you answer “Who am I?”"
+          ],
+          "extend": [
+            "Which elements of emotional intelligence can you see in this case?",
+            "Why might separating identity from performance help wellbeing?",
+            "Can you think of a risk in tying your identity to one role, such as a job or sport?"
+          ]
+        },
+        "vc": [
+          "PDS-U1O1-KK1",
+          "PDS-U1O1-KK3",
+          "PDS-U1O1-KS4"
+        ],
+        "vcNote": "A real example of identity, motivation and self-regulation."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Pause, name, choose",
+      "vc": [
+        "PDS-U1O1-KK4"
+      ],
+      "steps": [
+        {
+          "title": "Pause",
+          "text": "Stop. Take one slow breath.",
+          "icon": "lucide:pause"
+        },
+        {
+          "title": "Name",
+          "text": "“I feel… because…”",
+          "icon": "lucide:message-circle"
+        },
+        {
+          "title": "Choose",
+          "text": "What will help? Do that.",
+          "icon": "lucide:signpost"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "title": "Reflect on it (metacognition)",
+      "vc": [
+        "PDS-U1O1-KK5"
+      ],
+      "steps": [
+        {
+          "title": "What happened?",
+          "text": "The situation, and what I did.",
+          "icon": "lucide:eye"
+        },
+        {
+          "title": "What worked?",
+          "text": "And why did it work?",
+          "icon": "lucide:check"
+        },
+        {
+          "title": "Next time?",
+          "text": "One thing I’ll change.",
+          "icon": "lucide:rotate-cw"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "What is **personal identity**?",
+        "options": [
+          "Your sense of who you are",
+          "Your ID card",
+          "Your phone number",
+          "Your school grades"
+        ],
+        "answer": 0,
+        "explain": "Identity is shaped by family, culture, friends, values and experience.",
+        "vc": [
+          "PDS-U1O1-KK1"
+        ]
+      },
+      {
+        "q": "Which is one of the five elements of **emotional intelligence**?",
+        "options": [
+          "Empathy",
+          "Speed",
+          "Strength",
+          "Height"
+        ],
+        "answer": 0,
+        "explain": "The five are self-awareness, self-regulation, motivation, empathy and social skills.",
+        "vc": [
+          "PDS-U1O1-KK3"
+        ]
+      },
+      {
+        "q": "A customer yells at you. You take a breath before you reply. That’s…",
+        "options": [
+          "Self-regulation",
+          "Motivation",
+          "Ignoring them",
+          "Bad manners"
+        ],
+        "answer": 0,
+        "explain": "Self-regulation is managing your reaction.",
+        "vc": [
+          "PDS-U1O1-KK3",
+          "PDS-U1O1-KS2"
+        ]
+      },
+      {
+        "q": "You notice your mate is quiet and ask if they’re OK. That’s…",
+        "options": [
+          "Empathy",
+          "Self-regulation",
+          "Being nosy",
+          "Motivation"
+        ],
+        "answer": 0,
+        "explain": "Empathy is understanding how someone else feels.",
+        "vc": [
+          "PDS-U1O1-KK3"
+        ]
+      },
+      {
+        "q": "What did Ben Crowe help Ash Barty see?",
+        "options": [
+          "Tennis was what she did, not who she was",
+          "She should quit straight away",
+          "Only winning matters",
+          "Coaches know best"
+        ],
+        "answer": 0,
+        "explain": "He separated her identity from her results.",
+        "vc": [
+          "PDS-U1O1-KK1"
+        ]
+      },
+      {
+        "q": "Thinking about how you think, and how to do better, is called…",
+        "options": [
+          "Metacognition",
+          "Meditation",
+          "Motivation",
+          "Memory"
+        ],
+        "answer": 0,
+        "explain": "Metacognition helps you learn from experience.",
+        "vc": [
+          "PDS-U1O1-KK5"
+        ],
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make an identity map: draw what makes you who you are. Then pick one feeling skill. Try a strategy for a week. Write what happened and what you’d do next time.",
+      "core": "Make an identity map showing what shapes you and how you show up in different places. Then choose one element of emotional intelligence, try a strategy in real situations for a week, and reflect on what worked.",
+      "extend": "Create an identity map that analyses how your identity is expressed across contexts. Then apply one emotional intelligence strategy over a week, log the situations, and evaluate it using metacognitive reflection."
+    },
+    "checklist": [
+      "My map shows what shapes my identity",
+      "It shows how I am in at least three places",
+      "I chose one element of emotional intelligence",
+      "I tried a strategy at least three times",
+      "I reflected on what worked and what I’d change"
+    ],
+    "levelUp": "Ask someone who knows you well how they see you. Compare their answer with your map. What’s the same? What surprised you?",
+    "vc": [
+      "PDS-U1O1-KK1",
+      "PDS-U1O1-KK2",
+      "PDS-U1O1-KK4",
+      "PDS-U1O1-KS1",
+      "PDS-U1O1-KS2"
+    ],
+    "model": {
+      "kind": "Example EI week reflection",
+      "text": "**My element:** self-regulation.\n**My strategy:** pause, name, choose.\n\n**Monday.** My little sister took my charger. I felt angry. I paused and said in my head, “I’m angry because I need it.” I asked for it back instead of yelling. It worked.\n\n**Wednesday.** In maths I got stuck and wanted to walk out. I named it: “I’m frustrated.” I asked for help. It sort of worked.\n\n**Saturday.** At work a customer was rude. I forgot to pause and snapped back. Not good.\n\n**What worked:** naming the feeling made it smaller.\n**Next time:** I’ll pause before I reply to anyone at work.",
+      "why": [
+        "It names one element and one strategy, so it’s easy to follow.",
+        "Each day is a real situation with what happened, including a fail.",
+        "The reflection says what worked and one specific change."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Identity",
+        "start": "A few words about me.",
+        "good": "What shapes me, in three places.",
+        "great": "Explains how I adapt but stay me."
+      },
+      {
+        "skill": "EI strategy",
+        "start": "Named, not tried.",
+        "good": "Tried it three times, with examples.",
+        "great": "Linked clearly to an EI element."
+      },
+      {
+        "skill": "Reflection",
+        "start": "“It was good.”",
+        "good": "What worked and one change.",
+        "great": "Explains why it worked."
+      }
+    ],
+    "choices": {
+      "prompt": "Which part of emotional intelligence will you work on?",
+      "options": [
+        "Self-regulation: staying calm",
+        "Motivation: keeping going",
+        "Empathy: getting how others feel",
+        "Social skills: getting on with people"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Know yourself, manage yourself",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **four** things that shape a person’s identity.",
+            "lines": 2,
+            "vc": [
+              "PDS-U1O1-KK1"
+            ]
+          },
+          {
+            "q": "List the five elements of emotional intelligence.",
+            "lines": 3,
+            "vc": [
+              "PDS-U1O1-KK3"
+            ]
+          },
+          {
+            "q": {
+              "support": "Why do people act a bit differently in different places?",
+              "core": "How might you show up differently at work and with mates? What stays the same?",
+              "extend": "How is identity expressed differently online? What are the risks?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U1O1-KK2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sort",
+        "title": "Which EI element?",
+        "pagebreak": true,
+        "choices": [
+          "Self-awareness",
+          "Self-regulation",
+          "Motivation",
+          "Empathy",
+          "Social skills"
+        ],
+        "reasonLabel": "How can you tell?",
+        "instructions": "Which element of emotional intelligence is each person using?",
+        "vc": [
+          "PDS-U1O1-KK3",
+          "PDS-U1O1-KS1"
+        ],
+        "cards": [
+          {
+            "from": "At work",
+            "text": "Mia notices she’s snappy because she skipped lunch.",
+            "answer": "Self-awareness",
+            "flags": "She knows what she feels and why."
+          },
+          {
+            "from": "At footy",
+            "text": "Jai wants to argue with the umpire but walks away.",
+            "answer": "Self-regulation",
+            "flags": "He controls his reaction."
+          },
+          {
+            "from": "At school",
+            "text": "Lily keeps practising her driving test questions after failing.",
+            "answer": "Motivation",
+            "flags": "She keeps going towards a goal."
+          },
+          {
+            "from": "At home",
+            "text": "Sam sees his mum is stressed and does the dishes.",
+            "answer": "Empathy",
+            "flags": "He understands how she feels."
+          },
+          {
+            "from": "At work",
+            "text": "Ari helps two workmates sort out a roster argument.",
+            "answer": "Social skills",
+            "flags": "He manages relationships.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: what she does, not who she is",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What idea did Ben Crowe help Ash Barty with?",
+            "lines": 2,
+            "vc": [
+              "PDS-U1O1-KK1"
+            ]
+          },
+          {
+            "q": "Answer Crowe’s first question for yourself: “Who am I?”",
+            "lines": 3,
+            "vc": [
+              "PDS-U1O1-KK1"
+            ]
+          },
+          {
+            "q": {
+              "support": "How could this idea help you after a bad day?",
+              "core": "Which elements of emotional intelligence can you see in this case? Explain one.",
+              "extend": "Evaluate Crowe’s idea. Why might separating identity from performance help? Is there a downside?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U1O1-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My identity map",
+        "pagebreak": true,
+        "instructions": "Fill in what shapes you, and how you show up in each place. You can also draw your map on a poster and photograph it.",
+        "vc": [
+          "PDS-U1O1-KK1",
+          "PDS-U1O1-KK2"
+        ],
+        "columns": [
+          "Place",
+          "How I am here",
+          "What stays the same"
+        ],
+        "rows": [
+          [
+            "With mates",
+            "Loud, joking",
+            "Loyal, honest"
+          ],
+          [
+            "At school",
+            "",
+            ""
+          ],
+          [
+            "At work or sport",
+            "",
+            ""
+          ],
+          [
+            "With family",
+            "",
+            ""
+          ],
+          [
+            "Online",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My EI week",
+        "pagebreak": true,
+        "instructions": "Choose one element and one strategy. Try it at least three times. Row 1 is an example.",
+        "vc": [
+          "PDS-U1O1-KK4",
+          "PDS-U1O1-KS2"
+        ],
+        "columns": [
+          "Day",
+          "What happened",
+          "What I did",
+          "Did it work?"
+        ],
+        "rows": [
+          [
+            "Mon",
+            "Sister took my charger",
+            "Paused, named it, asked calmly",
+            "Yes"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my reflection",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U1O1-KK5",
+          "PDS-U1O1-KS1",
+          "PDS-U1O1-KS4"
+        ],
+        "vcNote": "Reflecting on identity and applying emotional intelligence strategies.",
+        "prompt": {
+          "support": "Write about your week. Say **your feeling skill**, **your strategy**, **what happened**, and **what you’ll do next time**.",
+          "core": "Write your reflection. Name your EI element and strategy, describe what happened each time, say what worked and why, and give one change for next time.",
+          "extend": "Write a metacognitive reflection. Evaluate your strategy across the week, explain what worked and why, link it to your identity map, and set a next step."
+        },
+        "plan": [
+          {
+            "label": "My element:",
+            "lines": 1
+          },
+          {
+            "label": "My strategy:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "This week I worked on…",
+          "One time it worked was…",
+          "One time it didn’t was…",
+          "Next time I will…"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "element",
+          "strategy",
+          "real examples",
+          "what worked",
+          "next time"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: how others see me",
+        "pagebreak": true,
+        "instructions": "Ask someone who knows you well: “What three words describe me?”",
+        "items": [
+          {
+            "q": "Their three words:",
+            "lines": 1,
+            "levelUp": true,
+            "vc": [
+              "PDS-U1O1-KK1"
+            ]
+          },
+          {
+            "q": "What matches my map, and what surprised me:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "PDS-U1O1-KS4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I know what shapes my identity.",
+          "I know the five parts of EI.",
+          "I tried a strategy in real life.",
+          "I can reflect on how it went."
+        ],
+        "questions": [
+          "Something I learned about myself:",
+          "A strategy I’ll keep using:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students explore personal identity and how it is expressed across contexts (school, work, family, social, online), learn the five elements of emotional intelligence, apply one EI strategy over a week, and write a metacognitive reflection. The case study is Ash Barty’s work with mindset coach Ben Crowe, who separated her identity from her tennis results. PDS Unit 1, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "Poster paper for identity maps (optional).",
+      "Know your school’s wellbeing referral pathways: identity work can bring up family, culture or gender questions.",
+      "Plan the week-long strategy so students start it after Lesson 1."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Identity",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** how are you different with mates, family and at work?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Identity map (20 min).** Choose an EI element and strategy to try this week."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Emotional intelligence",
+        "minutes": 50,
+        "steps": [
+          "**Sort (15 min):** which EI element?",
+          "**Case study (20 min):** what she does, not who she is.",
+          "**Check-in (15 min):** EI week so far."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Reflect",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min):** reflection.",
+          "**Level Up (10 min):** how others see me.",
+          "**Check & reflect (10 min):** quick check, sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Identity is shaped by family, culture, friends, values, interests and experience, and develops over time.",
+      "We adapt across contexts; core values stay steady.",
+      "EI: self-awareness, self-regulation, motivation, empathy, social skills.",
+      "Strategies: pause–name–choose, strengths-based thinking, resilience, I-statements, problem solving.",
+      "Metacognition turns experience into growth."
+    ],
+    "differentiation": {
+      "support": [
+        "Draw the identity map instead of writing.",
+        "Provide a strategy card for the EI week.",
+        "Sentence starters for reflection."
+      ],
+      "extend": [
+        "Analyse online identity.",
+        "Evaluate the case study idea.",
+        "Compare self-view with others’ view (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U1O1-KK1",
+        "evidence": "Explains personal identity and what shapes it (identity map, questions)."
+      },
+      {
+        "vc": "PDS-U1O1-KK2",
+        "evidence": "Describes identity and EI across contexts (identity map)."
+      },
+      {
+        "vc": "PDS-U1O1-KK3",
+        "evidence": "Names and explains the five elements of EI (sort, questions)."
+      },
+      {
+        "vc": "PDS-U1O1-KK4",
+        "evidence": "Selects and applies an EI strategy (EI week)."
+      },
+      {
+        "vc": "PDS-U1O1-KS1",
+        "evidence": "Explains key concepts of identity and EI (reflection)."
+      },
+      {
+        "vc": "PDS-U1O1-KS2",
+        "evidence": "Applies EI in real situations (EI week log)."
+      },
+      {
+        "vc": "PDS-U1O1-KK5",
+        "evidence": "Uses metacognitive reflection to evaluate a strategy.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "PDS-U1O1-KS4",
+        "evidence": "Discusses and evaluates identity and EI concepts (case study, Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Sort:** Mia — self-awareness; Jai — self-regulation; Lily — motivation; Sam — empathy; Ari — social skills.\n\n**Case study:** Crowe helped Barty see tennis as what she does, not who she is; three questions: Who am I? What do I want? How do I get there?; success reframed as believing she was worthy of winning; she won Wimbledon in 2021 and retired as world No. 1 in March 2022 to chase other dreams (WTA, 2022). EI elements visible: self-awareness, motivation, self-regulation.",
+    "resources": [
+      {
+        "label": "LSJ — Six minutes with Ben Crowe",
+        "url": "https://lsj.com.au/articles/six-minutes-with-ben-crowe"
+      },
+      {
+        "label": "WTA — Ashleigh Barty announces retirement (2022)",
+        "url": "https://www.wtatennis.com/news/2546898/ashleigh-barty"
+      },
+      {
+        "label": "headspace — tips for young people",
+        "url": "https://headspace.org.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Identity can be sensitive.** Students choose what to share. Never require disclosure about family, culture, sexuality or gender.",
+      "**Strategies, not therapy.** If a student’s reflection suggests distress, follow your wellbeing referral process.",
+      "**Barty is a proud Ngarigo woman.** If students raise culture as part of identity, that’s a strong link; let them lead.",
+      "**One task, one unit:** this reflection is a PDS Unit 1 task, separate from any Literacy work."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a drawn identity map, strategy cards and sentence starters.",
+      "core": "Aimed at about Years 5–6 reading: identity across contexts, five EI elements, an EI week and a reflection.",
+      "extend": "Aimed at about Year 7 and up: online identity, evaluating ideas, and metacognitive reflection."
+    }
+  }
+}

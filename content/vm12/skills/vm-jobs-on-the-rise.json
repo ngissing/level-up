@@ -1,0 +1,908 @@
+{
+  "id": "vm-jobs-on-the-rise",
+  "version": 1,
+  "duration": "3 lessons (about 2.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "Some jobs are growing fast. Some are shrinking. If you train for a growing job, it is easier to find work. Real data can show you which is which.",
+      "core": "Some industries are crying out for workers. Others are shrinking. If you train for a job that’s growing, you’ll have more choices when you finish. The good news: the government publishes the data for free. You just need to know where to look and how to read it.",
+      "extend": "Every year, government analysts project where Australia’s jobs will grow over the next decade. That data is free, credible and surprisingly readable. Learn where to find it, how to test it against other sources, and how to turn a trend into a plan for your own career."
+    },
+    "why": {
+      "support": "Good job information helps you choose training that leads to work.",
+      "core": "Picking a course or apprenticeship is a big decision. Good information means you’re betting on a job that will still be there when you’re qualified.",
+      "extend": "Labour market data turns guesswork into evidence. Knowing how to read it, and its limits, helps you make career decisions you can justify."
+    },
+    "canDo": {
+      "support": [
+        "I can find good job information.",
+        "I can say which jobs are growing.",
+        "I can read a simple job chart.",
+        "I can make a plan to help my job chances."
+      ],
+      "core": [
+        "I can find reliable sources of job information.",
+        "I can name growth industries and explain why they’re growing.",
+        "I can read and summarise job data from more than one source.",
+        "I can suggest ways to improve my own career chances."
+      ],
+      "extend": [
+        "I can evaluate sources of employment information.",
+        "I can analyse labour market trends, including green and emerging industries.",
+        "I can weigh up high-, medium- and low-growth industries.",
+        "I can propose and justify strategies to improve my career prospects."
+      ]
+    },
+    "showIt": "Make a one-page job trend report on an industry that interests you, using two reliable sources.",
+    "vocab": [
+      {
+        "word": "industry",
+        "meaning": "a group of businesses that do the same kind of work",
+        "example": "Construction is a big industry."
+      },
+      {
+        "word": "labour market",
+        "meaning": "the jobs on offer and the people who want them",
+        "example": "The labour market in our region needs nurses."
+      },
+      {
+        "word": "growth area",
+        "meaning": "an industry where the number of jobs is going up",
+        "example": "Aged care is a growth area."
+      },
+      {
+        "word": "skills shortage",
+        "meaning": "when employers can’t find enough trained workers",
+        "example": "There’s a skills shortage of electricians."
+      },
+      {
+        "word": "credible",
+        "meaning": "trustworthy, from someone who knows",
+        "example": "A government website is a credible source."
+      },
+      {
+        "word": "projection",
+        "meaning": "a careful guess about the future, based on data",
+        "example": "The projection says jobs will grow."
+      },
+      {
+        "word": "green industry",
+        "meaning": "work that helps the environment, like solar or recycling",
+        "example": "Solar installing is a green industry.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "emerging industry",
+        "meaning": "a new kind of work that is just starting to grow",
+        "example": "Battery recycling is an emerging industry.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Jobs on the Rise in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Jobs on the Rise",
+        "sub": "Where the work will be.",
+        "icon": "lucide:trending-up",
+        "say": "Jobs on the rise. Let’s find out where the work will be."
+      },
+      {
+        "kind": "big",
+        "title": "Not all jobs grow",
+        "text": "Some industries need more workers every year. Some need fewer.",
+        "icon": "lucide:chart-column",
+        "say": "Not all jobs grow. Some industries need more workers every year. Others need fewer.",
+        "vc": [
+          "WRS-U1O1-KK2"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "585,000",
+        "title": "more jobs projected in health care and social assistance by 2034",
+        "sub": "That’s a rise of about 26% in ten years. Source: Jobs and Skills Australia",
+        "say": "Jobs and Skills Australia projects about five hundred and eighty-five thousand more jobs in health care and social assistance by twenty thirty-four.",
+        "vc": [
+          "WRS-U1O1-KK2",
+          "WRS-U1O1-KS1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Good source",
+        "pillIcon": "lucide:badge-check",
+        "title": "Government data",
+        "text": "Jobs and Skills Australia, Your Career",
+        "icon": "lucide:landmark",
+        "say": "Where do you find good information? Start with government websites, like Jobs and Skills Australia.",
+        "vc": [
+          "WRS-U1O1-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Good source",
+        "pillIcon": "lucide:badge-check",
+        "title": "People who know",
+        "text": "Careers advisers, TAFEs, employers",
+        "icon": "lucide:users",
+        "say": "Then talk to people who know. Careers advisers, TAFEs and local employers.",
+        "vc": [
+          "WRS-U1O1-KK1"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "3",
+        "pill": "Good habit",
+        "pillIcon": "lucide:check",
+        "title": "Check two sources",
+        "text": "If two good sources agree, you can trust it more.",
+        "icon": "lucide:copy-check",
+        "say": "Always check a second source. If two good sources agree, you can trust it more.",
+        "vc": [
+          "WRS-U1O1-KK3"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Write a job trend report on an industry you like.",
+        "icon": "lucide:file-chart-column",
+        "say": "Your mission. Write a job trend report on an industry you like."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Reading the job market",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "The **labour market** is all the jobs on offer, and all the people who want them.\n\nSome **industries** are growing. That means more jobs each year. Health care is one. Australia has more older people now, and they need care.\n\nSome industries are shrinking. There are fewer jobs each year.\n\n**Where to find good job information:**\n- **Jobs and Skills Australia**. It is a government website. It shows which jobs are growing.\n- **Your Career**. A free government careers website.\n- Your **careers adviser** at school.\n- A **TAFE**. They know what local employers need.\n\n**Be careful with:** random posts online and ads for courses. They may want your money.\n\n**Check two sources.** If both say the same thing, it is more likely true.\n\nA job with a **skills shortage** is a job where bosses can’t find enough workers. Training for one of these jobs can help you get work faster.",
+          "core": "The **labour market** is the jobs on offer and the people who want them. It changes all the time. Some **industries** grow and need more workers each year. Others shrink.\n\n**Why do industries grow?** Usually because something in the world changes:\n- **More older people** means more jobs in health and aged care.\n- **More people** in a region means more builders, teachers and shop workers.\n- **Climate change** means new **green industries**, like solar, batteries and recycling.\n\n**Credible sources of job information**\n- **Jobs and Skills Australia**: the government’s job data, including **projections** for the next ten years and lists of **skills shortages**.\n- **Your Career** (yourcareer.gov.au): free careers information and quizzes.\n- **Careers advisers**, **TAFEs**, **universities** and **employment agencies**: people whose job is to know.\n- **Industry groups**: they publish news about their own workforce.\n\n**How to read the data**\n1. Read the title and labels on a chart first.\n2. Look for the biggest and smallest numbers.\n3. Summarise it in one sentence.\n4. Check a second source.\n\n**Location matters.** A job that’s growing in Melbourne might not be growing near you. Look for regional data too.\n\nBe careful with course ads and social media posts. They may be selling something.",
+          "extend": "The **labour market** is where jobs and workers meet. It shifts with population, technology, the economy and policy. Reading it well is a career skill.\n\n**What drives growth?**\n- **Demographics:** an ageing population is the main reason health care is set to grow the most.\n- **Policy and climate:** the move to net zero is creating **green industries**, like solar, batteries and recycling.\n- **Technology:** creates **emerging industries** and changes existing jobs.\n- **Location:** regional growth, big infrastructure projects and local employers all shape what’s available near you.\n\n**Evaluating sources**\nCredible sources include government sites (Jobs and Skills Australia, Your Career), careers advisers, industry news, TAFEs, universities and job agencies. Ask: Who made this? How do they know? Is it current? Do they want something from me?\n\n**Analysing data**\nRead the title, axes and units. Compare the biggest changes in **numbers** with the biggest changes in **percentages**: a small industry can grow fast in percentage terms but add few jobs. Summarise, then check a second source.\n\n**Growth isn’t everything.** High-growth industries offer more jobs, but some have tough conditions. Low-growth industries still need new workers when older ones retire. Weigh growth against your interests, strengths and location."
+        },
+        "vc": [
+          "WRS-U1O1-KK1",
+          "WRS-U1O1-KK2",
+          "WRS-U1O1-KK3",
+          "WRS-U1O1-KS1"
+        ],
+        "vcNote": "Credible sources of employment information, growth drivers and strategies to analyse labour market data."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "Ten years of jobs, projected",
+        "icon": "lucide:chart-line",
+        "body": {
+          "support": "**Jobs and Skills Australia** is part of the government. It studies jobs.\n\nIn 2024, it made a guess about jobs in the next ten years. It used lots of data. This kind of guess is called a **projection**.\n\nThe biggest growth was in **health care**. That means jobs like nurses and aged care workers.\n\nIt said there could be about **585,000 more jobs** in health care by 2034. That is about **26%** more.\n\nWhy? There are more older people now. They need more care.\n\nTwo other areas were growing fast too: **education** (like teachers), and **professional jobs** (like engineers).",
+          "core": "**Jobs and Skills Australia** is a government agency. It studies jobs. In 2024, it looked ahead ten years, to May **2034**. It made **projections**: careful guesses based on data.\n\nThe industry set to grow the most was **health care and social assistance**. That covers nurses, aged care and disability support workers, and physios. It could add about **585,000 jobs**. That’s a rise of **25.9%**.\n\nWhy? Australia has more older people. They need more health and aged care.\n\nThree industries made up **more than half** of all the growth:\n- health care and social assistance\n- professional, scientific and technical services\n- education and training.\n\nProjections are not promises. They are updated as things change. So always check the date.",
+          "extend": "**Jobs and Skills Australia** (JSA) advises the government on jobs. In 2024, its **employment projections** looked ten years ahead, to May **2034**.\n\n**Health care and social assistance** was set to grow the most. It could add about **585,000 jobs**, or **25.9%**. Growth was expected in hospitals, allied health, aged care and medical services. JSA linked much of it to growth in older age groups.\n\nThree industries were set to provide **over half** of all job growth. They were health care and social assistance; professional, scientific and technical services; and education and training.\n\nProjections are models. They rest on guesses about population, the economy and policy. JSA updates them often, so a newer release may change the numbers. A careful researcher notes the **date** of the data and checks for the latest version."
+        },
+        "source": {
+          "name": "Jobs and Skills Australia — “Future workforce needs and growing sectors in Australia”",
+          "url": "https://www.jobsandskills.gov.au/news/future-workforce-needs-and-growing-sectors-australia"
+        },
+        "think": {
+          "support": [
+            "Which industry was growing the most?",
+            "Why is it growing?"
+          ],
+          "core": [
+            "Which three industries made up more than half of the growth?",
+            "Why is health care growing so much?",
+            "Why should you check the date of a projection?"
+          ],
+          "extend": [
+            "Why might percentage growth and number growth tell different stories?",
+            "What assumptions might a projection depend on?",
+            "How would you check whether this trend applies in your region?"
+          ]
+        },
+        "vc": [
+          "WRS-U1O1-KK2",
+          "WRS-U1O1-KK3",
+          "WRS-U1O1-KS2"
+        ],
+        "vcNote": "Real labour market projections from a credible government source, with growth drivers."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Research a job trend",
+      "vc": [
+        "WRS-U1O1-KK3"
+      ],
+      "steps": [
+        {
+          "title": "Find",
+          "text": "A credible source, like Jobs and Skills Australia.",
+          "icon": "lucide:search"
+        },
+        {
+          "title": "Read",
+          "text": "Title, labels, biggest numbers. Sum it up in one line.",
+          "icon": "lucide:chart-column"
+        },
+        {
+          "title": "Check",
+          "text": "A second source. Does it agree? Is it local?",
+          "icon": "lucide:copy-check"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Reading an industry fact sheet",
+      "docTitle": "INDUSTRY SNAPSHOT: HEALTH CARE AND SOCIAL ASSISTANCE (SIMPLIFIED EXAMPLE)",
+      "vc": [
+        "WRS-U1O1-KK1",
+        "WRS-U1O1-KK3"
+      ],
+      "vcNote": "Interpreting labour market information and checking its source.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Source",
+          "value": "Jobs and Skills Australia, employment projections (2024)"
+        },
+        {
+          "n": 2,
+          "label": "Projected growth to 2034",
+          "value": "About 585,000 more jobs (25.9%)",
+          "strong": true
+        },
+        {
+          "n": 3,
+          "label": "Why",
+          "value": "Population growth in older age groups"
+        },
+        {
+          "n": 4,
+          "label": "Example jobs",
+          "value": "Aged care worker, nurse, disability support worker, physio"
+        },
+        {
+          "n": 5,
+          "label": "Where",
+          "value": "All states and territories, including regional areas"
+        }
+      ],
+      "note": "Simplified example based on Jobs and Skills Australia information.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Who and when",
+          "note": "Credible source, with a date."
+        },
+        {
+          "n": 2,
+          "label": "The key number",
+          "note": "Number and percentage."
+        },
+        {
+          "n": 3,
+          "label": "The reason",
+          "note": "What’s driving it."
+        },
+        {
+          "n": 4,
+          "label": "Real jobs",
+          "note": "Links data to careers."
+        },
+        {
+          "n": 5,
+          "label": "Location",
+          "note": "Is it near you?"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Which is the most **credible** source of job information?",
+        "options": [
+          "Jobs and Skills Australia",
+          "A TikTok video",
+          "An ad for a course",
+          "A random forum post"
+        ],
+        "answer": 0,
+        "explain": "It’s a government agency that studies the labour market.",
+        "vc": [
+          "WRS-U1O1-KK1"
+        ]
+      },
+      {
+        "q": "What is a **growth area**?",
+        "options": [
+          "An industry where jobs are increasing",
+          "A place to plant trees",
+          "A job with no training",
+          "An industry that is shrinking"
+        ],
+        "answer": 0,
+        "explain": "Growth areas need more workers over time.",
+        "vc": [
+          "WRS-U1O1-KK2"
+        ]
+      },
+      {
+        "q": "Which industry was projected to grow the most to 2034?",
+        "options": [
+          "Health care and social assistance",
+          "Mining",
+          "Farming",
+          "Printing"
+        ],
+        "answer": 0,
+        "explain": "About 585,000 more jobs, mainly because of an ageing population.",
+        "vc": [
+          "WRS-U1O1-KK2"
+        ]
+      },
+      {
+        "q": "You read a chart. What should you look at **first**?",
+        "options": [
+          "The title and labels",
+          "The colours",
+          "The last number only",
+          "Nothing, just guess"
+        ],
+        "answer": 0,
+        "explain": "The title and labels tell you what the numbers mean.",
+        "vc": [
+          "WRS-U1O1-KK3"
+        ]
+      },
+      {
+        "q": "Why check a **second source**?",
+        "options": [
+          "If two good sources agree, it’s more likely true",
+          "To waste time",
+          "Because the first one is always wrong",
+          "So you can copy it"
+        ],
+        "answer": 0,
+        "explain": "Comparing sources is a key research strategy.",
+        "vc": [
+          "WRS-U1O1-KK3"
+        ]
+      },
+      {
+        "q": "Solar installing and recycling are examples of…",
+        "options": [
+          "Green industries",
+          "Shrinking industries",
+          "Sports",
+          "Government departments"
+        ],
+        "answer": 0,
+        "explain": "Green industries help the environment and are growing.",
+        "vc": [
+          "WRS-U1O1-KK2"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "q": "A small industry grows by 50%. A big one grows by 10%. Which might add more jobs?",
+        "options": [
+          "Possibly the big one",
+          "Always the small one",
+          "Neither",
+          "They add the same"
+        ],
+        "answer": 0,
+        "explain": "10% of a big number can be more than 50% of a small one.",
+        "vc": [
+          "WRS-U1O1-KK4"
+        ],
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Make a one-page job report on an industry you like. Use two good sources. Say if it is growing, and one thing you could do to get ready.",
+      "core": "Make a one-page job trend report on an industry that interests you. Use two reliable sources, summarise the trend, and suggest two things you could do to improve your chances of working in it.",
+      "extend": "Produce a one-page job trend report on an industry of interest. Use at least two credible sources, analyse the trend (including location), weigh up the industry’s growth, and propose and justify strategies to improve your career prospects in it."
+    },
+    "checklist": [
+      "I named the industry and some real jobs in it",
+      "I used two reliable sources and named them",
+      "I said if it’s growing, and why",
+      "I checked what it’s like near me",
+      "I suggested ways to improve my chances"
+    ],
+    "levelUp": "Compare your industry with one that is growing slowly. Give one advantage and one disadvantage of working in each.",
+    "vc": [
+      "WRS-U1O1-KK1",
+      "WRS-U1O1-KK2",
+      "WRS-U1O1-KK3",
+      "WRS-U1O1-KS1",
+      "WRS-U1O1-KS2",
+      "WRS-U1O1-KS3"
+    ],
+    "model": {
+      "kind": "Example job trend report",
+      "text": "**JOB TREND REPORT: Education (teacher aides)**\n\n**Jobs in it:** teacher aide, early childhood educator, teacher.\n\n**Is it growing?** Yes. Jobs and Skills Australia says education is one of three industries that will make up over half of all new jobs by 2034.\n\n**Sources:** Jobs and Skills Australia (2024). The Your Career website.\n\n**Near me:** Our TAFE runs a teacher aide course. My old primary school takes work experience students.\n\n**How I could improve my chances:**\n1. Ask the TAFE about the teacher aide course.\n2. Do work experience at my old school.",
+      "why": [
+        "It names real jobs, not just the industry.",
+        "It uses two named, credible sources and checks local information.",
+        "The plan is specific: real steps the writer could take this term."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Sources",
+        "start": "One source, or not named.",
+        "good": "Two reliable, named sources.",
+        "great": "Sources compared and dated."
+      },
+      {
+        "skill": "The trend",
+        "start": "Says if it’s growing, no reason.",
+        "good": "Growth explained with a reason.",
+        "great": "Includes local information and numbers."
+      },
+      {
+        "skill": "Career plan",
+        "start": "A vague idea.",
+        "good": "Two clear steps.",
+        "great": "Steps justified by the data."
+      }
+    ],
+    "choices": {
+      "prompt": "Which industry will you research?",
+      "options": [
+        "Health care or aged care",
+        "Building and construction",
+        "Clean energy and electrical",
+        "Hospitality and tourism"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Reading the job market",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **three** credible places to find job information.",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O1-KK1"
+            ]
+          },
+          {
+            "q": {
+              "support": "Why is health care growing?",
+              "core": "Give two reasons an industry might grow.",
+              "extend": "Explain two drivers of industry growth, with an example of each."
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U1O1-KK2"
+            ]
+          },
+          {
+            "q": "What are the steps for reading job data?",
+            "lines": 3,
+            "vc": [
+              "WRS-U1O1-KK3"
+            ]
+          },
+          {
+            "q": "Why does location matter when you look at job trends?",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O1-KK2"
+            ],
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Read an industry snapshot",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What is this part?",
+          "Why does it matter?"
+        ],
+        "instructions": {
+          "support": "Each number marks part of the fact sheet. Use the word bank. Say what it tells you.",
+          "core": "Each number marks a feature. Say what it is, and why it matters to someone choosing a career."
+        },
+        "wordBank": {
+          "support": [
+            "who made it",
+            "the big number",
+            "the reason",
+            "real jobs",
+            "where"
+          ]
+        }
+      },
+      {
+        "type": "sort",
+        "title": "Trust it or check it?",
+        "pagebreak": true,
+        "choices": [
+          "Credible",
+          "Check it"
+        ],
+        "reasonLabel": "Why?",
+        "instructions": "Is each source credible, or should you check it against another source first? Give a reason.",
+        "vc": [
+          "WRS-U1O1-KK1",
+          "WRS-U1O1-KS2"
+        ],
+        "cards": [
+          {
+            "from": "Website",
+            "text": "Jobs and Skills Australia’s skills shortage list.",
+            "answer": "Credible",
+            "flags": "Government agency that studies jobs."
+          },
+          {
+            "from": "Social media",
+            "text": "“Become a millionaire crypto trader in 6 weeks! Sign up now.”",
+            "answer": "Check it",
+            "flags": "Selling something; no evidence."
+          },
+          {
+            "from": "School",
+            "text": "Your careers adviser’s list of local apprenticeships.",
+            "answer": "Credible",
+            "flags": "A careers specialist."
+          },
+          {
+            "from": "Ad",
+            "text": "A course provider says “100% of our students get jobs!”",
+            "answer": "Check it",
+            "flags": "Wants your money; check with another source."
+          },
+          {
+            "from": "Website",
+            "text": "The Your Career website’s page on electricians.",
+            "answer": "Credible",
+            "flags": "Government careers site."
+          },
+          {
+            "from": "Forum",
+            "text": "A post saying “nobody needs nurses any more”.",
+            "answer": "Check it",
+            "flags": "Opinion; data says otherwise.",
+            "levels": [
+              "core",
+              "extend"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: ten years of jobs, projected",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Which industry was projected to grow the most? By how much?",
+            "lines": 2,
+            "vc": [
+              "WRS-U1O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "Why is it growing?",
+              "core": "Why is it growing, and which other two industries were growing fast?"
+            },
+            "lines": 2,
+            "vc": [
+              "WRS-U1O1-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "Is Jobs and Skills Australia a good source? Why?",
+              "core": "Why is Jobs and Skills Australia a credible source? Why should you still check the date?",
+              "extend": "Evaluate this source: why is it credible, and what are the limits of a projection?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U1O1-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My research",
+        "pagebreak": true,
+        "instructions": "Research your industry. Row 1 is an example.",
+        "vc": [
+          "WRS-U1O1-KK3",
+          "WRS-U1O1-KS2"
+        ],
+        "columns": [
+          "Source (who made it?)",
+          "What it says about growth",
+          "Credible? Why?"
+        ],
+        "rows": [
+          [
+            "Jobs and Skills Australia",
+            "Electricians are in shortage",
+            "Yes, government data"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my job trend report",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U1O1-KK2",
+          "WRS-U1O1-KS1",
+          "WRS-U1O1-KS3"
+        ],
+        "vcNote": "Summarising labour market information and proposing strategies to improve career prospects.",
+        "prompt": {
+          "support": "Write a report on an industry you like. Say: **jobs in it**, **is it growing**, **your two sources**, and **one thing you could do** to get ready.",
+          "core": "Write a one-page job trend report. Include real jobs, whether the industry is growing and why, two named sources, what it’s like near you, and two steps to improve your chances.",
+          "extend": "Write a one-page job trend report. Analyse the trend using at least two credible sources, include local information, weigh up the industry’s growth, and propose and justify strategies to improve your prospects."
+        },
+        "plan": [
+          {
+            "label": "Industry and jobs:",
+            "lines": 1
+          },
+          {
+            "label": "My two sources:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "JOB TREND REPORT:",
+          "Is it growing?",
+          "Near me…",
+          "How I could improve my chances:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "real jobs",
+          "two sources",
+          "growing + why",
+          "near me",
+          "my steps"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: fast or slow?",
+        "pagebreak": true,
+        "instructions": "Compare your industry with one that is growing slowly.",
+        "items": [
+          {
+            "q": "One advantage and one disadvantage of working in a **high-growth** industry:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U1O1-KK4"
+            ]
+          },
+          {
+            "q": "One advantage and one disadvantage of working in a **low-growth** industry:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U1O1-KK4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can find good job information.",
+          "I can read job data.",
+          "I know some growth industries.",
+          "I have a plan for my career."
+        ],
+        "questions": [
+          "Something about jobs that surprised me:",
+          "One person I could talk to about my career:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students learn where to find credible employment information, how to read and summarise labour market data, and why industries grow (demographics, green industries, location). The case study is Jobs and Skills Australia’s 2024 ten-year employment projections, where health care and social assistance was projected to add about 585,000 jobs (25.9%) to May 2034. Students produce a one-page job trend report on an industry of interest, with two sources and a personal strategy. WRS Unit 1, Outcome 1.",
+    "prep": [
+      "Print workbooks.",
+      "Check the latest Jobs and Skills Australia employment projections and skills shortage list (jobsandskills.gov.au). Update the figures if a newer release is out.",
+      "Bookmark yourcareer.gov.au and your local TAFE’s course pages.",
+      "Find one local regional data source (e.g. council economic profile) to model ‘near me’ research."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Where the jobs are",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** which jobs do you think will grow? Vote, then reveal the case study number.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Sort (20 min):** trust it or check it?"
+        ]
+      },
+      {
+        "title": "Lesson 2 — Reading the data",
+        "minutes": 50,
+        "steps": [
+          "**Annotate (15 min):** industry snapshot.",
+          "**Case study (15 min):** ten-year projections.",
+          "**Research (20 min):** students choose an industry and fill the research table."
+        ]
+      },
+      {
+        "title": "Lesson 3 — The report",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (30 min).**",
+          "**Level Up (10 min):** high vs low growth.",
+          "**Check & reflect (10 min):** quick check, reflection, sign-off."
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Credible sources: government (JSA, Your Career), careers specialists, TAFEs/universities, industry, employment agencies.",
+      "Growth drivers: ageing population, population growth, climate and policy (green industries), technology.",
+      "Read titles and labels, find the biggest numbers, summarise, check a second source.",
+      "Location matters: check regional information."
+    ],
+    "differentiation": {
+      "support": [
+        "Word bank for the annotation.",
+        "Give students a pre-chosen pair of sources.",
+        "Report template with four headings."
+      ],
+      "extend": [
+        "Compare number vs percentage growth.",
+        "Evaluate the limits of projections.",
+        "High- vs low-growth comparison (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U1O1-KK1",
+        "evidence": "Names credible sources of employment information and explains why they are credible (sort, research table)."
+      },
+      {
+        "vc": "WRS-U1O1-KK2",
+        "evidence": "Describes growth areas, skills shortages and the role of location and green industries (questions, report)."
+      },
+      {
+        "vc": "WRS-U1O1-KK3",
+        "evidence": "Uses research, summarising and a second source to analyse job information (annotation, research table)."
+      },
+      {
+        "vc": "WRS-U1O1-KS1",
+        "evidence": "Identifies and explains key ideas about sources of employment information (report)."
+      },
+      {
+        "vc": "WRS-U1O1-KS2",
+        "evidence": "Compares and evaluates sources (sort, case study, research table)."
+      },
+      {
+        "vc": "WRS-U1O1-KS3",
+        "evidence": "Proposes and justifies strategies to improve career prospects (report).",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U1O1-KK4",
+        "evidence": "Weighs up high- and low-growth industries (Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Annotation:** 1 source and date (credibility); 2 key figure, number and percentage; 3 driver of growth; 4 links data to real occupations; 5 location.\n\n**Sort:** JSA list — credible; crypto ad — check; careers adviser — credible; course “100%” claim — check; Your Career — credible; forum post — check.\n\n**Case study:** health care and social assistance, about 585,000 jobs (25.9%) to May 2034; mainly population growth in older age groups; professional, scientific and technical services and education and training also growing; JSA is a government agency using modelled data, but projections are updated and depend on assumptions.",
+    "resources": [
+      {
+        "label": "Jobs and Skills Australia — Future workforce needs and growing sectors",
+        "url": "https://www.jobsandskills.gov.au/news/future-workforce-needs-and-growing-sectors-australia"
+      },
+      {
+        "label": "Jobs and Skills Australia — Employment projections",
+        "url": "https://www.jobsandskills.gov.au/data/employment-projections"
+      },
+      {
+        "label": "Your Career (Australian Government)",
+        "url": "https://www.yourcareer.gov.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Numbers date quickly.** JSA updates projections regularly. Check for a newer release and update the case study figures for your class.",
+      "**Growth isn’t the only factor.** Steer students away from choosing an industry only because it’s growing; interests and strengths matter (see Map Your Pathway).",
+      "**Regional students:** use local data (council economic profiles, local TAFE) so the ‘near me’ step is real.",
+      "**One task, one unit:** this course’s report is its own WRS Unit 1 task. Don’t reuse it as evidence for another VM unit."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter article and case study, a word bank and a report template.",
+      "core": "Aimed at about Years 5–6 reading: sources, growth drivers, reading data and a trend report with a plan.",
+      "extend": "Aimed at about Year 7 and up: evaluating sources, number vs percentage growth, limits of projections and justified strategies."
+    }
+  }
+}

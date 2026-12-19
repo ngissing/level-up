@@ -1,0 +1,831 @@
+{
+  "id": "vm-bring-people-together",
+  "version": 1,
+  "duration": "3–4 lessons (about 3 hours)",
+  "brief": {
+    "hook": {
+      "support": "Sometimes a town argues about something. A new skate park. A wind farm. New people moving in. People see it in different ways. A strong town listens to everyone. Then it finds a way to work together.",
+      "core": "A new skate park. A wind farm. A factory closing. New families arriving from overseas. Every town faces issues that people see in different ways. Some issues split a town apart. Others bring it closer. The difference is often how people listen, and what they do next.",
+      "extend": "Every community faces challenges. Some are about money and jobs. Others are about culture, people or the land. Groups see them differently. Those differences can pull a town apart or bring it closer. Learn to map views, spot what helps and blocks people working together, and plan a way to include everyone."
+    },
+    "why": {
+      "support": "Towns are happier and safer when people get along.",
+      "core": "When a town pulls together, people are healthier and safer. They are more likely to stay. You can help make that happen.",
+      "extend": "How well people stick together affects health, safety and jobs. Seeing all sides, and including people, are skills for work and life."
+    },
+    "canDo": {
+      "support": [
+        "I can name a problem in my community.",
+        "I can say how different people see it.",
+        "I can say what helps people work together.",
+        "I can suggest a way to bring people together."
+      ],
+      "core": [
+        "I can describe challenges facing communities.",
+        "I can explain different perspectives on an issue.",
+        "I can explain what helps and blocks people working together.",
+        "I can propose and test a strategy for inclusion."
+      ],
+      "extend": [
+        "I can outline local, national and global community challenges.",
+        "I can analyse differing perspectives and their impact on cohesion.",
+        "I can analyse barriers and enablers to working together.",
+        "I can apply and evaluate strategies for diversity, inclusion and cohesion."
+      ]
+    },
+    "showIt": "Make a bridge plan for a local issue: three perspectives, what helps and blocks, and a strategy to bring people together.",
+    "vocab": [
+      {
+        "word": "perspective",
+        "meaning": "the way a person sees something",
+        "example": "Farmers had a different perspective on the wind farm."
+      },
+      {
+        "word": "cohesion",
+        "meaning": "when people in a community stick together",
+        "example": "Sport helps build cohesion in our town."
+      },
+      {
+        "word": "inclusion",
+        "meaning": "making sure everyone can take part",
+        "example": "The ramp is about inclusion."
+      },
+      {
+        "word": "diversity",
+        "meaning": "having people of many backgrounds",
+        "example": "Our school has lots of diversity."
+      },
+      {
+        "word": "barrier",
+        "meaning": "something that stops people",
+        "example": "Language can be a barrier."
+      },
+      {
+        "word": "refugee",
+        "meaning": "someone forced to leave their country to stay safe",
+        "example": "The family came to Australia as refugees."
+      },
+      {
+        "word": "enabler",
+        "meaning": "something that helps people do something",
+        "example": "A shared event was an enabler.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "social cohesion",
+        "meaning": "how well people in a community trust and help each other",
+        "example": "Social cohesion grew after the floods.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Bring People Together in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Bring People Together",
+        "sub": "When a community pulls together.",
+        "icon": "lucide:users-round",
+        "say": "Bring people together. When a community pulls together."
+      },
+      {
+        "kind": "big",
+        "title": "Every town has issues",
+        "text": "Jobs. Housing. New arrivals. Climate. Youth spaces.",
+        "icon": "lucide:triangle-alert",
+        "say": "Every town has issues. Jobs. Housing. New people arriving. Climate. Places for young people.",
+        "vc": [
+          "PDS-U2O2-KK1"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "People see it differently",
+        "text": "Where you stand depends on where you sit.",
+        "icon": "lucide:eye",
+        "say": "People see the same issue differently. Where you stand depends on where you sit.",
+        "vc": [
+          "PDS-U2O2-KK2"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "1",
+        "pill": "Blocks",
+        "pillIcon": "lucide:x",
+        "title": "Barriers",
+        "text": "Language. Distrust. Not being asked.",
+        "icon": "lucide:construction",
+        "say": "Some things block people working together. Language. Distrust. Not being asked.",
+        "vc": [
+          "PDS-U2O2-KK4"
+        ]
+      },
+      {
+        "kind": "flag",
+        "letter": "2",
+        "pill": "Helps",
+        "pillIcon": "lucide:check",
+        "title": "Enablers",
+        "text": "Shared goals. Meeting face to face. Jobs. Sport.",
+        "icon": "lucide:handshake",
+        "say": "Other things help. Shared goals. Meeting face to face. Jobs. Sport.",
+        "vc": [
+          "PDS-U2O2-KK4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "big": "70",
+        "title": "full-time jobs linked to Karen refugees settling in Nhill, Victoria",
+        "sub": "AMES Australia and Deloitte Access Economics study, reported by SBS",
+        "say": "In Nhill, in country Victoria, a study linked seventy full-time jobs to Karen refugees settling in the town.",
+        "vc": [
+          "PDS-U2O2-KK5"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Make a bridge plan for a local issue.",
+        "icon": "lucide:waypoints",
+        "say": "Your mission. Make a bridge plan that brings people together on a local issue."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Seeing all sides",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "Every community has **issues**. These are problems that affect people. For example:\n- not enough jobs.\n- houses cost too much.\n- nowhere for young people to go.\n- new people moving to town.\n- floods or fires.\n\nPeople see issues in different ways. This is called their **perspective**. A farmer, a shop owner and a teenager might all see a new wind farm differently.\n\nWhen people argue, the town can split apart. When people listen, the town can grow closer. This is called **cohesion**.\n\n**Things that block people:**\n- not speaking the same language.\n- not trusting each other.\n- not being asked what they think.\n\n**Things that help people:**\n- having the same goal.\n- meeting face to face.\n- sharing food, sport or music.\n- giving everyone a say.\n\n**Inclusion** means everyone can take part.",
+          "core": "Every community faces **challenges**. Some are local, like a factory closing or nowhere for young people to go. Some are national, like the cost of housing. Some are global, like climate change.\n\n**Different perspectives.** People see the same issue differently. Their age, job, culture, money and experience all shape their view. Take a proposed wind farm. A farmer might see income. A neighbour might worry about the view. A young person might see local jobs. A First Nations group might ask about Country and cultural sites. None of them is simply wrong.\n\n**Impact on cohesion.** Issues can strain trust and divide a town. That affects health and wellbeing: people feel stressed and left out. But handled well, issues can bring people closer.\n\n**Barriers to working together:**\n- language and culture differences.\n- distrust or past conflict.\n- some groups not being asked.\n- cost, time or transport.\n\n**Enablers:**\n- a shared goal.\n- meeting face to face.\n- trusted local leaders.\n- shared activities, like sport, food and festivals.\n\n**Strategies for inclusion:** ask all groups for their views, use interpreters or plain language, run events that mix people, and give newcomers real roles.",
+          "extend": "Communities face **challenges** at every level. Locally, a business may close or young people may have nowhere to go. Nationally, housing may be too costly. Globally, climate change affects everyone.\n\n**Differing perspectives.** Age, job, culture, income, values and experience all shape a person’s view. A wind farm proposal might be income for a farmer, a loss of view for a neighbour and jobs for young people. A First Nations group may ask about Country and cultural heritage. To analyse perspectives, ask who is affected, how, and why they think as they do.\n\n**Impact on cohesion and wellbeing.** Social cohesion is how much people trust and help each other. Issues that divide people can raise stress. People can feel alone. Close communities tend to cope better with floods or job losses.\n\n**Barriers and enablers.** Barriers include language, distrust, unequal power, past conflict, and groups left out of decisions. Enablers include shared goals, contact between groups, trusted local leaders, inclusive processes and economic opportunity.\n\n**Strategies** to build diversity, inclusion and cohesion include genuine consultation, interpreters and plain language, mixing events, mentoring, and giving newcomers meaningful roles. Evaluate them by asking whose voices were heard, and what changed."
+        },
+        "vc": [
+          "PDS-U2O2-KK1",
+          "PDS-U2O2-KK2",
+          "PDS-U2O2-KK3",
+          "PDS-U2O2-KK4",
+          "PDS-U2O2-KK5",
+          "PDS-U2O2-KS1"
+        ],
+        "vcNote": "Community challenges, differing perspectives, impact on cohesion and wellbeing, barriers and enablers, and inclusion strategies."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "How Nhill welcomed the Karen",
+        "icon": "lucide:wheat",
+        "body": {
+          "support": "**Nhill** is a small country town in western Victoria.\n\nA local business there, **Luv-a-Duck**, needed more workers. It could not find enough.\n\nSo it worked with **AMES**, a group that helps refugees settle. **Karen** refugees from **Myanmar** moved to Nhill. They worked at Luv-a-Duck.\n\nAbout **170** Karen people came.\n\nIn 2015, a study looked at what happened. It found:\n- about **70** full-time jobs were created.\n- the town’s economy grew by about **$40 million**.\n\nThe new families helped the town grow. The town helped the families settle.",
+          "core": "**Nhill** is a small town in western Victoria. A local duck producer, **Luv-a-Duck**, needed more workers to grow.\n\nThe company worked with **AMES Australia**, a settlement and employment service. Together they brought **Karen** refugees from **Myanmar** to live and work in Nhill.\n\nIn 2015, AMES and **Deloitte Access Economics** studied the impact. SBS reported that the arrival of about **170** Karen refugees had:\n- created **70** full-time jobs, mainly at Luv-a-Duck.\n- added about **$40 million** to the town’s economy.\n\nThe study was called *Small Towns Big Returns*.\n\nWhat made it work? There was a shared goal: the business needed workers and the families needed jobs and homes. A settlement service gave support. And the town made room for newcomers.\n\nOf course, settling in a new country isn’t easy. Language, culture and distance from family are real challenges.",
+          "extend": "**Nhill** is a small town in Victoria’s west. A local duck producer, **Luv-a-Duck**, needed more workers to grow. It teamed up with **AMES Australia**, which helps refugees settle and find work. Together they brought in workers from the **Karen** community. The Karen are refugees from **Myanmar**.\n\nIn 2015, AMES and **Deloitte Access Economics** released a study called *Small Towns Big Returns*. SBS reported that about **170** Karen refugees had settled in the town. This had created **70** full-time jobs. It had added about **0 million** to the local economy. Deloitte put the boost to the region at **1.5 million**, in today’s dollars.\n\nThe case shows what helps a town pull together. There was a shared need. A group helped people settle. There were steady jobs. And the town was willing to adapt.\n\nIt also raises questions. What barriers did newcomers face, like language and culture? What did long-time locals need to understand? Whose views appear in the official story, and whose might be missing?"
+        },
+        "source": {
+          "name": "SBS News — “Refugee resettlement adds $40m to struggling Victorian town’s economy”",
+          "url": "https://www.sbs.com.au/news/article/refugee-resettlement-adds-40m-to-struggling-victorian-towns-economy/v1oikn0kj"
+        },
+        "think": {
+          "support": [
+            "Why did Luv-a-Duck need help?",
+            "How did the Karen families help the town?"
+          ],
+          "core": [
+            "What were the enablers in this story?",
+            "What barriers might the Karen families have faced?",
+            "How might a long-term resident and a new arrival see this differently?"
+          ],
+          "extend": [
+            "Why does a shared goal matter for cohesion?",
+            "Whose perspectives are missing from the economic figures?",
+            "Could this approach work in your town? What would need to be in place?"
+          ]
+        },
+        "vc": [
+          "PDS-U2O2-KK2",
+          "PDS-U2O2-KK4",
+          "PDS-U2O2-KK5",
+          "PDS-U2O2-KS2"
+        ],
+        "vcNote": "A real regional Victorian example of enablers and barriers to cohesion and inclusion."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Build a bridge",
+      "vc": [
+        "PDS-U2O2-KK2",
+        "PDS-U2O2-KK5"
+      ],
+      "steps": [
+        {
+          "title": "Listen",
+          "text": "Ask each group how they see the issue, and why.",
+          "icon": "lucide:ear"
+        },
+        {
+          "title": "Find common ground",
+          "text": "What does everyone want?",
+          "icon": "lucide:handshake"
+        },
+        {
+          "title": "Act together",
+          "text": "A shared activity or decision, with everyone involved.",
+          "icon": "lucide:users-round"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "Mapping perspectives",
+      "docTitle": "ISSUE: A NEW SKATE PARK NEXT TO THE BOWLS CLUB (EXAMPLE)",
+      "vc": [
+        "PDS-U2O2-KK2",
+        "PDS-U2O2-KS2"
+      ],
+      "vcNote": "Analysing differing perspectives on a community issue.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Young people",
+          "value": "Finally a place to hang out that isn’t the shops.",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Bowls club members",
+          "value": "Worried about noise and graffiti."
+        },
+        {
+          "n": 3,
+          "label": "Local shops",
+          "value": "More visitors could mean more customers."
+        },
+        {
+          "n": 4,
+          "label": "Council",
+          "value": "Has to balance cost, safety and everyone’s views."
+        },
+        {
+          "n": 5,
+          "label": "Common ground",
+          "value": "Everyone wants a safe, tidy, lively park."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Perspective 1",
+          "note": "Who gains?"
+        },
+        {
+          "n": 2,
+          "label": "Perspective 2",
+          "note": "Who worries? Why?"
+        },
+        {
+          "n": 3,
+          "label": "Perspective 3",
+          "note": "A different angle."
+        },
+        {
+          "n": 4,
+          "label": "Decision-maker",
+          "note": "Who decides?"
+        },
+        {
+          "n": 5,
+          "label": "Shared goal",
+          "note": "Where to start."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "What is a **perspective**?",
+        "options": [
+          "The way a person sees something",
+          "A type of camera",
+          "A fact everyone agrees on",
+          "A law"
+        ],
+        "answer": 0,
+        "explain": "People’s perspectives are shaped by their age, job, culture and experience.",
+        "vc": [
+          "PDS-U2O2-KK2"
+        ]
+      },
+      {
+        "q": "Which is a **barrier** to people working together?",
+        "options": [
+          "Not being asked what you think",
+          "A shared goal",
+          "A community BBQ",
+          "A trusted leader"
+        ],
+        "answer": 0,
+        "explain": "Being left out blocks cooperation.",
+        "vc": [
+          "PDS-U2O2-KK4"
+        ]
+      },
+      {
+        "q": "Which is an **enabler**?",
+        "options": [
+          "Meeting face to face",
+          "Distrust",
+          "A language nobody shares",
+          "Rumours online"
+        ],
+        "answer": 0,
+        "explain": "Contact between groups helps build trust.",
+        "vc": [
+          "PDS-U2O2-KK4"
+        ]
+      },
+      {
+        "q": "Why did Luv-a-Duck work with AMES?",
+        "options": [
+          "It needed more workers",
+          "It wanted to close",
+          "It was building a skate park",
+          "It was moving to Melbourne"
+        ],
+        "answer": 0,
+        "explain": "The business needed workers; Karen refugees needed jobs and homes.",
+        "vc": [
+          "PDS-U2O2-KK5"
+        ]
+      },
+      {
+        "q": "A council wants to include newcomers who speak little English. What helps?",
+        "options": [
+          "Interpreters and plain language",
+          "Long legal documents",
+          "Meetings at midnight",
+          "English-only forms"
+        ],
+        "answer": 0,
+        "explain": "Removing language barriers supports inclusion.",
+        "vc": [
+          "PDS-U2O2-KK5"
+        ]
+      },
+      {
+        "q": "Why can a divisive issue harm wellbeing?",
+        "options": [
+          "It can cause stress and make people feel left out",
+          "It always makes people happier",
+          "It has no effect",
+          "It only affects money"
+        ],
+        "answer": 0,
+        "explain": "Cohesion and wellbeing are linked.",
+        "vc": [
+          "PDS-U2O2-KK3"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Pick a problem in your town. Write how three groups see it. Say what stops them working together, and what could help. Then give one idea to bring them together.",
+      "core": "Make a bridge plan for a local issue: three different perspectives, the barriers and enablers to working together, and a strategy to bring people together, with how you’d know it worked.",
+      "extend": "Develop a bridge plan for a local, national or global issue. Analyse at least three perspectives and the issue’s impact on cohesion, identify barriers and enablers, then propose and evaluate a strategy for diversity, inclusion and cohesion."
+    },
+    "checklist": [
+      "I described a real issue",
+      "I explained three different perspectives",
+      "I named barriers and enablers",
+      "I proposed a strategy to bring people together",
+      "I said how I’d know if it worked"
+    ],
+    "levelUp": "Test your strategy: talk to someone from one of the groups. Would your idea work for them? What would they change?",
+    "vc": [
+      "PDS-U2O2-KK1",
+      "PDS-U2O2-KK2",
+      "PDS-U2O2-KK4",
+      "PDS-U2O2-KK5",
+      "PDS-U2O2-KS2",
+      "PDS-U2O2-KS3"
+    ],
+    "model": {
+      "kind": "Example bridge plan",
+      "text": "**Issue:** our town is getting a solar farm on farmland.\n\n**Perspectives:**\n1. **Farmers leasing land:** steady income in dry years.\n2. **Neighbours:** worried about the view and trucks on the road.\n3. **Young people:** hope for building jobs.\n\n**Barriers:** rumours on Facebook. Neighbours feel no one asked them.\n**Enablers:** everyone wants the town to survive. The footy club is a place where all three groups meet.\n\n**My strategy:** a Q and A night at the footy club. The company, farmers and neighbours all come. Free BBQ. People write questions on cards, so quiet people get a say.\n\n**How I’d know it worked:** fewer angry posts, and people say they understand the plan better.",
+      "why": [
+        "Three real perspectives, each with a reason.",
+        "It names what blocks people and what already brings them together.",
+        "The strategy uses an enabler (the footy club) and has a way to check it worked."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Perspectives",
+        "start": "One side only.",
+        "good": "Three perspectives with reasons.",
+        "great": "Explains why each group sees it that way."
+      },
+      {
+        "skill": "Barriers and enablers",
+        "start": "Not named.",
+        "good": "At least one of each.",
+        "great": "Linked to cohesion and wellbeing."
+      },
+      {
+        "skill": "Strategy",
+        "start": "A vague idea.",
+        "good": "A clear strategy that includes everyone.",
+        "great": "Evaluated: how you’d know it worked."
+      }
+    ],
+    "choices": {
+      "prompt": "Which issue will your bridge plan tackle?",
+      "options": [
+        "Somewhere for young people to go",
+        "New families from overseas settling in",
+        "A wind or solar farm",
+        "Jobs leaving town"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Seeing all sides",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "Name **three** issues a community might face.",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O2-KK1"
+            ]
+          },
+          {
+            "q": "Why do people see the same issue differently?",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O2-KK2"
+            ]
+          },
+          {
+            "q": {
+              "support": "Name one thing that blocks people and one thing that helps.",
+              "core": "Name two barriers and two enablers to people working together.",
+              "extend": "Explain how one barrier and one enabler affect social cohesion."
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U2O2-KK4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Mapping perspectives",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "Whose view?",
+          "Why might they think this?"
+        ],
+        "instructions": {
+          "support": "Each number is a different view. Say whose view it is, and why they think it.",
+          "core": "Each number is a perspective. Explain what shapes it."
+        },
+        "wordBank": {
+          "support": [
+            "young people",
+            "older people",
+            "business",
+            "council",
+            "shared goal"
+          ]
+        }
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: how Nhill welcomed the Karen",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What happened in Nhill, and what did the study find?",
+            "lines": 3,
+            "vc": [
+              "PDS-U2O2-KK5"
+            ]
+          },
+          {
+            "q": "What were the enablers in this story?",
+            "lines": 2,
+            "vc": [
+              "PDS-U2O2-KK4"
+            ]
+          },
+          {
+            "q": {
+              "support": "What might have been hard for the Karen families?",
+              "core": "How might a long-term resident and a new arrival see this story differently?",
+              "extend": "Whose perspectives are missing from the economic figures? Why does that matter?"
+            },
+            "lines": 3,
+            "vc": [
+              "PDS-U2O2-KS2"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My issue: perspectives",
+        "pagebreak": true,
+        "instructions": "Choose a local issue. Fill in three groups. Then find the common ground.",
+        "vc": [
+          "PDS-U2O2-KK2",
+          "PDS-U2O2-KS2"
+        ],
+        "columns": [
+          "Group",
+          "How they see it",
+          "Why"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "Common ground:",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: my bridge plan",
+        "pagebreak": true,
+        "vc": [
+          "PDS-U2O2-KK4",
+          "PDS-U2O2-KK5",
+          "PDS-U2O2-KS3"
+        ],
+        "vcNote": "Applying and evaluating strategies for diversity, inclusion and cohesion.",
+        "prompt": {
+          "support": "Write your bridge plan. Put: **the issue**, **three views**, **what blocks people**, **what helps**, and **your idea**.",
+          "core": "Write your bridge plan: the issue, three perspectives, barriers and enablers, your strategy, and how you’d know it worked.",
+          "extend": "Write your bridge plan. Analyse three perspectives and the impact on cohesion, identify barriers and enablers, then propose and evaluate an inclusion strategy."
+        },
+        "plan": [
+          {
+            "label": "The issue:",
+            "lines": 1
+          },
+          {
+            "label": "The enabler my strategy uses:",
+            "lines": 1
+          }
+        ],
+        "starters": [
+          "Issue:",
+          "Perspectives:",
+          "Barriers:",
+          "Enablers:",
+          "My strategy:",
+          "How I’d know it worked:"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "issue",
+          "three views",
+          "barriers",
+          "enablers",
+          "strategy + check"
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: test it",
+        "pagebreak": true,
+        "instructions": "Talk to someone from one of the groups in your plan.",
+        "items": [
+          {
+            "q": "Who I spoke to, and their group:",
+            "lines": 1,
+            "levelUp": true,
+            "vc": [
+              "PDS-U2O2-KS3"
+            ]
+          },
+          {
+            "q": "Would my idea work for them? What would they change?",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "PDS-U2O2-KS3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can see an issue from different sides.",
+          "I know what blocks and helps people.",
+          "I can plan a way to bring people together.",
+          "I can check if it would work."
+        ],
+        "questions": [
+          "A perspective I hadn’t thought about before:",
+          "Something I could do in my own community:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students outline challenges facing communities, analyse differing perspectives on an issue and its impact on cohesion and wellbeing, identify barriers and enablers to working together, and propose and evaluate an inclusion strategy in a bridge plan. The case study is the resettlement of Karen refugees in Nhill, Victoria, in partnership with Luv-a-Duck and AMES Australia (Small Towns Big Returns, 2015). PDS Unit 2, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "Collect two or three current local issues from the local paper or council website.",
+      "Be ready for strong views on migration, energy or local politics; set discussion norms.",
+      "If students will talk to community members (Level Up), check your school’s permission process."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — Issues and perspectives",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** the skate park debate, four corners.",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Annotate (20 min):** mapping perspectives."
+        ]
+      },
+      {
+        "title": "Lesson 2 — What helps",
+        "minutes": 50,
+        "steps": [
+          "**Case study (25 min):** Nhill and the Karen community.",
+          "**Choose an issue (25 min):** perspectives table."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Bridge plan",
+        "minutes": 50,
+        "steps": [
+          "**Final mission (40 min).**",
+          "**Peer check (10 min):** is every group included?"
+        ]
+      },
+      {
+        "title": "Lesson 4 — Test and reflect",
+        "minutes": 30,
+        "steps": [
+          "**Level Up:** test it with someone from a group.",
+          "**Reflect + sign-off.**"
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Challenges exist at local, national and global levels.",
+      "Perspectives are shaped by age, job, culture, income, values and experience.",
+      "Divisive issues can harm wellbeing; cohesion helps communities cope.",
+      "Barriers: language, distrust, exclusion, cost. Enablers: shared goals, contact, trusted leaders, opportunity.",
+      "Strategies: genuine consultation, interpreters, mixing events, meaningful roles; evaluate whose voices were heard."
+    ],
+    "differentiation": {
+      "support": [
+        "Teacher-chosen issue.",
+        "Perspective cards for each group.",
+        "Sentence starters."
+      ],
+      "extend": [
+        "National or global issue.",
+        "Analyse missing voices.",
+        "Test the strategy with a community member (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "PDS-U2O2-KK1",
+        "evidence": "Describes challenges affecting communities (questions, plan)."
+      },
+      {
+        "vc": "PDS-U2O2-KK2",
+        "evidence": "Explains differing perspectives on an issue (annotation, perspectives table)."
+      },
+      {
+        "vc": "PDS-U2O2-KK3",
+        "evidence": "Explains impact of issues on cohesion and wellbeing (questions, plan)."
+      },
+      {
+        "vc": "PDS-U2O2-KK4",
+        "evidence": "Identifies barriers and enablers (case study, plan)."
+      },
+      {
+        "vc": "PDS-U2O2-KK5",
+        "evidence": "Proposes strategies for diversity, inclusion and cohesion (plan)."
+      },
+      {
+        "vc": "PDS-U2O2-KS2",
+        "evidence": "Analyses perspectives and impact on cohesion (case study, table)."
+      },
+      {
+        "vc": "PDS-U2O2-KS3",
+        "evidence": "Applies and evaluates an inclusion strategy (plan, Level Up)."
+      },
+      {
+        "vc": "PDS-U2O2-KS4",
+        "evidence": "Works independently or collaboratively to address an issue (bridge plan process).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Annotation:** 1 young people want a space; 2 bowls club worried about noise/graffiti; 3 shops see customers; 4 council balances cost, safety and views; 5 shared goal of a safe, tidy, lively park.\n\n**Case study:** Luv-a-Duck needed workers; partnered with AMES to settle Karen refugees from Myanmar; about 170 people; 2015 AMES/Deloitte study (Small Towns Big Returns) reported 70 full-time jobs and about $40m added to the economy ($41.5m NPV GRP modelled by Deloitte); enablers: shared need, settlement support, jobs, welcoming town; barriers: language, culture, distance from family.",
+    "resources": [
+      {
+        "label": "SBS — Refugee resettlement adds $40m to Victorian town’s economy",
+        "url": "https://www.sbs.com.au/news/article/refugee-resettlement-adds-40m-to-struggling-victorian-towns-economy/v1oikn0kj"
+      },
+      {
+        "label": "AMES Australia — media release on the Nhill study",
+        "url": "https://amesnews.com.au/media-releases/media-release-refugee-resettlement-gives-regional-community-40m-boost-study/"
+      }
+    ],
+    "realityCheck": [
+      "**Migration is personal.** Some students may be from refugee or migrant families. Let them choose whether to share, and never put them on the spot as ‘the example’.",
+      "**Avoid one-sided stories.** The Nhill case is positive; ask students what challenges and missing voices there might be.",
+      "**Local politics:** keep the focus on perspectives and strategies, not on who is right.",
+      "**Link to projects:** a bridge plan could become a community project idea, but the project is assessed separately."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, perspective cards and a teacher-chosen issue.",
+      "core": "Aimed at about Years 5–6 reading: perspectives, barriers and enablers, and a bridge plan.",
+      "extend": "Aimed at about Year 7 and up: social cohesion, missing voices and an evaluated strategy."
+    }
+  }
+}

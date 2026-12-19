@@ -1,0 +1,868 @@
+{
+  "id": "vm-panel-ready",
+  "version": 1,
+  "duration": "4 lessons (about 3.5 hours)",
+  "brief": {
+    "hook": {
+      "support": "Three people sit across the table. They are the panel. They want to know about you. You have five minutes. You have your portfolio. What do you say? Let’s practise, so you’re ready.",
+      "core": "Three people across a table, or three faces on a video call. They’ve read your application. Now they want to hear from you. You have five minutes and your portfolio. What do you show them first? What do you say when they ask a tricky question? Panel interviews are common for apprenticeships, courses and awards. Practice makes them a lot less scary.",
+      "extend": "Panels pick apprentices, students and award winners. More judges means less bias. They test you against set criteria. To do well, know the criteria and choose evidence that proves them. Present clearly. Then learn from the feedback. Your portfolio is your best support."
+    },
+    "why": {
+      "support": "Practising helps you feel calm and do well in a real interview.",
+      "core": "Being able to talk about your skills with confidence, and back them up with evidence, helps you get the job or the place.",
+      "extend": "Presenting to a panel, and judging your own performance, will help in every future interview and pitch."
+    },
+    "canDo": {
+      "support": [
+        "I can talk about my skills.",
+        "I can show my best work.",
+        "I can answer a panel’s questions.",
+        "I can say what I did well and what to work on."
+      ],
+      "core": [
+        "I can explain my employability and personal skills.",
+        "I can present my portfolio to a panel.",
+        "I can answer panel questions with evidence.",
+        "I can evaluate my presentation using feedback."
+      ],
+      "extend": [
+        "I can communicate my skills to a target industry panel.",
+        "I can use my portfolio to support my presentation.",
+        "I can evaluate my portfolio and presentation against criteria.",
+        "I can propose strategies to improve my future prospects."
+      ]
+    },
+    "showIt": "Present yourself and your portfolio to a panel, answer two questions, then evaluate how you went.",
+    "vocab": [
+      {
+        "word": "panel",
+        "meaning": "a small group of people who interview or judge together",
+        "example": "The panel had three people."
+      },
+      {
+        "word": "selection criteria",
+        "meaning": "what the panel is looking for",
+        "example": "Teamwork was one of the selection criteria."
+      },
+      {
+        "word": "employability skills",
+        "meaning": "skills every job needs, like communication and teamwork",
+        "example": "I gave an example of my employability skills."
+      },
+      {
+        "word": "eye contact",
+        "meaning": "looking at the person you’re talking to",
+        "example": "Good eye contact shows confidence."
+      },
+      {
+        "word": "feedback",
+        "meaning": "advice on what went well and what to improve",
+        "example": "The panel gave me feedback."
+      },
+      {
+        "word": "self-assessment",
+        "meaning": "judging your own work",
+        "example": "In my self-assessment, I said I talked too fast."
+      },
+      {
+        "word": "evaluate",
+        "meaning": "judge how well something worked",
+        "example": "I evaluated my presentation against the criteria.",
+        "levels": [
+          "core",
+          "extend"
+        ]
+      },
+      {
+        "word": "body language",
+        "meaning": "what your posture and face say without words",
+        "example": "Open body language looks confident.",
+        "levels": [
+          "extend"
+        ]
+      }
+    ]
+  },
+  "explainer": {
+    "title": "Panel Ready in 2 minutes",
+    "videoUrl": null,
+    "scenes": [
+      {
+        "kind": "title",
+        "title": "Panel Ready",
+        "sub": "Show your skills to a panel.",
+        "icon": "lucide:mic-vocal",
+        "say": "Panel ready. Show your skills to a panel."
+      },
+      {
+        "kind": "big",
+        "title": "Know the criteria",
+        "text": "What are they looking for? That’s what you prove.",
+        "icon": "lucide:list-checks",
+        "say": "First, know the criteria. What is the panel looking for? That’s exactly what you need to prove.",
+        "vc": [
+          "WRS-U4O2-KK6"
+        ]
+      },
+      {
+        "kind": "steps",
+        "title": "A 5-minute plan",
+        "steps": [
+          "Hello: who you are, what you want",
+          "Three skills, each with proof from your portfolio",
+          "Why this job or course",
+          "Thank you"
+        ],
+        "say": "Here’s a five-minute plan. Say hello, who you are and what you want. Show three skills, each with proof from your portfolio. Say why you want this job or course. Then thank them.",
+        "vc": [
+          "WRS-U4O2-KK3",
+          "WRS-U4O2-KK4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Show it",
+        "text": "Hold up the photo. Point to the certificate. Play the 20-second clip.",
+        "icon": "lucide:image",
+        "say": "Use your portfolio. Hold up the photo. Point to the certificate. Play a short clip.",
+        "vc": [
+          "WRS-U4O2-KS5"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "How you say it",
+        "text": "Eye contact. Steady pace. Open body language.",
+        "icon": "lucide:smile",
+        "say": "How you say it matters. Make eye contact with each person. Speak at a steady pace. Sit up, with open body language.",
+        "vc": [
+          "WRS-U4O2-KS4"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Real panels",
+        "text": "Victorian Training Awards finalists are interviewed by a judging panel.",
+        "icon": "lucide:award",
+        "say": "Real panels are everywhere. Finalists for the Victorian Training Awards are interviewed by a judging panel.",
+        "vc": [
+          "WRS-U4O2-KK3"
+        ]
+      },
+      {
+        "kind": "big",
+        "title": "Then reflect",
+        "text": "What went well? What will you change?",
+        "icon": "lucide:rotate-cw",
+        "say": "Afterwards, reflect. What went well? What will you change next time?",
+        "vc": [
+          "WRS-U4O2-KS6"
+        ]
+      },
+      {
+        "kind": "end",
+        "title": "Your mission",
+        "text": "Present to a panel. Then evaluate.",
+        "icon": "lucide:presentation",
+        "say": "Your mission. Present to a panel. Then evaluate how you went."
+      }
+    ]
+  },
+  "read": {
+    "articles": [
+      {
+        "title": "Facing the panel",
+        "minutes": {
+          "support": 3,
+          "core": 5,
+          "extend": 6
+        },
+        "body": {
+          "support": "A **panel** is a small group who interview you together. Panels pick people for jobs, apprenticeships, courses and awards.\n\n**Before:**\n- Find out what they are looking for. These are the **selection criteria**.\n- Pick three skills to talk about.\n- Find proof of each skill in your portfolio.\n- Practise out loud.\n\n**During:**\n- Say hello and your name.\n- Look at each person.\n- Talk slowly and clearly.\n- Show your proof: a photo, a certificate, a short video.\n- If you don’t understand a question, ask them to say it again.\n\n**After:**\n- Think about how it went. What went well? What would you change?\n- Ask for **feedback** if you can.\n- Use it to get better next time.",
+          "core": "A **panel interview** is when two or more people interview you together. Panels are used for jobs, apprenticeships, TAFE and uni courses, scholarships and awards. More than one person means a fairer decision.\n\n**Prepare**\n- Find the **selection criteria**: what they’re looking for.\n- Choose three or four skills that match. Include **employability skills**, like teamwork and communication, and **personal skills**, like reliability.\n- Pick one piece of evidence from your portfolio for each.\n- Plan a short talk: who you are, your skills with proof, why you want this.\n- Practise out loud, and time it.\n\n**Present**\n- Greet everyone. Make eye contact with each panel member.\n- Speak at a steady pace. Pause to breathe.\n- **Show, don’t just tell**: hold up the photo, point to the certificate.\n- Answer questions with an example. If you need time, it’s fine to say, “Good question. Let me think.”\n\n**Evaluate**\nAfterwards, judge how you went. Use three sources: your own **self-assessment**, **feedback** from the panel or others, and the **criteria** themselves. Then decide what to improve.",
+          "extend": "**Panels** are used to select apprentices, students, scholarship holders and award winners. When several people score against the same **selection criteria**, the decision is fairer.\n\n**Preparation.** Study the criteria. Match each one to your best evidence. Balance **employability skills** (communication, teamwork, problem solving) with **personal skills** (initiative, resilience) and technical skills. Plan a short talk with a clear shape. Guess the likely questions.\n\n**Presenting a portfolio.** Choose the format that suits the setting. Bring a physical portfolio for a face-to-face panel. Share your screen for a video panel. Use evidence selectively: three strong artefacts beat ten weak ones. Link each artefact to a criterion out loud.\n\n**Delivery.** Make eye contact across the panel. Keep your pace steady and your body language open. Answer behavioural questions with a structured example, and close with why you want the role.\n\n**Evaluation.** Combine self-assessment, feedback from different sources (the panel, peers, a teacher or mentor) and comparison against the criteria. Ask: Which criteria did I prove clearly? Where was my evidence weak? What will I change in my portfolio and my delivery? Developing a portfolio is ongoing. Each panel improves the next."
+        },
+        "vc": [
+          "WRS-U4O2-KK1",
+          "WRS-U4O2-KK3",
+          "WRS-U4O2-KK4",
+          "WRS-U4O2-KK6",
+          "WRS-U4O2-KS1"
+        ],
+        "vcNote": "Employability and personal skills, presenting a portfolio to a panel, communicating skills, and evaluating a presentation."
+      }
+    ],
+    "caseStudies": [
+      {
+        "title": "How the awards panel works",
+        "icon": "lucide:award",
+        "body": {
+          "support": "The **Victorian Training Awards** are big awards. They are for apprentices and students in Victoria.\n\nHere is how the judges choose.\n1. A **panel** of judges reads about each person. They give each one a score.\n2. The best ones go to the next round.\n3. Each one has a talk with the panel. In 2025, these talks were online.\n4. The panel asks about the things the award is looking for.\n5. Then the panel picks the winner.\n\nA panel is often **four people**.\n\nIn 2025, a young welder called Amber Leyshan won **Apprentice of the Year**. She had a panel talk like this.",
+          "core": "The **Victorian Training Awards** are for top apprentices, trainees, students and teachers. A guide explains how the judges work.\n\n- **Judging panels** give every nomination a score.\n- They choose who goes on to the **interview stage**. These people are the **finalists**.\n- In 2025, the interviews were **online**.\n- The panel’s questions are based on the **selection criteria**.\n- After the interviews, the panel picks a winner for each award.\n\nA panel usually has **four people**, with a mix of genders and backgrounds. Only the head of the panel can give finalists feedback.\n\nWhat does this tell you? The panel has already read about you. In the interview, they want to hear you explain your skills and prove them. And their questions come from the criteria. So if you know the criteria, you can guess the questions.",
+          "extend": "The **Victorian Training Awards** honour top apprentices, trainees, students, teachers and training groups. The nomination guide explains how judging works.\n\n**Judging panels** score every nomination. They decide who goes on to the **interview stage** as **finalists**. In 2025, these interviews were held **online**. The **selection criteria** are the basis for the questions. After the interviews, the panel picks each winner.\n\nPanels usually have **four members**. Care is taken to balance genders and backgrounds. Only the **panel chair** can give finalists feedback.\n\nMany job and course panels work the same way. First there is a written stage. Then there is an interview against public criteria. Then a decision is made. Two lessons follow. First, the criteria are public, so you can prepare evidence for each one. Second, feedback is limited, and you have to ask for it. That’s why judging yourself, and getting feedback from others, matter too."
+        },
+        "source": {
+          "name": "Victorian Government — 2025 Victorian Training Awards nomination guide: judging process",
+          "url": "https://www.vic.gov.au/2025-victorian-training-awards-nomination-guide/judging-process"
+        },
+        "think": {
+          "support": [
+            "How many people are usually on the panel?",
+            "Where do the panel’s questions come from?"
+          ],
+          "core": [
+            "Why might a panel be fairer than one interviewer?",
+            "How can knowing the criteria help you prepare?",
+            "What would you need to do differently in an online interview?"
+          ],
+          "extend": [
+            "Why are panels balanced by gender and background?",
+            "If feedback is limited, how else can you evaluate your performance?",
+            "How could you use a portfolio in a virtual interview?"
+          ]
+        },
+        "vc": [
+          "WRS-U4O2-KK3",
+          "WRS-U4O2-KK6"
+        ],
+        "vcNote": "A real Victorian panel process, used to plan presentation and evaluation strategies."
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "type": "flow",
+      "title": "Criterion → evidence → say it",
+      "vc": [
+        "WRS-U4O2-KK4",
+        "WRS-U4O2-KS5"
+      ],
+      "steps": [
+        {
+          "title": "Criterion",
+          "text": "What they want, e.g. “works safely”.",
+          "icon": "lucide:list-checks"
+        },
+        {
+          "title": "Evidence",
+          "text": "The artefact that proves it, e.g. my white card.",
+          "icon": "lucide:file-check"
+        },
+        {
+          "title": "Say it",
+          "text": "“Safety matters to me. Here’s my white card, and…”",
+          "icon": "lucide:message-circle"
+        }
+      ]
+    },
+    {
+      "type": "document",
+      "title": "A panel feedback sheet",
+      "docTitle": "PANEL FEEDBACK: APPRENTICESHIP INTERVIEW (EXAMPLE)",
+      "vc": [
+        "WRS-U4O2-KK6",
+        "WRS-U4O2-KS6"
+      ],
+      "vcNote": "Evaluating a presentation using feedback and criteria.",
+      "sections": [
+        {
+          "n": 1,
+          "label": "Criterion 1: Communication",
+          "value": "Clear and friendly. Spoke a bit fast.",
+          "strong": true
+        },
+        {
+          "n": 2,
+          "label": "Criterion 2: Practical skills",
+          "value": "Great photos of the deck. Link them to the job."
+        },
+        {
+          "n": 3,
+          "label": "Criterion 3: Safety",
+          "value": "Mentioned white card. Give an example of working safely."
+        },
+        {
+          "n": 4,
+          "label": "Delivery",
+          "value": "Good eye contact with two of us, less with the third."
+        },
+        {
+          "n": 5,
+          "label": "Overall",
+          "value": "Strong. Practise slowing down and use more examples."
+        }
+      ],
+      "note": "Example only.",
+      "callouts": [
+        {
+          "n": 1,
+          "label": "Strength + fix",
+          "note": "Specific."
+        },
+        {
+          "n": 2,
+          "label": "Evidence",
+          "note": "Portfolio used."
+        },
+        {
+          "n": 3,
+          "label": "Gap",
+          "note": "Needs an example."
+        },
+        {
+          "n": 4,
+          "label": "Delivery",
+          "note": "Body language."
+        },
+        {
+          "n": 5,
+          "label": "Next steps",
+          "note": "What to improve."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "questions": [
+      {
+        "q": "Why do organisations use a **panel**?",
+        "options": [
+          "Several people make a fairer decision",
+          "To scare you",
+          "Because one person is lazy",
+          "To save chairs"
+        ],
+        "answer": 0,
+        "explain": "Several assessors with shared criteria are fairer.",
+        "vc": [
+          "WRS-U4O2-KK3"
+        ]
+      },
+      {
+        "q": "Where do panel questions usually come from?",
+        "options": [
+          "The selection criteria",
+          "Random guesses",
+          "Your social media",
+          "The weather"
+        ],
+        "answer": 0,
+        "explain": "Know the criteria and you can predict the questions.",
+        "vc": [
+          "WRS-U4O2-KK6"
+        ]
+      },
+      {
+        "q": "Which is the best way to use your portfolio in a panel?",
+        "options": [
+          "Show one artefact for each skill you talk about",
+          "Hand over all 40 pages at once",
+          "Leave it in your bag",
+          "Read every page aloud"
+        ],
+        "answer": 0,
+        "explain": "Link each artefact to a skill or criterion.",
+        "vc": [
+          "WRS-U4O2-KS5"
+        ]
+      },
+      {
+        "q": "Which is an **employability skill**?",
+        "options": [
+          "Communication",
+          "Welding",
+          "Your favourite colour",
+          "Your address"
+        ],
+        "answer": 0,
+        "explain": "Employability skills apply in any job.",
+        "vc": [
+          "WRS-U4O2-KK1"
+        ]
+      },
+      {
+        "q": "You don’t understand a question. What should you do?",
+        "options": [
+          "Ask them to repeat or explain it",
+          "Make something up",
+          "Leave",
+          "Stay silent"
+        ],
+        "answer": 0,
+        "explain": "It’s fine to ask; it shows good communication.",
+        "vc": [
+          "WRS-U4O2-KS4"
+        ]
+      },
+      {
+        "q": "Which three sources help you **evaluate** your presentation?",
+        "options": [
+          "Self-assessment, feedback and the criteria",
+          "Only your mum",
+          "Only the number of slides",
+          "Nothing"
+        ],
+        "answer": 0,
+        "explain": "Combine your view, others’ views and the criteria.",
+        "vc": [
+          "WRS-U4O2-KK6"
+        ],
+        "levels": [
+          "core",
+          "extend"
+        ]
+      }
+    ]
+  },
+  "show": {
+    "task": {
+      "support": "Talk to a panel for about 3 minutes. Say who you are. Talk about 3 skills and show proof from your portfolio. Answer 2 questions. Then write what went well and what to work on.",
+      "core": "Present yourself and your portfolio to a panel for 3–5 minutes. Show three skills with evidence, answer two questions, then evaluate your presentation using your own view, panel feedback and the criteria.",
+      "extend": "Present to a target industry or course panel for 4–5 minutes, using your portfolio to prove the selection criteria. Answer panel questions, then evaluate your portfolio and presentation against the criteria and feedback, and propose strategies to improve."
+    },
+    "checklist": [
+      "I knew what the panel was looking for",
+      "I talked about three skills, each with proof",
+      "I used my portfolio during the talk",
+      "I answered two questions with examples",
+      "I evaluated how I went, using feedback"
+    ],
+    "levelUp": "Do a second, improved version for a different audience (for example, a TAFE course instead of a job). What did you change, and why?",
+    "vc": [
+      "WRS-U4O2-KK1",
+      "WRS-U4O2-KK3",
+      "WRS-U4O2-KK4",
+      "WRS-U4O2-KS4",
+      "WRS-U4O2-KS5",
+      "WRS-U4O2-KS6"
+    ],
+    "solo": "Record your presentation on video, as if for an online panel, and send it to your teacher. Ask one adult (a boss, coach or family friend) to watch it and give feedback using the criteria.",
+    "model": {
+      "kind": "Example panel talk (opening and one skill)",
+      "text": "“Good morning. Thanks for meeting with me. I’m Riley, and I’m applying for your automotive apprenticeship.\n\nI bring three things. Practical skills. Reliability. And safety.\n\nFirst, practical skills. *(holds up photo)* This is the go-kart I rebuilt with my uncle last year. I put in new brakes and a new chain. Here’s the before photo. And here it is running. *(points)* It taught me to follow a manual and check my work.\n\nSecond, reliability…”\n\n**Riley’s evaluation:** The panel said my proof was great, but I spoke too fast. I agree. I finished in 3 minutes, not 5. Next time I’ll pause after each skill.",
+      "why": [
+        "It opens politely and names the three skills up front, like a roadmap.",
+        "Each skill is proved with a real artefact, shown at the right moment.",
+        "The evaluation uses panel feedback, self-assessment and a specific fix."
+      ]
+    },
+    "rubric": [
+      {
+        "skill": "Communicating skills",
+        "start": "Skills listed, no proof.",
+        "good": "Three skills, each with evidence.",
+        "great": "Skills linked to the criteria."
+      },
+      {
+        "skill": "Presentation",
+        "start": "Hard to follow or very short.",
+        "good": "Clear, steady, eye contact.",
+        "great": "Confident, uses portfolio smoothly."
+      },
+      {
+        "skill": "Evaluation",
+        "start": "“It went OK.”",
+        "good": "Feedback and self-check, one change.",
+        "great": "Measured against criteria, clear plan."
+      }
+    ],
+    "choices": {
+      "prompt": "Who is your panel?",
+      "options": [
+        "An employer, for an apprenticeship",
+        "A TAFE or uni course",
+        "A job in retail, hospitality or care",
+        "A scholarship or award"
+      ]
+    }
+  },
+  "workbook": {
+    "pages": [
+      {
+        "type": "cover"
+      },
+      {
+        "type": "goals"
+      },
+      {
+        "type": "vocab-match",
+        "title": "Word Power",
+        "instructions": "Draw a line from each word to its meaning."
+      },
+      {
+        "type": "reading",
+        "title": "Read: Facing the panel",
+        "article": 0,
+        "pagebreak": true,
+        "instructions": "Read the article on the app (or your teacher’s copy). Then answer the questions."
+      },
+      {
+        "type": "questions",
+        "title": "Check your reading",
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "What are **selection criteria**, and why do they matter?",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O2-KK6"
+            ]
+          },
+          {
+            "q": "Name **two** employability skills and **two** personal skills you could talk about.",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O2-KK1"
+            ]
+          },
+          {
+            "q": {
+              "support": "Write three tips for talking to a panel.",
+              "core": "How should you use your portfolio during a panel interview?",
+              "extend": "How would you present your portfolio differently in person and online?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U4O2-KK3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "case-study",
+        "title": "Case study: how the awards panel works",
+        "caseStudy": 0,
+        "pagebreak": true,
+        "items": [
+          {
+            "q": "List the steps judges use to choose a winner.",
+            "lines": 3,
+            "vc": [
+              "WRS-U4O2-KK3"
+            ]
+          },
+          {
+            "q": "Where do the interview questions come from? How can that help you prepare?",
+            "lines": 2,
+            "vc": [
+              "WRS-U4O2-KK6"
+            ]
+          },
+          {
+            "q": {
+              "support": "What would you do to get ready for an online panel?",
+              "core": "Feedback is limited. How else could you find out how you went?",
+              "extend": "Evaluate the panel process. Why is it designed this way, and what does it mean for how you prepare?"
+            },
+            "lines": 3,
+            "vc": [
+              "WRS-U4O2-KK6"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "title": "My criteria and evidence",
+        "pagebreak": true,
+        "instructions": "Write what your panel is looking for. Match each criterion to an artefact from your portfolio. Row 1 is an example.",
+        "vc": [
+          "WRS-U4O2-KK4"
+        ],
+        "columns": [
+          "Criterion",
+          "My artefact",
+          "What I’ll say"
+        ],
+        "rows": [
+          [
+            "Works safely",
+            "White card",
+            "“Safety matters. Here’s my white card…”"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "write",
+        "title": "Final mission: plan my talk",
+        "pagebreak": true,
+        "vc": [
+          "WRS-U4O2-KK3",
+          "WRS-U4O2-KS4",
+          "WRS-U4O2-KS5"
+        ],
+        "vcNote": "Planning a presentation that communicates skills to a panel, supported by a portfolio.",
+        "prompt": {
+          "support": "Plan your talk. Write: **hello and who I am**, **skill 1 + proof**, **skill 2 + proof**, **skill 3 + proof**, **thank you**.",
+          "core": "Plan your 3–5 minute talk: greeting, the three skills you’ll prove and the artefact for each, why you want this, and your close. Then predict two questions and plan your answers.",
+          "extend": "Plan your 4–5 minute presentation mapped to the criteria. Note when you’ll show each artefact, predict three questions, and plan structured answers."
+        },
+        "plan": [
+          {
+            "label": "My panel (who and what for):",
+            "lines": 1
+          },
+          {
+            "label": "Two questions they might ask:",
+            "lines": 2
+          }
+        ],
+        "starters": [
+          "Good morning. I’m…",
+          "First, …",
+          "Second, …",
+          "Third, …",
+          "Thank you for…"
+        ],
+        "lines": {
+          "support": 10,
+          "core": 10,
+          "extend": 10
+        },
+        "check": [
+          "greeting",
+          "three skills",
+          "an artefact for each",
+          "why this",
+          "thank you"
+        ]
+      },
+      {
+        "type": "doc-annotate",
+        "title": "Reading panel feedback",
+        "diagram": 1,
+        "pagebreak": true,
+        "columns": [
+          "What does it say?",
+          "What would you do about it?"
+        ],
+        "instructions": {
+          "support": "For each number, write what the feedback means, and one thing to do.",
+          "core": "For each number, explain the feedback and turn it into an action."
+        }
+      },
+      {
+        "type": "questions",
+        "title": "After the panel: my evaluation",
+        "pagebreak": true,
+        "instructions": "Fill this in straight after your presentation.",
+        "vc": [
+          "WRS-U4O2-KK6",
+          "WRS-U4O2-KS6"
+        ],
+        "items": [
+          {
+            "q": "My self-assessment: what went well, and what didn’t?",
+            "lines": 3
+          },
+          {
+            "q": "Feedback from the panel (or another person):",
+            "lines": 3
+          },
+          {
+            "q": "Which criteria did I prove clearly? Which were weak?",
+            "lines": 2
+          },
+          {
+            "q": "What I’ll change in my portfolio and my delivery:",
+            "lines": 3
+          }
+        ]
+      },
+      {
+        "type": "questions",
+        "title": "Level Up challenge: version two",
+        "pagebreak": true,
+        "instructions": "Present again, to a different audience.",
+        "items": [
+          {
+            "q": "My new audience, and what I changed:",
+            "lines": 3,
+            "levelUp": true,
+            "vc": [
+              "WRS-U4O2-KS3"
+            ]
+          },
+          {
+            "q": "Why those changes help my future prospects:",
+            "lines": 2,
+            "levelUp": true,
+            "vc": [
+              "WRS-U4O2-KS3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "reflect",
+        "title": "How did you go?",
+        "pagebreak": true,
+        "rate": [
+          "I can talk about my skills.",
+          "I used my portfolio well.",
+          "I answered questions with examples.",
+          "I can evaluate how I went."
+        ],
+        "questions": [
+          "The moment I felt most confident:",
+          "What I’ll practise before a real interview:"
+        ]
+      },
+      {
+        "type": "signoff"
+      }
+    ]
+  },
+  "teacher": {
+    "overview": "Students present themselves and their portfolio to a panel, communicating employability and personal skills with evidence, answering questions, and evaluating their portfolio and presentation using self-assessment, feedback and criteria. The case study is the Victorian Training Awards judging process (panel scoring, finalist interviews against selection criteria). Builds on Build Your Portfolio. WRS Unit 4, Outcome 2.",
+    "prep": [
+      "Print workbooks.",
+      "Recruit panels of two or three: staff, local employers, careers adviser, older students. Brief them on the criteria and a feedback sheet.",
+      "Write simple selection criteria for each student’s chosen audience (or use real ones from job ads or course pages).",
+      "Book a quiet room, or set up video calls to mirror online panels."
+    ],
+    "lessons": [
+      {
+        "title": "Lesson 1 — How panels work",
+        "minutes": 50,
+        "steps": [
+          "**Hook (10 min):** three faces, five minutes. What do you say?",
+          "**Watch (5 min):** explainer.",
+          "**Read (15 min):** article + questions.",
+          "**Case study (20 min):** the awards panel."
+        ]
+      },
+      {
+        "title": "Lesson 2 — Plan",
+        "minutes": 50,
+        "steps": [
+          "**Criteria table (20 min).**",
+          "**Plan talk (30 min):** final mission plan and predicted questions."
+        ]
+      },
+      {
+        "title": "Lesson 3 — Practise",
+        "minutes": 50,
+        "steps": [
+          "**Pair practice (30 min):** timed, with peer feedback.",
+          "**Annotate (10 min):** panel feedback sheet.",
+          "**Polish (10 min).**"
+        ]
+      },
+      {
+        "title": "Lesson 4 — Panels",
+        "minutes": 50,
+        "steps": [
+          "**Panel presentations.**",
+          "**Evaluation page straight after.**",
+          "**Reflect + sign-off.**"
+        ]
+      }
+    ],
+    "keyPoints": [
+      "Panels score against shared criteria for fairer decisions.",
+      "Map each criterion to an artefact and a sentence.",
+      "Balance employability, personal and technical skills.",
+      "Delivery: eye contact across the panel, steady pace, open body language, structured answers.",
+      "Evaluate with self-assessment, feedback from different sources and the criteria."
+    ],
+    "differentiation": {
+      "support": [
+        "3-minute talk with three skills.",
+        "Cue cards.",
+        "A familiar staff panel."
+      ],
+      "extend": [
+        "Real criteria from a job ad or course.",
+        "Virtual panel with screen-shared portfolio.",
+        "Version two for a new audience (Level Up)."
+      ]
+    },
+    "lookFors": [
+      {
+        "vc": "WRS-U4O2-KK1",
+        "evidence": "Explains employability and personal skills (questions, talk)."
+      },
+      {
+        "vc": "WRS-U4O2-KK3",
+        "evidence": "Uses an appropriate method to present a portfolio to a panel (presentation)."
+      },
+      {
+        "vc": "WRS-U4O2-KK4",
+        "evidence": "Communicates personal skills with portfolio evidence (criteria table, presentation)."
+      },
+      {
+        "vc": "WRS-U4O2-KK6",
+        "evidence": "Evaluates using self-assessment, feedback and criteria (evaluation page)."
+      },
+      {
+        "vc": "WRS-U4O2-KS1",
+        "evidence": "Explains key ideas about employability and personal skills (questions)."
+      },
+      {
+        "vc": "WRS-U4O2-KS4",
+        "evidence": "Communicates skills and knowledge to a target panel (presentation)."
+      },
+      {
+        "vc": "WRS-U4O2-KS5",
+        "evidence": "Uses the portfolio to support the presentation (presentation)."
+      },
+      {
+        "vc": "WRS-U4O2-KS6",
+        "evidence": "Evaluates the portfolio and presentation (evaluation page)."
+      },
+      {
+        "vc": "WRS-U4O2-KK5",
+        "evidence": "Explains how developing the portfolio strengthens the application.",
+        "levels": [
+          "extend"
+        ]
+      },
+      {
+        "vc": "WRS-U4O2-KS3",
+        "evidence": "Proposes strategies to improve career prospects through portfolios (Level Up).",
+        "levels": [
+          "extend"
+        ]
+      }
+    ],
+    "answers": "**Case study:** panels score all nominations; top nominees become finalists and are interviewed (virtually in 2025); questions are based on the selection criteria; the panel then decides the winner; panels usually have four members balanced by gender and background; only the panel chair gives feedback. Implication: prepare evidence for each published criterion; seek feedback from other sources too.\n\n**Annotation:** 1 strength plus pace fix; 2 good evidence, link to the job; 3 claim needs an example; 4 spread eye contact; 5 overall next steps.",
+    "resources": [
+      {
+        "label": "Victorian Government — 2025 Victorian Training Awards: judging process",
+        "url": "https://www.vic.gov.au/2025-victorian-training-awards-nomination-guide/judging-process"
+      },
+      {
+        "label": "Youth Central — job interviews",
+        "url": "https://www.youthcentral.vic.gov.au/"
+      }
+    ],
+    "realityCheck": [
+      "**Anxiety is real.** Offer a smaller panel, a recorded option, or a practice run first. The skill is communicating, not surviving stress.",
+      "**Brief your panel.** Give panellists the criteria and a feedback sheet so their feedback is specific.",
+      "**Portfolio needed.** Students who skipped Build Your Portfolio need a quick version first (five artefacts).",
+      "**One task, one unit:** this is the WRS Unit 4 panel task. Don’t also count it as a Literacy oral presentation."
+    ],
+    "levels": {
+      "support": "Aimed at about Years 3–4 reading: shorter texts, a 3-minute talk, cue cards and a familiar panel.",
+      "core": "Aimed at about Years 5–6 reading: criteria mapping, a 3–5 minute talk and a three-source evaluation.",
+      "extend": "Aimed at about Year 7 and up: real criteria, virtual panels and a second version for a new audience."
+    }
+  }
+}
