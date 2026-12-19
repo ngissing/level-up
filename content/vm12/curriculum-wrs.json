@@ -1,0 +1,669 @@
+{
+  "study": "wrs",
+  "studyName": "VCE Vocational Major Work Related Skills",
+  "source": "VCE Vocational Major Work Related Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design.",
+  "url": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-work-related-skills",
+  "document": "VCEVMWorkRelatedSkillsStudyDesign.docx",
+  "documentSha1": "8e61f24f8b38e7411e9f6a9ffbf1364e50775ab3",
+  "retrieved": "2026-12-01",
+  "verified": true,
+  "kind": "study-design",
+  "units": [
+    1,
+    2
+  ],
+  "unitInfo": [
+    {
+      "unit": 1,
+      "title": "Careers and learning for the future",
+      "description": [
+        "This unit recognises the importance of sourcing reliable information relating to future education and employment prospects to engage in effective pathway planning and decision-making. Students will investigate information relating to future employment, including entry-level pathways, emerging industries, and growth industries and trends, and evaluate the impact of pursuing employment in different industries. Students will reflect on this research in the context of their individual skills, capabilities and education and/or employment goals. They will develop and apply strategies to communicate their findings."
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Workplace skills and capabilities",
+      "description": [
+        "As the nature of work changes over time, so do the skills and capabilities needed for success. Fundamental to achieving personal goals relating to future education and employment is the ability to recognise and develop individual skills and capabilities that are valued in a chosen pathway. In this unit, students will consider the distinction between essential employability skills, specialist and technical work skills and personal capabilities, and understand the importance of training and development to support the attainment and transferability of skills. Students will collect evidence and artefacts relating to their personal skills and capabilities and promote them through resumes, cover letters and interview preparation."
+      ]
+    }
+  ],
+  "focusAreas": {
+    "WRS-U1O1": {
+      "strand": "Unit 1: Careers and learning for the future",
+      "substrand": "Outcome 1: Future careers"
+    },
+    "WRS-U1O2": {
+      "strand": "Unit 1: Careers and learning for the future",
+      "substrand": "Outcome 2: Presentation of career and education goals"
+    },
+    "WRS-U2O1": {
+      "strand": "Unit 2: Workplace skills and capabilities",
+      "substrand": "Outcome 1: Skills and capabilities for employment and further education"
+    },
+    "WRS-U2O2": {
+      "strand": "Unit 2: Workplace skills and capabilities",
+      "substrand": "Outcome 2: Transferable skills and capabilities"
+    }
+  },
+  "outcomes": [
+    {
+      "id": "WRS-U1O1",
+      "unit": 1,
+      "unitTitle": "Careers and learning for the future",
+      "outcome": 1,
+      "title": "Future careers",
+      "statement": "On completion of this unit the student should be able to identify and discuss likely employment growth areas using credible data and apply findings to develop strategies to improve future career prospects.",
+      "description": [
+        "In this area of study students will evaluate information relating to employment. They will consider the reliability and credibility of information sources and the scope of labour market information available, including skills shortages and industry growth areas, emerging industries and current and future trends. Students will apply strategies to improve planning and decision-making related to gaining employment. They will develop research skills and collate evidence and artefacts relating to their future employment prospects."
+      ]
+    },
+    {
+      "id": "WRS-U1O2",
+      "unit": 1,
+      "unitTitle": "Careers and learning for the future",
+      "outcome": 2,
+      "title": "Presentation of career and education goals",
+      "statement": "On completion of this unit the student should be able to forecast potential employment possibilities, and evaluate several education pathways that would support the acquisition of skills and knowledge required for a selected industry growth area.",
+      "description": [
+        "In this area of study students will consolidate their knowledge and understanding of future careers and their personal aspirations, skills and capabilities. Students will develop strategies for conducting research and presenting their research findings, seek feedback and refine their goals through self-reflection."
+      ]
+    },
+    {
+      "id": "WRS-U2O1",
+      "unit": 2,
+      "unitTitle": "Workplace skills and capabilities",
+      "outcome": 1,
+      "title": "Skills and capabilities for employment and further education",
+      "statement": "On completion of this unit the student should be able to identify and evaluate individual aptitudes and interests as they relate to broad industry groups, and identify evidence of personal core skills, attributes and capabilities required by an industry of choice.",
+      "description": [
+        "In this area of study students will consider the changing nature of work and the impact this has on future career pathways. They will distinguish between transferable skills that are valued across industries and specialist and technical work skills required for specific industries. They will be able to recognise how personal capabilities contribute to future success, and demonstrate their own skills and capabilities through artefacts and evidence."
+      ]
+    },
+    {
+      "id": "WRS-U2O2",
+      "unit": 2,
+      "unitTitle": "Workplace skills and capabilities",
+      "outcome": 2,
+      "title": "Transferable skills and capabilities",
+      "statement": "On completion of this unit the student should be able to demonstrate knowledge of the recruitment and interview process, and of the essential and technical skills required by broader industry groups.",
+      "description": [
+        "In this area of study students will recognise the relationship between transferable and employability skills and capabilities. They will investigate the role of ongoing education, training and development for essential and specialist skills, and how these skills can be applied across different jobs and industries. Students will apply strategies to promote their unique skills and capabilities through writing job applications and participating in mock interviews."
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "WRS-U1O1-KK1",
+      "code": "WRS U1 O1 KK1",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "sources of reliable and credible employment information, such as government websites, careers specialists, industry publications, tertiary institutions and employment agencies"
+    },
+    {
+      "id": "WRS-U1O1-KK2",
+      "code": "WRS U1 O1 KK2",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "labour market information relating to a range of occupations, including skills shortage areas, geographic location, industry growth areas, emerging industries, green industries, and local, national and global trends"
+    },
+    {
+      "id": "WRS-U1O1-KK3",
+      "code": "WRS U1 O1 KK3",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "strategies to analyse information relating to employment including research, summarising information, interpreting graphs, seeking multiple sources of information and applying logic"
+    },
+    {
+      "id": "WRS-U1O1-KK4",
+      "code": "WRS U1 O1 KK4",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "the advantages and disadvantages of pursuing employment in low-growth, medium-growth and high-growth industries"
+    },
+    {
+      "id": "WRS-U1O1-KK5",
+      "code": "WRS U1 O1 KK5",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "strategies to engage in planning and decision-making relating to employment, such as SWOT analysis, decision-making models as well as consulting with trusted people such as careers specialists, mentors, employers and colleagues"
+    },
+    {
+      "id": "WRS-U1O1-KK6",
+      "code": "WRS U1 O1 KK6",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "the interconnection between identifying personal skills and capabilities, finding and analysing information, and planning and decision-making for future employment"
+    },
+    {
+      "id": "WRS-U1O1-KS1",
+      "code": "WRS U1 O1 KS1",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "identify and explain key ideas and concepts relating to sources of information about employment"
+    },
+    {
+      "id": "WRS-U1O1-KS2",
+      "code": "WRS U1 O1 KS2",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "research, compare and evaluate concepts and strategies relating to sources of information about employment"
+    },
+    {
+      "id": "WRS-U1O1-KS3",
+      "code": "WRS U1 O1 KS3",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 1",
+      "substrand": "Future careers",
+      "focus": "WRS-U1O1",
+      "level": null,
+      "text": "propose and justify strategies to improve future career prospects through the development, promotion and application of skills"
+    },
+    {
+      "id": "WRS-U1O2-KK1",
+      "code": "WRS U1 O2 KK1",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "goal setting for future employment, career possibilities and further education and training"
+    },
+    {
+      "id": "WRS-U1O2-KK2",
+      "code": "WRS U1 O2 KK2",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "future employment and/or education opportunities based on a combination of personal aspirations, skills and capabilities"
+    },
+    {
+      "id": "WRS-U1O2-KK3",
+      "code": "WRS U1 O2 KK3",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "personal strengths and challenges relating to future employment and education opportunities"
+    },
+    {
+      "id": "WRS-U1O2-KK4",
+      "code": "WRS U1 O2 KK4",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "strategies for how to research and communicate research findings relating to: an industry growth area or an industry of personal interest; potential employment possibilities; educational pathway options necessary to develop skills and knowledge for the chosen career or industry; entry-level pathways"
+    },
+    {
+      "id": "WRS-U1O2-KK5",
+      "code": "WRS U1 O2 KK5",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "strategies to critically reflect on goals and feedback"
+    },
+    {
+      "id": "WRS-U1O2-KK6",
+      "code": "WRS U1 O2 KK6",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "strategies for communicating research findings to a target audience"
+    },
+    {
+      "id": "WRS-U1O2-KS1",
+      "code": "WRS U1 O2 KS1",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "identify, outline and explain key ideas and concepts relating to career and educational goals"
+    },
+    {
+      "id": "WRS-U1O2-KS2",
+      "code": "WRS U1 O2 KS2",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "discuss, compare, analyse, research and evaluate strategies relating to career and educational goals"
+    },
+    {
+      "id": "WRS-U1O2-KS3",
+      "code": "WRS U1 O2 KS3",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "apply knowledge and present findings of research"
+    },
+    {
+      "id": "WRS-U1O2-KS4",
+      "code": "WRS U1 O2 KS4",
+      "study": "wrs",
+      "unit": 1,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 1 · Outcome 2",
+      "substrand": "Presentation of career and education goals",
+      "focus": "WRS-U1O2",
+      "level": null,
+      "text": "seek and act on feedback from a qualified source"
+    },
+    {
+      "id": "WRS-U2O1-KK1",
+      "code": "WRS U2 O1 KK1",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "the changing nature of work"
+    },
+    {
+      "id": "WRS-U2O1-KK2",
+      "code": "WRS U2 O1 KK2",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "the difference between specific occupations and broad skill and interests"
+    },
+    {
+      "id": "WRS-U2O1-KK3",
+      "code": "WRS U2 O1 KK3",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "strategies to improve future career prospects and outcomes"
+    },
+    {
+      "id": "WRS-U2O1-KK4",
+      "code": "WRS U2 O1 KK4",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "employability skills including communication, planning and organising, teamwork, problem solving, self-management, initiative and enterprise, technology, and commitment to continuous learning"
+    },
+    {
+      "id": "WRS-U2O1-KK5",
+      "code": "WRS U2 O1 KK5",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "specialist and technical skills for specific industry groups or occupations"
+    },
+    {
+      "id": "WRS-U2O1-KK6",
+      "code": "WRS U2 O1 KK6",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "personal capabilities such as growth mindset, work ethic, self-regulation and conflict resolution"
+    },
+    {
+      "id": "WRS-U2O1-KK7",
+      "code": "WRS U2 O1 KK7",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "the distinction between employability skills, specialist work skills and personal capabilities"
+    },
+    {
+      "id": "WRS-U2O1-KS1",
+      "code": "WRS U2 O1 KS1",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "identify and explain key ideas and concepts relating to personal skills and capabilities"
+    },
+    {
+      "id": "WRS-U2O1-KS2",
+      "code": "WRS U2 O1 KS2",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "discuss, compare and evaluate concepts and strategies relating to the development of personal skills and capabilities"
+    },
+    {
+      "id": "WRS-U2O1-KS3",
+      "code": "WRS U2 O1 KS3",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "propose and justify strategies to improve and enhance future career prospects relating to a chosen industry grouping"
+    },
+    {
+      "id": "WRS-U2O1-KS4",
+      "code": "WRS U2 O1 KS4",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 1,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 1",
+      "substrand": "Skills and capabilities for employment and further education",
+      "focus": "WRS-U2O1",
+      "level": null,
+      "text": "collect evidence and artefacts of personal skills and capabilities with relation to industry groupings"
+    },
+    {
+      "id": "WRS-U2O2-KK1",
+      "code": "WRS U2 O2 KK1",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "the relationship between transferable skills and employability"
+    },
+    {
+      "id": "WRS-U2O2-KK2",
+      "code": "WRS U2 O2 KK2",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "the role of ongoing training and development in the growth of essential and technical skills, such as industry exposure, formal education and informal education"
+    },
+    {
+      "id": "WRS-U2O2-KK3",
+      "code": "WRS U2 O2 KK3",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "the relationship between ongoing training and development, and increasing the transferability of employability and specialist skills"
+    },
+    {
+      "id": "WRS-U2O2-KK4",
+      "code": "WRS U2 O2 KK4",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "the application of employability and specialist skills in a range of careers, jobs and broader industry groupings"
+    },
+    {
+      "id": "WRS-U2O2-KK5",
+      "code": "WRS U2 O2 KK5",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "an overview of recruitment and selection processes, including job design, job advertisements, job applications, shortlisting and interviews"
+    },
+    {
+      "id": "WRS-U2O2-KK6",
+      "code": "WRS U2 O2 KK6",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "job advertisements and job applications, including different ways to advertise for jobs and common processes involved in applying for a job"
+    },
+    {
+      "id": "WRS-U2O2-KK7",
+      "code": "WRS U2 O2 KK7",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "the features of a resume and strategies to effectively promote relevant skills, knowledge, qualifications and experience in a resume"
+    },
+    {
+      "id": "WRS-U2O2-KK8",
+      "code": "WRS U2 O2 KK8",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "appropriate evidence and artefacts required to support a job application"
+    },
+    {
+      "id": "WRS-U2O2-KK9",
+      "code": "WRS U2 O2 KK9",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key knowledge",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "preparing for a job interview and strategies to communicate and promote relevant skills, knowledge, qualifications and experiences in a job interview"
+    },
+    {
+      "id": "WRS-U2O2-KS1",
+      "code": "WRS U2 O2 KS1",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "identify, define and explain key ideas and concepts relating to the development of employability and technical skills"
+    },
+    {
+      "id": "WRS-U2O2-KS2",
+      "code": "WRS U2 O2 KS2",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "discuss, compare, analyse and evaluate concepts and strategies relating to the development of tangible and intangible skills"
+    },
+    {
+      "id": "WRS-U2O2-KS3",
+      "code": "WRS U2 O2 KS3",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "propose and justify strategies to improve future career prospects through the development, promotion and application of skills"
+    },
+    {
+      "id": "WRS-U2O2-KS4",
+      "code": "WRS U2 O2 KS4",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "collect evidence and artefacts relating to transferable skills"
+    },
+    {
+      "id": "WRS-U2O2-KS5",
+      "code": "WRS U2 O2 KS5",
+      "study": "wrs",
+      "unit": 2,
+      "outcome": 2,
+      "kind": "Key skill",
+      "strand": "Unit 2 · Outcome 2",
+      "substrand": "Transferable skills and capabilities",
+      "focus": "WRS-U2O2",
+      "level": null,
+      "text": "apply knowledge to simulated workplace scenarios through evidence and examples, including writing resumes, applying for mock jobs and participating in mock interviews"
+    }
+  ]
+}

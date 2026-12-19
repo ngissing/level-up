@@ -9,6 +9,13 @@ const VM_KINDS = [
   { kind: 'Key knowledge', plural: 'Key knowledge', abbr: 'KK', help: 'KK3 = 3rd key knowledge point' },
   { kind: 'Key skill', plural: 'Key skills', abbr: 'KS', help: 'KS2 = 2nd key skill' },
 ];
+// VCE VM programs carry three study designs: Literacy (the program's own) plus Work Related
+// Skills and Personal Development Skills for the same units. Ids are prefixed (VM-, WRS-, PDS-).
+const VM_STUDIES = [
+  { id: 'lit', file: 'curriculum.json', name: 'Literacy', short: 'Literacy' },
+  { id: 'wrs', file: 'curriculum-wrs.json', name: 'Work Related Skills', short: 'WRS' },
+  { id: 'pds', file: 'curriculum-pds.json', name: 'Personal Development Skills', short: 'PDS' },
+];
 const VPC_KINDS = [
   { kind: 'Learning goal', plural: 'Learning goals', abbr: 'LG', help: 'LG2 = 2nd learning goal' },
   { kind: 'Application', plural: 'Applications', abbr: 'AP', help: 'AP3 = 3rd application' },
@@ -22,12 +29,12 @@ export const PROGRAMS = {
   vm12: {
     id: 'vm12', family: 'vm', units: [1, 2], name: 'VCE VM Literacy Units 1 & 2', short: 'VM Literacy 1 & 2', tab: 'VM Units 1 & 2', curriculumShort: 'VCE VM Literacy',
     curriculumName: 'VCE Vocational Major Literacy Study Design (2023–2027) — Units 1 and 2', icon: 'lucide:hard-hat',
-    part: 'Outcome', partAbbr: 'O', kinds: VM_KINDS,
+    part: 'Outcome', partAbbr: 'O', kinds: VM_KINDS, studies: VM_STUDIES,
   },
   vm34: {
     id: 'vm34', family: 'vm', units: [3, 4], name: 'VCE VM Literacy Units 3 & 4', short: 'VM Literacy 3 & 4', tab: 'VM Units 3 & 4', curriculumShort: 'VCE VM Literacy',
     curriculumName: 'VCE Vocational Major Literacy Study Design (2023–2027) — Units 3 and 4', icon: 'lucide:hard-hat',
-    part: 'Outcome', partAbbr: 'O', kinds: VM_KINDS,
+    part: 'Outcome', partAbbr: 'O', kinds: VM_KINDS, studies: VM_STUDIES,
   },
   vpc: {
     id: 'vpc', family: 'vpc', units: [1, 2, 3, 4], name: 'VPC Literacy', short: 'VPC Literacy', tab: 'VPC Literacy', curriculumShort: 'VPC Literacy',

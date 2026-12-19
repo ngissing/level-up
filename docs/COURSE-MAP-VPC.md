@@ -97,14 +97,14 @@ _Pick something you care about, plan it, and show it off. Unlock it by speaking 
 
 ## Coverage by module
 
-| Module | Learning goals linked | Applications linked |
-|---|---|---|
-| Unit 1, Module 1: Literacy for personal use | 3/3 | 7/7 |
-| Unit 1, Module 2: Understanding and creating digital texts | 3/3 | 7/7 |
-| Unit 2, Module 1: Exploring and understanding issues and voices | 3/3 | 6/6 |
-| Unit 2, Module 2: Informed discussion | 3/3 | 8/8 |
-| Unit 3, Module 1: Literacy for civic participation | 3/3 | 5/5 |
-| Unit 3, Module 2: Literacy for pathways and further learning | 3/3 | 4/4 |
-| Unit 4, Module 1: Negotiated project | 4/4 | 8/8 |
+| Module | Learning goals linked | Applications linked | Mini courses |
+|---|---|---|---|
+| Unit 1, Module 1: Literacy for personal use | 3/3 | 7/7 | Read the Label, Show Me How, Lights, Camera, Message, What’s the Story?, Letters That Work, Find It in the Book, Make a Zine |
+| Unit 1, Module 2: Understanding and creating digital texts | 3/3 | 7/7 | Lock It Down, Website Tour, AI: Use It, Check It, Can You Trust It?, Make a How-To Reel |
+| Unit 2, Module 1: Exploring and understanding issues and voices | 3/3 | 6/6 | Fact or Opinion?, Ad Tricks, Whose Side Are They On?, Issue Panel |
+| Unit 2, Module 2: Informed discussion | 3/3 | 8/8 | Body Talk, Listen Up, Make Your Case, Run the Room |
+| Unit 3, Module 1: Literacy for civic participation | 3/3 | 5/5 | Get There, Fill the Form, Get on the Roll, Who Can Help?, Sort It Out |
+| Unit 3, Module 2: Literacy for pathways and further learning | 3/3 | 4/4 | Job Hunt, My Resume, Check the Course, Apply for Real |
+| Unit 4, Module 1: Negotiated project | 4/4 | 8/8 | Pitch Your Project, Showcase Day |
 
 Source: Victorian Pathways Certificate Literacy Curriculum Design (accredited 1 January 2023 – 31 December 2027). © VCAA. Copied word for word from the curriculum design. Retrieved 2026-11-01 from https://www.vcaa.vic.edu.au/curriculum/vpc-curriculum/vpc-curriculum-designs/vpc-literacy/vpc-literacy-curriculum-design.

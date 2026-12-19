@@ -18,6 +18,7 @@ Self-paced literacy mini courses for disengaged 14–17 year olds who read at ab
 - Curriculum: both curriculum files are **official** and imported word for word. Never edit or paraphrase them by hand.
   - F–10: `npm run import-vcaa` (from the VCAA site). Skills reference codes like `VC2E5LY09` in `vc.support` / `vc.core` / `vc.extend`.
   - VM: `npm run import-vm` (VCE VM Literacy Study Design 2023–2027) writes Units 1–2 to `vm12` and Units 3–4 to `vm34`. Ids look like `VM-U1O1-KK3`; use `vc.core` / `vc.extend` only, from the course's own units.
+  - VM also carries Work Related Skills and Personal Development Skills: `npm run import-wrs -- file.docx` / `import-pds -- file.docx` write `content/vm12|vm34/curriculum-wrs.json` and `curriculum-pds.json`. Ids look like `WRS-U3O2-KK4`, `PDS-U4O1-KS2`. One assessment task can only count for one VM unit, so WRS/PDS courses and projects have their own tasks and link to WRS/PDS codes only.
   - VPC: `npm run import-vpc` (VPC Literacy Curriculum Design 2023–2027) writes `content/vpc/curriculum.json`. Ids look like `VPC-U1M1-AP3` (LG = learning goal, AP = application); use `vc.core` / `vc.extend` only.
 - Views use the `html` tag from `src/html.js`: interpolations are escaped, and `raw()`/`md()` mark trusted HTML. Icons come from `icon('lucide:name')`.
 - Styling: tokens in `public/css/shared.css` (also used by workbooks), app styles in `app.css`, print styles in `workbook.css`. The look is neo-brutalist: ink outlines, hard shadows, zone colours.

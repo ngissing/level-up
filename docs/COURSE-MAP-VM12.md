@@ -73,13 +73,37 @@ _Bigger projects that mix two areas. Unlock by going deep in both._
 | **Podcast an Issue** | Capstones | Make a short podcast episode that explores an issue you care about from more than one side. | Creating digital content; presenting a point of view supported by evidence. | U1 O2 KS2 — plan, create and edit a range of digital texts appropriate to audience and purpose<br>U2 O2 KS4 — provide evidence and argue a point of view persuasively<br>U2 O2 KS8 — apply the conventions of referencing and acknowledge attribution, where applicable | U2 O1 KS5 — compare and contrast how ideas and issues are presented in different persuasive text types | Podcaster | ✅ built |
 | **Community Voices Report** | Capstones | Interview people in your community about an issue and write up what they think and why. | Purpose and audience of a report; how values and backgrounds shape opinions; reliable sources. | U1 O1 KS9 — plan, create, draft, edit and refine a range of individual responses to different text types<br>U2 O1 KK3 — how the values and backgrounds of authors and speakers may influence opinions<br>U2 O1 KS7 — identify reliable and trustworthy sources for research | U2 O1 KS5 — compare and contrast how ideas and issues are presented in different persuasive text types | Reporter | ✅ built |
 
-## Coverage by outcome
+## Coverage by outcome: Literacy
 
-| Outcome | Key knowledge linked | Key skills linked |
-|---|---|---|
-| Unit 1, Outcome 1: Literacy for personal use | 7/7 | 10/10 |
-| Unit 1, Outcome 2: Understanding and creating digital texts | 7/8 | 9/9 |
-| Unit 2, Outcome 1: Understanding issues and voices | 6/7 | 8/9 |
-| Unit 2, Outcome 2: Responding to opinions | 6/7 | 9/10 |
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 1, Outcome 1: Literacy for personal use | 7/7 | 10/10 | Your First Payslip, In Your Own Words, Write It Right, Know Your Text Types, Read the Room, Pictures & Sound, Research Ready, Tell It Your Way, Website Detective, Community Voices Report |
+| Unit 1, Outcome 2: Understanding and creating digital texts | 7/8 | 9/9 | Your First Payslip, In Your Own Words, Lock It Down, Website Detective, Credit Where It’s Due, Respect Online, Make a Podcast, Podcast an Issue |
+| Unit 2, Outcome 1: Understanding issues and voices | 6/7 | 8/9 | Respect Online, Who’s Talking?, Loaded Words, Check the Source, How Communities Argue, Compare the Coverage, Podcast an Issue, Community Voices Report |
+| Unit 2, Outcome 2: Responding to opinions | 6/7 | 9/10 | Credit Where It’s Due, Make a Podcast, Loaded Words, Check the Source, Back It Up, Logic or Feelings?, Say It Like You Mean It, Debate Ready, Have Your Say, Podcast an Issue |
 
 Source: VCE Vocational Major Literacy Study Design (accredited 1 January 2023 – 31 December 2027). © VCAA. Copied word for word from the study design. Retrieved 2026-10-31 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-literacy.
+
+## Coverage by outcome: Work Related Skills
+
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 1, Outcome 1: Future careers | 0/6 | 0/3 | — |
+| Unit 1, Outcome 2: Presentation of career and education goals | 0/6 | 0/4 | — |
+| Unit 2, Outcome 1: Skills and capabilities for employment and further education | 0/7 | 0/4 | — |
+| Unit 2, Outcome 2: Transferable skills and capabilities | 0/9 | 0/5 | — |
+
+Source: VCE Vocational Major Work Related Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-work-related-skills.
+
+## Coverage by outcome: Personal Development Skills
+
+| Outcome | Key knowledge linked | Key skills linked | Mini courses |
+|---|---|---|---|
+| Unit 1, Outcome 1: Personal identity and emotional intelligence | 0/5 | 0/4 | — |
+| Unit 1, Outcome 2: Community health and wellbeing | 0/6 | 0/5 | — |
+| Unit 1, Outcome 3: Promoting a healthy life | 0/5 | 0/4 | — |
+| Unit 2, Outcome 1: What is community? | 0/7 | 0/4 | — |
+| Unit 2, Outcome 2: Community cohesion | 0/5 | 0/4 | — |
+| Unit 2, Outcome 3: Engaging and supporting community | 0/4 | 0/4 | — |
+
+Source: VCE Vocational Major Personal Development Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-personal-development-skills.

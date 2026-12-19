@@ -7,7 +7,7 @@ import { rubricTable } from './workbook.js';
 import { uploadBox, uploadList } from './uploads.js';
 import { listFor as uploadsFor } from '../uploads.js';
 import {
-  content, skillList, zoneSkills, skillState, doneSet, requirements, allBadges, coverage, STEPS, audioFor, readUnits, workbookBlocks, plainText,
+  content, skillList, zoneSkills, skillState, doneSet, requirements, allBadges, coverage, STEPS, audioFor, readUnits, workbookBlocks, plainText, usedStudies,
 } from '../content.js';
 
 const STATE_LABEL = {
@@ -539,14 +539,16 @@ function outcomeGrid(cov, c) {
     const tip = es.map((e) => `${cov[e.id] ? '✓' : '·'} ${e.code}: ${e.text}${cov[e.id] ? ' — ' + cov[e.id].map((h) => h.skill.title).join(', ') : ''}`).join('\n');
     return html`<td class="${hit.length ? 'hit' : ''}" title="${tip}">${hit.length ? icon('lucide:check') : ''}<span class="${hit.length ? '' : 'cd-n'}">${hit.length}/${es.length}</span></td>`;
   };
-  return html`<div class="vc-grid-wrap"><table class="vc-grid outcome-grid">
+  // VCE VM: one table per study design the program uses (Literacy, then WRS and PDS once linked).
+  const studies = usedStudies(c);
+  return html`${studies.map((st) => html`${studies.length > 1 ? html`<h3 class="grid-study">${st.name}</h3>` : ''}<div class="vc-grid-wrap"><table class="vc-grid outcome-grid">
     <thead><tr><th scope="col">Unit › ${P.part.toLowerCase()}</th>${P.kinds.map((k) => html`<th scope="col">${k.plural}</th>`)}</tr></thead>
-    <tbody>${c.curriculum.outcomes.map((o) => {
-      const es = c.curriculum.entries.filter((e) => e.focus === o.id);
+    <tbody>${st.curriculum.outcomes.map((o) => {
+      const es = st.curriculum.entries.filter((e) => e.focus === o.id);
       return html`<tr><th scope="row"><small>Unit ${o.unit} · ${P.part} ${o.outcome}</small>${o.title}</th>
         ${P.kinds.map((k) => cell(es.filter((e) => e.kind === k.kind)))}</tr>`;
     })}</tbody>
-  </table></div>`;
+  </table></div>`)}`;
 }
 
 export function myCurriculumPage(req, { progress, level, program = 'f10' }) {
@@ -561,12 +563,14 @@ export function myCurriculumPage(req, { progress, level, program = 'f10' }) {
     bySub[key] ||= new Map();
     for (const h of hits) bySub[key].set(h.skill.id, h);
   }
-  const areas = Object.entries(c.curriculum.focusAreas);
+  // VCE VM: Literacy, plus Work Related Skills and Personal Development Skills once skills link to them.
+  const studies = usedStudies(c);
+  const areas = studies.flatMap((st) => Object.entries(st.curriculum.focusAreas).map(([k, fa]) => [k, { ...fa, strand: studies.length > 1 ? `${st.name} · ${fa.strand}` : fa.strand }]));
   const body = html`<section class="page-head"><p class="eyebrow">My Curriculum</p>
     <h1>What you’ve <span class="hl">shown you can do</span></h1>
     <p class="lede">${sd ? `Every skill links to the ${PROGRAMS[program].part.toLowerCase()}s in ${PROGRAMS[program].curriculumShort}. Here’s what your finished skills count towards.` : 'Every skill links to the Victorian Curriculum for English. Here’s what your finished skills count towards.'}</p></section>
   ${Object.keys(bySub).length ? '' : empty('Finish your first skill and it will show up here.', 'lucide:graduation-cap')}
-  ${(sd ? [...new Set(Object.values(c.curriculum.focusAreas).map((fa) => fa.strand))] : ['Literacy', 'Language', 'Literature']).map((strand) => html`
+  ${(sd ? [...new Set(areas.map(([, fa]) => fa.strand))] : ['Literacy', 'Language', 'Literature']).map((strand) => html`
     <h2 class="section-title">${icon(sd ? 'lucide:layers' : strand === 'Literacy' ? 'lucide:book-open' : strand === 'Language' ? 'lucide:message-square-quote' : 'lucide:feather')} ${strand}</h2>
     <div class="mc-grid">${areas.filter(([, fa]) => fa.strand === strand).map(([key, fa]) => {
       const hits = [...(bySub[key]?.values() || [])];
