@@ -1067,3 +1067,4 @@ a.daily-card:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var
   .pj-actions .btn { justify-content: center; }
   .pj-table { font-size: .85rem; }
 }
+.pj-warn { color: #8a3b00; font-weight: 600; display: inline-flex; gap: .25rem; align-items: center; }

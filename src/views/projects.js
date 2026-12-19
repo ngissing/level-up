@@ -219,7 +219,7 @@ export function teacherOfferPage(req, { o, cls, members, workByUser }) {
     <div class="two-col">
       <section class="panel"><h2>${icon('lucide:users')} Students (${members.length})</h2>
         ${members.length ? html`<table class="table pj-table"><thead><tr><th>Student</th>${stages.map((s) => html`<th>${s.title}</th>`)}</tr></thead><tbody>
-          ${members.map((m) => html`<tr><th><a href="/teacher/projects/offer/${o.id}/student/${m.id}">${m.name}</a>${m.team ? html`<br><small class="muted">With: ${m.team}</small>` : ''}</th>
+          ${members.map((m) => html`<tr><th><a href="/teacher/projects/offer/${o.id}/student/${m.id}">${m.name}</a>${m.team ? html`<br><small class="muted">With: ${m.team}</small>` : ''}${t && m.program !== t.program ? html`<br><small class="pj-warn">${icon('lucide:triangle-alert')} In ${PROGRAMS[m.program]?.short || m.program}: won’t count as ${t.short} evidence</small>` : ''}</th>
             ${stages.map((s) => { const st = statusOf(workByUser[m.id]?.[s.id]); return html`<td class="st-${st}" title="${STATUS[st].label}">${icon(STATUS[st].icon)} <span class="sr">${STATUS[st].label}</span></td>`; })}</tr>`)}
         </tbody></table>` : empty('No one has chosen this project yet.', 'lucide:user-plus')}</section>
       <section class="panel"><h2>${icon('lucide:graduation-cap')} Curriculum</h2>${trackCurriculum(t)}${partnerBox(p)}</section>

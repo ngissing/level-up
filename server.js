@@ -26,6 +26,8 @@ app.disable('x-powered-by');
 app.set('trust proxy', 1);
 // Forms are parsed everywhere except the file-upload route, which reads the raw file itself.
 const formParser = express.urlencoded({ extended: false });
+// Files left under a removed project offer would show up in a new offer that reuses its id.
+for (const u of projects.orphanUploads()) uploads.remove(u);
 const RAW_UPLOAD = /^\/(skill\/[^/]+|projects\/\d+\/\w+)\/uploads$/;
 app.use((req, res, next) => (req.method === 'POST' && RAW_UPLOAD.test(req.path) ? next() : formParser(req, res, next)));
 app.use(express.static(path.join(ROOT_DIR, 'public'), { maxAge: '1h' }));
@@ -113,8 +115,13 @@ app.get('/map', student, (req, res) => {
     const mine = projects.myOffers(req.user.id).find((o) => projects.getProject(o.project_id));
     if (mine) {
       const work = projects.workFor(req.user.id, mine.id);
-      const next = projects.catalogue().stages.find((st) => work[st.id]?.status !== 'approved');
-      project = { offer: mine, p: projects.getProject(mine.project_id), next, status: next ? work[next.id]?.status || 'none' : 'done' };
+      const stages = projects.catalogue().stages;
+      // A stage the teacher sent back (with a comment) comes first, so the student notices it.
+      const sentBack = stages.find((st) => work[st.id]?.status === 'started' && work[st.id]?.teacher_comment);
+      const next = sentBack || stages.find((st) => !['approved', 'submitted'].includes(work[st.id]?.status));
+      const waitingN = stages.filter((st) => work[st.id]?.status === 'submitted').length;
+      const allDone = stages.every((st) => work[st.id]?.status === 'approved');
+      project = { offer: mine, p: projects.getProject(mine.project_id), next, sentBack: !!sentBack, waitingN, status: allDone ? 'done' : 'open' };
     } else if (req.user.class_id && projects.offersForClass(req.user.class_id).length) project = { choose: projects.offersForClass(req.user.class_id).length };
   }
   send(res, mapPage(req, { progress, newBadges: unseen.map((id) => badgeDefs[id]).filter(Boolean), unlocked, extras, project }));
@@ -644,6 +651,7 @@ app.post('/teacher/projects/offer', teacher, (req, res) => {
   const p = projects.getProject(req.body.project_id);
   if (!cls || !p) return res.status(403).send('Not allowed');
   const trackId = (p.tracks || []).includes(req.body.track) ? req.body.track : null;
+  if (!trackId) { res.flash('error', 'Choose what the project will be assessed for.'); return res.redirect(`/teacher/projects?class=${cls.id}`); }
   projects.addOffer(cls.id, p.id, trackId, req.user.id);
   res.flash('ok', `${p.title} offered to ${cls.name}.`);
   res.redirect(`/teacher/projects?class=${cls.id}`);
@@ -651,9 +659,10 @@ app.post('/teacher/projects/offer', teacher, (req, res) => {
 app.post('/teacher/projects/offer/:id/remove', teacher, (req, res) => {
   const o = projects.offer(req.params.id);
   if (!o || !myClassOf(req, o.class_id)) return res.status(403).send('Not allowed');
-  const started = db.prepare('SELECT COUNT(*) n FROM project_work WHERE offer_id = ?').get(o.id).n;
-  if (started) { res.flash('error', 'Students have started this project, so it can’t be removed. Their work would be lost.'); return res.redirect(`/teacher/projects?class=${o.class_id}`); }
+  if (projects.workCount(o.id)) { res.flash('error', 'Students have started this project, so it can’t be removed. Their work would be lost.'); return res.redirect(`/teacher/projects?class=${o.class_id}`); }
   projects.removeOffer(o.id);
+  for (const u of projects.orphanUploads()) uploads.remove(u);
+  res.flash('ok', 'Project removed.');
   res.redirect(`/teacher/projects?class=${o.class_id}`);
 });
 app.get('/teacher/projects/offer/:id', teacher, (req, res) => {
@@ -675,8 +684,9 @@ app.post('/teacher/projects/review', teacher, (req, res) => {
   const uid = Number(req.body.user_id);
   if (!o || !myClassOf(req, o.class_id) || !canSee(req.user, uid) || !projects.stageIds().includes(req.body.stage)) return res.status(403).send('Not allowed');
   const approve = req.body.action === 'approve';
-  projects.review(uid, o.id, req.body.stage, { approve, comment: String(req.body.comment || '').trim().slice(0, 1000), teacherId: req.user.id });
-  res.flash('ok', approve ? 'Stage signed off.' : 'Sent back to the student.');
+  const done = projects.review(uid, o.id, req.body.stage, { approve, comment: String(req.body.comment || '').trim().slice(0, 1000), teacherId: req.user.id });
+  if (!done) res.flash('error', approve ? 'Only a stage the student has sent in can be signed off.' : 'This stage hasn’t been sent in yet.');
+  else res.flash('ok', approve ? 'Stage signed off.' : 'Sent back to the student.');
   res.redirect(`/teacher/projects/offer/${o.id}/student/${uid}#${req.body.stage}`);
 });
 
