@@ -154,7 +154,7 @@ export function trackCurriculum(t) {
     ${stages.map((s) => {
       const ids = t.stages[s.id] || [];
       const outs = [...new Set(ids.map((id) => c.vc[id]?.focus))].map((f) => c.studies.flatMap((st) => st.curriculum.outcomes).find((o) => o.id === f)).filter(Boolean);
-      return html`<details class="pj-cur-stage"><summary>${icon(s.icon)} <b>${s.title}</b> <span class="muted small">${ids.length} points</span></summary>
+      return html`<details class="pj-cur-stage"><summary>${icon(s.icon)} <b>${s.title}</b> <span class="muted small">${ids.length} point${ids.length === 1 ? "" : "s"}</span></summary>
         ${outs.map((o) => html`<p class="small"><b>Unit ${o.unit}, Outcome ${o.outcome}: ${o.title}.</b> ${o.statement}</p>`)}
         <ul class="small pj-codes">${ids.map((id) => html`<li><a href="/teacher/where?program=${t.program}&id=${id}"><b>${c.vc[id]?.code}</b></a> ${c.vc[id]?.text}</li>`)}</ul>
       </details>`;

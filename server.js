@@ -18,6 +18,7 @@ import * as review from './src/review.js';
 import * as reads from './src/reads.js';
 import * as uploads from './src/uploads.js';
 import * as projects from './src/projects.js';
+import { setupDemo, removeDemo, demoExists, isDemoUser, DEMO_USERS, DEMO_CLASSES } from './src/demo.js';
 import { uploadItem } from './src/views/uploads.js';
 import { studentProjectsPage, studentProjectPage, teacherProjectsPage, teacherOfferPage, teacherWorkPage } from './src/views/projects.js';
 
@@ -86,6 +87,7 @@ app.post('/logout', (req, res) => {
 app.get('/account/password', requireRole(), (req, res) => send(res, passwordPage(req, {})));
 app.post('/account/password', requireRole(), (req, res) => {
   const { password = '', confirm = '' } = req.body;
+  if (isDemoUser(req.user)) return send(res, passwordPage(req, { error: 'This is a shared demo account, so its password can’t be changed.' }));
   if (password.length < 6) return send(res, passwordPage(req, { error: 'Make it at least 6 characters.' }));
   if (password !== confirm) return send(res, passwordPage(req, { error: 'Those two don’t match.' }));
   db.prepare('UPDATE users SET password_hash = ?, must_change_pw = 0 WHERE id = ?').run(hashPassword(password), req.user.id);
@@ -432,6 +434,7 @@ app.post('/teacher/students/:id', teacher, (req, res) => {
   db.prepare('UPDATE users SET name = ?, class_id = ?, reading_level = ?, program = ?, all_open = ? WHERE id = ?').run(name, c ? c.id : null, reading_level, program, all_open, id);
   const pw = String(req.body.password || '');
   if (pw && pw.length < 4) { res.flash('error', `Saved ${name}, but the new password was too short (4 characters or more), so it wasn’t changed.`); return res.redirect(`/teacher/students?saved=${id}#s${id}`); }
+  if (pw && isDemoUser(db.prepare('SELECT username FROM users WHERE id = ?').get(id))) { res.flash('error', `Saved ${name}. Demo accounts share one password, so it wasn’t changed.`); return res.redirect(`/teacher/students?saved=${id}#s${id}`); }
   if (pw) {
     db.prepare('UPDATE users SET password_hash = ?, must_change_pw = 1 WHERE id = ?').run(hashPassword(pw), id);
     db.prepare('DELETE FROM sessions WHERE user_id = ?').run(id);
@@ -697,13 +700,25 @@ app.get('/admin', admin, (req, res) => {
   const classes = db.prepare('SELECT c.*, (SELECT COUNT(*) FROM users u WHERE u.class_id = c.id) students FROM classes c ORDER BY name').all()
     .map((c) => ({ ...c, teacherIds: db.prepare('SELECT user_id FROM class_teachers WHERE class_id = ?').all(c.id).map((r) => r.user_id) }));
   const settings = { require_signoff: getSetting('require_signoff'), quiz_pass_percent: getSetting('quiz_pass_percent'), skip_unwritten: getSetting('skip_unwritten'), voice_gender: getSetting('voice_gender') || 'any', warmup_on_login: getSetting('warmup_on_login') };
-  send(res, adminPage(req, { users, classes, settings, roleFilter: req.query.role }));
+  send(res, adminPage(req, { users, classes, settings, roleFilter: req.query.role, demo: { exists: demoExists(), users: DEMO_USERS, classes: DEMO_CLASSES } }));
 });
 
 function addUser({ name, username, password, role = 'student', class_id = null, reading_level = 'core', program = 'f10' }) {
   db.prepare('INSERT INTO users (name, username, password_hash, role, class_id, must_change_pw, reading_level, program) VALUES (?, ?, ?, ?, ?, 1, ?, ?)')
     .run(name.trim(), username.trim().toLowerCase(), hashPassword(password), role, class_id || null, reading_level, program);
 }
+
+// Demo accounts for showing colleagues the projects and WRS/PDS courses (see src/demo.js).
+app.post('/admin/demo', admin, (req, res) => {
+  try { setupDemo(String(req.body.password || '')); res.flash('ok', 'Demo accounts are ready. Log in as demo-teacher to try them.'); }
+  catch (e) { res.flash('error', e.message); }
+  res.redirect('/admin#demo');
+});
+app.post('/admin/demo/remove', admin, (req, res) => {
+  removeDemo();
+  res.flash('ok', 'Demo accounts and classes removed.');
+  res.redirect('/admin#demo');
+});
 
 app.post('/admin/users', admin, (req, res) => {
   const { name, username, password, role, class_id } = req.body;

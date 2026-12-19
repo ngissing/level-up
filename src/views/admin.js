@@ -3,7 +3,7 @@ import { page } from './layout.js';
 import { LEVELS, LEVEL_IDS, levelInfo } from '../levels.js';
 import { PROGRAMS, PROGRAM_IDS, familyOf } from '../programs.js';
 
-export function adminPage(req, { users, classes, settings, roleFilter }) {
+export function adminPage(req, { users, classes, settings, roleFilter, demo = null }) {
   const teachers = users.filter((u) => u.role !== 'student');
   const shown = roleFilter ? users.filter((u) => u.role === roleFilter) : users;
   const levelOpts = (sel, long = true) => LEVEL_IDS.map((l) => html`<option value="${l}" ${sel === l ? raw('selected') : ''}>${LEVELS[l].symbol} ${LEVELS[l].label}${long ? ` — ${LEVELS[l].years}` : ''}</option>`);
@@ -16,6 +16,7 @@ export function adminPage(req, { users, classes, settings, roleFilter }) {
   <nav class="jump" aria-label="On this page">
     <a href="#add">${icon('lucide:user-plus')} Add people</a>
     <a href="#classes">${icon('lucide:school')} Classes</a>
+    <a href="#demo">${icon('lucide:presentation')} Demo accounts</a>
     <a href="#settings">${icon('lucide:settings')} Settings <small>(narrator voice, sign-off, warm-ups, preview mode)</small></a>
     <a href="#people">${icon('lucide:users')} Everyone</a>
   </nav>
@@ -58,6 +59,18 @@ export function adminPage(req, { users, classes, settings, roleFilter }) {
         </form>
       </li>`)}</ul>
     </section>
+
+    ${demo ? html`<section class="panel" id="demo">
+      <h2>${icon('lucide:presentation')} Demo accounts</h2>
+      <p class="small">Show colleagues the community projects and the Work Related Skills and Personal Development Skills courses. This makes two demo classes (${demo.classes.map((c) => c.name).join(' and ')}), a demo teacher and six demo students with sample work: projects at different stages, and courses finished or waiting for sign-off. Students in the demo have every course unlocked. Demo accounts can’t see real classes, and can’t change the shared password.</p>
+      ${demo.exists ? html`<table class="table"><thead><tr><th>Username</th><th>What it shows</th></tr></thead><tbody>${demo.users.map((u) => html`<tr><td><code>${u.username}</code></td><td class="small">${u.about}</td></tr>`)}</tbody></table>
+        <p class="small muted">Resetting puts all the sample work back as it was, and removes anything people added while trying it.</p>` : ''}
+      <form method="post" action="/admin/demo" class="row">
+        <label class="field"><span>Password for every demo account</span><input name="password" required minlength="8" autocomplete="off" placeholder="8 characters or more"></label>
+        <button class="btn btn-ink">${icon(demo.exists ? 'lucide:rotate-ccw' : 'lucide:plus')} ${demo.exists ? 'Reset demo accounts' : 'Create demo accounts'}</button>
+      </form>
+      ${demo.exists ? html`<form method="post" action="/admin/demo/remove" onsubmit="return confirm('Remove the demo accounts, classes and their sample work?')"><button class="btn btn-sm btn-ghost">${icon('lucide:trash-2')} Remove demo accounts</button></form>` : ''}
+    </section>` : ''}
 
     <section class="panel" id="settings">
       <h2>${icon('lucide:settings')} Settings</h2>

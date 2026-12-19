@@ -20,7 +20,8 @@
     "import-vm": "node scripts/import-vm.js",
     "import-vpc": "node scripts/import-vpc.js",
     "import-wrs": "node scripts/import-vm-study.js wrs",
-    "import-pds": "node scripts/import-vm-study.js pds"
+    "import-pds": "node scripts/import-vm-study.js pds",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",

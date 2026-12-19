@@ -82,6 +82,7 @@ Change the admin password straight away, or set `ADMIN_PASSWORD` before the firs
 | `npm start` / `npm run dev` | Run the app (dev restarts on code changes; content changes are picked up live) |
 | `npm run live` | Fetch the latest version, install anything new, and start (what Codespaces runs automatically) |
 | `npm run seed` | Demo data |
+| `npm run demo -- <password>` | Demo accounts for showing colleagues the community projects and WRS/PDS courses (admins can also do this on the live site: Accounts → Demo accounts) |
 | `npm run check` | Validate all content and estimate reading levels |
 | `npm run pdf [-- <skill-id>] [-- --answers]` | Export A4 workbook PDFs to `exports/` (needs Playwright). Warns on page overflow. |
 | `npm run map-doc` | Regenerate `docs/COURSE-MAP.md` (F–10), `docs/COURSE-MAP-VM12.md` and `docs/COURSE-MAP-VM34.md` (VM) and `docs/COURSE-MAP-VPC.md` (VPC) from the content |
