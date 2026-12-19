@@ -117,7 +117,10 @@ export function mapPage(req, { progress, newBadges, unlocked, extras = null, pro
     <span class="daily-ico">${icon('lucide:map-pin')}</span>
     <span class="daily-text">${project.choose
       ? html`<strong>Choose your community project</strong><small>Your teacher has picked ${project.choose} project${project.choose === 1 ? '' : 's'} for your class.</small>`
-      : html`<strong>Your project: ${project.p.title}</strong><small>${project.status === 'done' ? 'Every stage signed off. Well done!' : project.status === 'submitted' ? `${project.next.title} is with your teacher.` : `Next: ${project.next.title}`}</small>`}</span>
+      : html`<strong>Your project: ${project.p.title}</strong><small>${project.status === 'done' ? 'Every stage signed off. Well done!'
+        : project.sentBack ? `Your teacher sent back ${project.next.title}. Read their comment.`
+        : project.next ? `Next: ${project.next.title}${project.waitingN ? ` · ${project.waitingN} with your teacher` : ''}`
+        : 'Everything is with your teacher.'}</small>`}</span>
     <span class="daily-go">${project.choose ? 'Choose' : 'Open'} ${icon('lucide:arrow-right')}</span></a>` : ''}
 
   <details class="zone-band" style="--zone:${base.color};--zone-ink:${base.ink}" ${baseOpen ? raw('open') : ''}>

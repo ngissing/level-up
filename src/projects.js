@@ -36,13 +36,21 @@ export function addOffer(classId, projectId, trackId, userId) {
   db.prepare('INSERT INTO project_offers (class_id, project_id, track, created_by) VALUES (?, ?, ?, ?) ON CONFLICT(class_id, project_id) DO UPDATE SET track = excluded.track')
     .run(Number(classId), projectId, trackId || null, userId);
 }
+// Anything a student has done on an offer: answers, log entries or files. Offers with work can't be removed.
+export const workCount = (offerId) => db.prepare(`SELECT
+  (SELECT COUNT(*) FROM project_work WHERE offer_id = ?) + (SELECT COUNT(*) FROM project_logs WHERE offer_id = ?)
+  + (SELECT COUNT(*) FROM uploads WHERE skill_id LIKE ?) AS n`).get(Number(offerId), Number(offerId), `proj-${Number(offerId)}-%`).n;
 export const removeOffer = (id) => db.prepare('DELETE FROM project_offers WHERE id = ?').run(Number(id));
+// Offer ids can be reused once an offer is removed, so files left under a removed offer's id must go,
+// or they would turn up in a different project. Returns the orphaned uploads (the caller deletes files).
+export const orphanUploads = () => db.prepare(`SELECT * FROM uploads WHERE skill_id LIKE 'proj-%'
+  AND CAST(substr(skill_id, 6, instr(substr(skill_id, 6), '-') - 1) AS INTEGER) NOT IN (SELECT id FROM project_offers)`).all();
 
 // ---------- Students ----------
 export const isMember = (userId, offerId) => !!db.prepare('SELECT 1 FROM project_members WHERE user_id = ? AND offer_id = ?').get(userId, Number(offerId));
 export const join = (userId, offerId, team) => db.prepare('INSERT INTO project_members (user_id, offer_id, team) VALUES (?, ?, ?) ON CONFLICT(user_id, offer_id) DO UPDATE SET team = excluded.team').run(userId, Number(offerId), team || null);
 export const leave = (userId, offerId) => db.prepare('DELETE FROM project_members WHERE user_id = ? AND offer_id = ?').run(userId, Number(offerId));
-export const membersOf = (offerId) => db.prepare("SELECT u.id, u.name, u.username, m.team FROM project_members m JOIN users u ON u.id = m.user_id WHERE m.offer_id = ? ORDER BY u.name").all(Number(offerId));
+export const membersOf = (offerId) => db.prepare("SELECT u.id, u.name, u.username, u.program, m.team FROM project_members m JOIN users u ON u.id = m.user_id WHERE m.offer_id = ? ORDER BY u.name").all(Number(offerId));
 export const myOffers = (userId) => db.prepare('SELECT o.*, m.team FROM project_members m JOIN project_offers o ON o.id = m.offer_id WHERE m.user_id = ? ORDER BY m.joined_at DESC').all(userId);
 
 // One student's work on an offer: { plan: {status, answers, ...}, do: ..., ... }.
@@ -62,11 +70,15 @@ export function submitStage(userId, offerId, stage) {
   db.prepare("UPDATE project_work SET status = 'submitted', submitted_at = datetime('now'), updated_at = datetime('now') WHERE user_id = ? AND offer_id = ? AND stage = ? AND status = 'started'")
     .run(userId, Number(offerId), stage);
 }
+// Sign off a submitted stage, or send a submitted (or signed-off) stage back to the student.
+// Returns false if the stage isn't in a state that allows it.
 export function review(userId, offerId, stage, { approve, comment, teacherId }) {
-  if (approve) db.prepare("UPDATE project_work SET status = 'approved', approved_at = datetime('now'), approved_by = ?, teacher_comment = ?, updated_at = datetime('now') WHERE user_id = ? AND offer_id = ? AND stage = ?")
-    .run(teacherId, comment || null, userId, Number(offerId), stage);
-  else db.prepare("UPDATE project_work SET status = 'started', teacher_comment = ?, updated_at = datetime('now') WHERE user_id = ? AND offer_id = ? AND stage = ?")
-    .run(comment || 'Have another look and send it back in.', userId, Number(offerId), stage);
+  const r = approve
+    ? db.prepare("UPDATE project_work SET status = 'approved', approved_at = datetime('now'), approved_by = ?, teacher_comment = ?, updated_at = datetime('now') WHERE user_id = ? AND offer_id = ? AND stage = ? AND status = 'submitted'")
+      .run(teacherId, comment || null, userId, Number(offerId), stage)
+    : db.prepare("UPDATE project_work SET status = 'started', approved_at = NULL, approved_by = NULL, teacher_comment = ?, updated_at = datetime('now') WHERE user_id = ? AND offer_id = ? AND stage = ? AND status IN ('submitted', 'approved')")
+      .run(comment || 'Have another look and send it back in.', userId, Number(offerId), stage);
+  return r.changes > 0;
 }
 // Submitted stages waiting for one of these classes' teachers.
 export const waiting = (classIds) => (classIds.length ? db.prepare(`SELECT w.*, u.name, o.project_id, o.class_id, o.track FROM project_work w

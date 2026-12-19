@@ -336,6 +336,11 @@ export function whereContent(c, id) {
   if (!e) return html`<p>Unknown curriculum point.</p>`;
   const linked = skillList(c.program).flatMap((s) => (s.vc.core.includes(id) ? [{ s, kind: 'core' }]
     : (s.vc.support || []).includes(id) ? [{ s, kind: 'sup' }] : s.vc.extend.includes(id) ? [{ s, kind: 'ext' }] : []));
+  // Community project tracks that assess this point, and at which stages.
+  const { tracks, stages } = projectCatalogue();
+  const projectTracks = Object.values(tracks).filter((t) => t.program === c.program)
+    .map((t) => ({ ...t, stageNames: stages.filter((st) => (t.stages[st.id] || []).includes(id)).map((st) => st.title) }))
+    .filter((t) => t.stageNames.length);
   const kindLabel = { core: 'Every student', sup: `${LEVELS.support.symbol} Foundation readers`, ext: '★ Level Up work' };
   const whereCell = (byLevel) => {
     const present = LEVEL_IDS.filter((l) => byLevel[l]);
@@ -365,7 +370,11 @@ export function whereContent(c, id) {
                 <td>${whereCell(pl.byLevel)}</td></tr>`;
             })}</tbody></table>` : html`<p class="muted small">No specific parts of this course are tagged for this point yet.</p>`}`}
       </section>`;
-    }) : html`<p class="muted">No mini course links to this point yet.</p>`}`;
+    }) : projectTracks.length ? '' : html`<p class="muted">No mini course links to this point yet.</p>`}
+    ${projectTracks.map((t) => html`<section class="w-skill" style="--zone:#7ad6c8;--zone-ink:#111">
+      <h3>${sticker('lucide:map-pin', { color: '#7ad6c8', ink: '#111', size: 'sm' })} <span>Community projects: ${t.name}</span> <span class="chip-skill chip-core chip-demo">When offered on this track</span></h3>
+      <p class="w-look">${icon('lucide:eye')} <span><b>Evidence:</b> the student’s ${t.stageNames.join(' and ')} stage${t.stageNames.length === 1 ? '' : 's'}, signed off by the teacher. <a href="/teacher/projects">Projects</a></span></p>
+    </section>`)}`;
 }
 
 export function wherePage(req, c, id) {
