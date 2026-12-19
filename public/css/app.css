@@ -996,7 +996,8 @@ a.daily-card:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var
 .up-teacher.compact .up-ico .ico { width: 24px; height: 24px; }
 
 /* ---------- Community projects ---------- */
-.pj-mapcard { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); background: #c9f1ea; border: var(--bw) solid var(--ink); border-radius: var(--r); box-shadow: var(--shadow); padding: 14px 18px; margin: 0 0 24px; }
+.pj-mapcard { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); background: #c9f1ea; border: var(--bw) solid var(--ink); border-radius: var(--r); box-shadow: var(--shadow); padding: 14px 18px; margin: 0 0 24px; flex-wrap: wrap; }
+.pj-mapcard .daily-go { margin-left: auto; }
 .pj-mapcard:hover { transform: translate(-1px, -1px); box-shadow: var(--shadow-lg); }
 .pj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; margin-bottom: 28px; }
 .pj-card { background: var(--card); border: var(--bw) solid var(--ink); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px; display: grid; gap: 10px; align-content: start; }
@@ -1010,7 +1011,9 @@ a.daily-card:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var
 .pj-more summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
 .pj-offer { display: grid; gap: 8px; }
 .pj-offer select { width: 100%; }
-.pj-site .row { gap: 10px; }
+.pj-site .row { gap: 10px; margin: 0; }
+.pj-site .field { margin-bottom: 4px; }
+.pj-site > :last-child { margin-bottom: 0; }
 .pj-classes { flex-wrap: wrap; margin-bottom: 16px; }
 .pj-wait { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
 .pj-hero { background: #c9f1ea; border: var(--bw) solid var(--ink); border-radius: 24px; box-shadow: var(--shadow-lg); padding: 18px clamp(16px, 3vw, 28px) 22px; margin-bottom: 18px; }
