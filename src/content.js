@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { ROOT_DIR } from './html.js';
 import { db, getSetting } from './db.js';
+import { catalogue as projectCatalogue, projectEvidence } from './projects.js';
 import { LEVEL_IDS, DEFAULT_LEVEL } from './levels.js';
 import { PROGRAMS, PROGRAM_IDS, DEFAULT_PROGRAM } from './programs.js';
 
@@ -53,7 +54,8 @@ export function content(program = DEFAULT_PROGRAM) {
 export const allPrograms = () => PROGRAM_IDS.map((p) => content(p));
 // The study designs a program actually uses: the main one, plus any that a skill links to.
 export function usedStudies(c) {
-  const ids = new Set(Object.values(c.skills).flatMap((s) => [...(s.vc?.core || []), ...(s.vc?.extend || [])]).map((id) => c.vc[id]?.study));
+  const fromProjects = Object.values(projectCatalogue().tracks).filter((t) => t.program === c.program).flatMap((t) => Object.values(t.stages).flat());
+  const ids = new Set([...Object.values(c.skills).flatMap((s) => [...(s.vc?.core || []), ...(s.vc?.extend || [])]), ...fromProjects].map((id) => c.vc[id]?.study));
   return c.studies.filter((st, i) => i === 0 || ids.has(st.id));
 }
 // Skill, zone and badge ids are unique across programs, so lookups can search them all.
@@ -259,9 +261,14 @@ export function newlyUnlocked(done, skillId) {
 // ---------- Curriculum coverage ----------
 // Core VC links count once a skill is complete; extension links count when
 // the teacher confirms the Level Up work.
-export function coverage(progress, level = DEFAULT_LEVEL, program = DEFAULT_PROGRAM) {
+// Pass a userId to include signed-off community project stages as evidence too.
+export function coverage(progress, level = DEFAULT_LEVEL, program = DEFAULT_PROGRAM, userId = null) {
   const c = content(program);
   const cov = {};
+  if (userId) for (const ev of projectEvidence(userId, program)) {
+    const p = ev.project;
+    (cov[ev.id] ||= []).push({ skill: { id: `project-${p.id}`, title: `Project: ${p.title}`, icon: p.icon, href: '/projects', zoneObj: { color: '#7ad6c8', ink: '#111' } }, extend: false });
+  }
   for (const p of Object.values(progress)) {
     if (p.status !== 'complete') continue;
     const s = c.skills[p.skill_id];

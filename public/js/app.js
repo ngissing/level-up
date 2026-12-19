@@ -282,7 +282,7 @@ document.querySelectorAll('.pick-opt.own input[type=text]').forEach((t) => {
 (function () {
   const box = document.querySelector('[data-uploads]');
   if (!box) return;
-  const skillId = box.dataset.uploads;
+  const uploadUrl = box.dataset.uploads; // where to send files (a skill's or a project stage's)
   const max = Number(box.dataset.max) || 5;
   const list = box.querySelector('[data-up-list]');
   const status = box.querySelector('[data-up-status]');
@@ -309,7 +309,7 @@ document.querySelectorAll('.pick-opt.own input[type=text]').forEach((t) => {
   function send(blob, name, label) {
     return new Promise((resolve) => {
       const xhr = new XMLHttpRequest();
-      xhr.open('POST', `/skill/${encodeURIComponent(skillId)}/uploads`);
+      xhr.open('POST', uploadUrl);
       xhr.setRequestHeader('Accept', 'application/json');
       xhr.setRequestHeader('Content-Type', 'application/octet-stream');
       xhr.setRequestHeader('X-File-Name', encodeURIComponent(name || 'file'));

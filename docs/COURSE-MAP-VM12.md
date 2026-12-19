@@ -100,10 +100,10 @@ Source: VCE Vocational Major Work Related Skills Study Design (implementation co
 | Outcome | Key knowledge linked | Key skills linked | Mini courses |
 |---|---|---|---|
 | Unit 1, Outcome 1: Personal identity and emotional intelligence | 0/5 | 0/4 | — |
-| Unit 1, Outcome 2: Community health and wellbeing | 0/6 | 0/5 | — |
+| Unit 1, Outcome 2: Community health and wellbeing | 5/6 | 5/5 | Community projects (PDS Unit 1 O2) |
 | Unit 1, Outcome 3: Promoting a healthy life | 0/5 | 0/4 | — |
 | Unit 2, Outcome 1: What is community? | 0/7 | 0/4 | — |
 | Unit 2, Outcome 2: Community cohesion | 0/5 | 0/4 | — |
-| Unit 2, Outcome 3: Engaging and supporting community | 0/4 | 0/4 | — |
+| Unit 2, Outcome 3: Engaging and supporting community | 4/4 | 4/4 | Community projects (PDS Unit 2 O3) |
 
 Source: VCE Vocational Major Personal Development Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-personal-development-skills.

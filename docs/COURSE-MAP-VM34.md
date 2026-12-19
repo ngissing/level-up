@@ -105,9 +105,9 @@ Source: VCE Vocational Major Work Related Skills Study Design (implementation co
 |---|---|---|---|
 | Unit 3, Outcome 1: Social awareness and interpersonal skills | 0/7 | 0/4 | — |
 | Unit 3, Outcome 2: Effective leadership | 0/8 | 0/4 | — |
-| Unit 3, Outcome 3: Effective teamwork | 0/5 | 0/5 | — |
-| Unit 4, Outcome 1: Planning a community project | 0/12 | 0/5 | — |
-| Unit 4, Outcome 2: Implementing a community project | 0/10 | 0/3 | — |
-| Unit 4, Outcome 3: Evaluating a community project | 0/5 | 0/3 | — |
+| Unit 3, Outcome 3: Effective teamwork | 5/5 | 5/5 | Community projects (PDS Unit 3 O3) |
+| Unit 4, Outcome 1: Planning a community project | 12/12 | 5/5 | Community projects (PDS Unit 4) |
+| Unit 4, Outcome 2: Implementing a community project | 10/10 | 3/3 | Community projects (PDS Unit 4) |
+| Unit 4, Outcome 3: Evaluating a community project | 5/5 | 3/3 | Community projects (PDS Unit 4) |
 
 Source: VCE Vocational Major Personal Development Skills Study Design (implementation commenced 2023). © VCAA. Copied word for word from the study design. Retrieved 2026-12-01 from https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/vce-vm-personal-development-skills.

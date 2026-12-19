@@ -1,0 +1,1161 @@
+{
+  "about": "Community projects for VCE VM Personal Development Skills (and Work Related Skills teamwork). Each partner and fact is from the source linked; check details and agree any partnership directly with the organisation before starting. Projects are offered to classes by their teacher.",
+  "checked": "2026-12-01",
+  "sites": [
+    {
+      "id": "seymour",
+      "name": "Seymour"
+    },
+    {
+      "id": "wodonga",
+      "name": "Wodonga"
+    },
+    {
+      "id": "shepparton",
+      "name": "Shepparton"
+    },
+    {
+      "id": "benalla",
+      "name": "Benalla"
+    }
+  ],
+  "stages": [
+    {
+      "id": "plan",
+      "title": "Plan it",
+      "icon": "lucide:map",
+      "intro": "Work out what you’ll do, who with, and how you’ll know it worked.",
+      "fields": [
+        {
+          "id": "issue",
+          "label": "The issue: what’s the problem, and why does it matter here?",
+          "hint": "Give one fact and say where you found it.",
+          "rows": 3
+        },
+        {
+          "id": "objective",
+          "label": "Your goal: what will be different when you’re done?",
+          "hint": "Make it something you can check, like “collect 20 bags of rubbish” or “50 people sign up”.",
+          "rows": 2
+        },
+        {
+          "id": "partner",
+          "label": "Who you’ll work with, and how you’ll contact them",
+          "hint": "Name the group, the person, and whether you’ll phone, email or visit.",
+          "rows": 2
+        },
+        {
+          "id": "roles",
+          "label": "Who does what (if you’re in a team)",
+          "rows": 2
+        },
+        {
+          "id": "timeline",
+          "label": "When: your steps and dates",
+          "rows": 3
+        },
+        {
+          "id": "resources",
+          "label": "What you need: things, money, transport, permission",
+          "rows": 2
+        },
+        {
+          "id": "risks",
+          "label": "What could go wrong, and your plan B",
+          "hint": "Think about safety, weather, people not turning up.",
+          "rows": 2
+        },
+        {
+          "id": "evidence",
+          "label": "What evidence you’ll collect",
+          "hint": "Photos, sign-up sheets, before-and-after counts, feedback.",
+          "rows": 2
+        }
+      ]
+    },
+    {
+      "id": "do",
+      "title": "Do it",
+      "icon": "lucide:hammer",
+      "intro": "Carry out your plan. Log every session, and take photos as you go.",
+      "log": true,
+      "fields": [
+        {
+          "id": "changes",
+          "label": "What changed from your plan, and why?",
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "title": "Show it",
+      "icon": "lucide:camera",
+      "intro": "Gather the proof: what happened and what difference it made.",
+      "fields": [
+        {
+          "id": "results",
+          "label": "What happened? Give numbers where you can.",
+          "rows": 3
+        },
+        {
+          "id": "feedback",
+          "label": "What did your partner or the people you helped say?",
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "id": "reflect",
+      "title": "Reflect and present",
+      "icon": "lucide:presentation",
+      "intro": "Look back honestly, then share what you did with people who care.",
+      "fields": [
+        {
+          "id": "worked",
+          "label": "What worked well? Why?",
+          "rows": 3
+        },
+        {
+          "id": "didnt",
+          "label": "What didn’t work, and what would you change?",
+          "rows": 3
+        },
+        {
+          "id": "me",
+          "label": "What did you do well? What would you do better next time?",
+          "hint": "Think about teamwork, communication, problem-solving.",
+          "rows": 3
+        },
+        {
+          "id": "presented",
+          "label": "Who did you present to, and how?",
+          "hint": "For example: the class, the partner group, a school assembly. Add your slides, video link or photos.",
+          "rows": 2
+        }
+      ]
+    }
+  ],
+  "tracks": {
+    "pds4": {
+      "program": "vm34",
+      "name": "PDS Unit 4: Community project",
+      "short": "PDS Unit 4",
+      "about": "The whole project is assessed for PDS Unit 4. Plan it is Outcome 1, Do it and Show it are Outcome 2, and Reflect and present is Outcome 3.",
+      "stages": {
+        "plan": [
+          "PDS-U4O1-KK1",
+          "PDS-U4O1-KK2",
+          "PDS-U4O1-KK3",
+          "PDS-U4O1-KK4",
+          "PDS-U4O1-KK5",
+          "PDS-U4O1-KK6",
+          "PDS-U4O1-KK7",
+          "PDS-U4O1-KK8",
+          "PDS-U4O1-KK9",
+          "PDS-U4O1-KK10",
+          "PDS-U4O1-KK11",
+          "PDS-U4O1-KK12",
+          "PDS-U4O1-KS1",
+          "PDS-U4O1-KS2",
+          "PDS-U4O1-KS3",
+          "PDS-U4O1-KS4",
+          "PDS-U4O1-KS5"
+        ],
+        "do": [
+          "PDS-U4O2-KK1",
+          "PDS-U4O2-KK2",
+          "PDS-U4O2-KK3",
+          "PDS-U4O2-KK4",
+          "PDS-U4O2-KK5",
+          "PDS-U4O2-KK6",
+          "PDS-U4O2-KK7",
+          "PDS-U4O2-KK8",
+          "PDS-U4O2-KS1",
+          "PDS-U4O2-KS2",
+          "PDS-U4O2-KS3"
+        ],
+        "show": [
+          "PDS-U4O2-KK9",
+          "PDS-U4O2-KK10",
+          "PDS-U4O2-KS3"
+        ],
+        "reflect": [
+          "PDS-U4O3-KK1",
+          "PDS-U4O3-KK2",
+          "PDS-U4O3-KK3",
+          "PDS-U4O3-KK4",
+          "PDS-U4O3-KK5",
+          "PDS-U4O3-KS1",
+          "PDS-U4O3-KS2",
+          "PDS-U4O3-KS3"
+        ]
+      }
+    },
+    "pds3": {
+      "program": "vm34",
+      "name": "PDS Unit 3, Outcome 3: Team activity",
+      "short": "PDS Unit 3 O3",
+      "about": "A team project assessed for PDS Unit 3 Outcome 3 (effective teamwork). Students evaluate their own contribution and the team’s effectiveness.",
+      "stages": {
+        "plan": [
+          "PDS-U3O3-KK4",
+          "PDS-U3O3-KS4"
+        ],
+        "do": [
+          "PDS-U3O3-KK1",
+          "PDS-U3O3-KK2",
+          "PDS-U3O3-KK3",
+          "PDS-U3O3-KS5"
+        ],
+        "show": [
+          "PDS-U3O3-KS5"
+        ],
+        "reflect": [
+          "PDS-U3O3-KK5",
+          "PDS-U3O3-KS1",
+          "PDS-U3O3-KS2",
+          "PDS-U3O3-KS3",
+          "PDS-U3O3-KS4"
+        ]
+      }
+    },
+    "pds2": {
+      "program": "vm12",
+      "name": "PDS Unit 2, Outcome 3: Community engagement activity",
+      "short": "PDS Unit 2 O3",
+      "about": "Assessed for PDS Unit 2 Outcome 3: design, implement and evaluate a community engagement activity.",
+      "stages": {
+        "plan": [
+          "PDS-U2O3-KK1",
+          "PDS-U2O3-KK2",
+          "PDS-U2O3-KK3",
+          "PDS-U2O3-KS1",
+          "PDS-U2O3-KS3"
+        ],
+        "do": [
+          "PDS-U2O3-KS4"
+        ],
+        "show": [
+          "PDS-U2O3-KS4"
+        ],
+        "reflect": [
+          "PDS-U2O3-KK4",
+          "PDS-U2O3-KS2",
+          "PDS-U2O3-KS4"
+        ]
+      }
+    },
+    "pds1": {
+      "program": "vm12",
+      "name": "PDS Unit 1, Outcome 2: Health and wellbeing activity",
+      "short": "PDS Unit 1 O2",
+      "about": "Assessed for PDS Unit 1 Outcome 2: plan and implement an activity to improve health and wellbeing, and evaluate how well it worked.",
+      "stages": {
+        "plan": [
+          "PDS-U1O2-KK1",
+          "PDS-U1O2-KK2",
+          "PDS-U1O2-KK4",
+          "PDS-U1O2-KK5",
+          "PDS-U1O2-KK6",
+          "PDS-U1O2-KS1",
+          "PDS-U1O2-KS2",
+          "PDS-U1O2-KS3",
+          "PDS-U1O2-KS4"
+        ],
+        "do": [
+          "PDS-U1O2-KS5"
+        ],
+        "show": [
+          "PDS-U1O2-KS5"
+        ],
+        "reflect": [
+          "PDS-U1O2-KK6"
+        ]
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "sey-chittick-park",
+      "site": "seymour",
+      "title": "Clean up Chittick Park",
+      "issue": "environmental",
+      "icon": "lucide:trees",
+      "tagline": "Rubbish out, wildlife in, along Seymour’s creeks.",
+      "summary": "Chittick Park’s South Creek links to Whiteheads Creek and the Goulburn River. These creeks are corridors for wildlife through town. Plan and run a clean-up or planting day, and count what you find.",
+      "partner": {
+        "name": "Seymour Urban Landcare and BEAM Mitchell Environment Group",
+        "about": "These two local groups have run Clean Up Australia Day events at Chittick Park together. Mitchell Shire Council has also run community tree planting along South Creek in the park.",
+        "url": "https://seymourtelegraph.com.au/news/community-groups-out-in-force-for-clean-up-australia-day",
+        "more": [
+          {
+            "label": "Planet Ark Tree Day: planting at Chittick Park",
+            "url": "https://treeday.planetark.org/site/10031346"
+          }
+        ]
+      },
+      "ideas": [
+        "Run a clean-up day and sort the rubbish into types (plastic, cans, glass). Make a chart of what you found.",
+        "Join or help run a planting day, then make a sign or post about why the creek matters.",
+        "Do a before-and-after photo survey of one stretch of creek."
+      ],
+      "evidence": [
+        "Before-and-after photos",
+        "Bags collected and a rubbish tally",
+        "Sign-up sheet",
+        "A message from the Landcare group"
+      ],
+      "safety": "Wear gloves and closed shoes. Never pick up needles or broken glass by hand: mark the spot and tell an adult. Stay out of the water.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "sey-harvest-hub",
+      "site": "seymour",
+      "title": "Harvest Hub helpers",
+      "issue": "social",
+      "icon": "lucide:apple",
+      "tagline": "Help get free food to people who need it.",
+      "summary": "Seymour & District Community House runs Harvest Hub, a free food relief project, and has asked for volunteers. Help out, run a food drive, or make it easier for people to find free food in Seymour.",
+      "partner": {
+        "name": "Seymour & District Community House (Harvest Hub)",
+        "about": "Harvest Hub is the community house’s free food relief project in Anglesey Street, Seymour. The house has been looking for volunteers.",
+        "url": "https://www.seymourtelegraph.com.au/news/community-houses-food-relief-efforts-are-about-more-than-just-meals/"
+      },
+      "ideas": [
+        "Run a food drive at school for Harvest Hub. Set a target and track it.",
+        "Volunteer for a few sessions sorting and packing (check age rules first).",
+        "Make a simple, friendly guide to free food help in Seymour for young people."
+      ],
+      "evidence": [
+        "Photos of the drive or the guide",
+        "Amount collected",
+        "Volunteer hours log",
+        "Feedback from the community house"
+      ],
+      "safety": "Check food safety rules with the community house. Keep people’s privacy: no photos of people collecting food.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "sey-railway",
+      "site": "seymour",
+      "title": "Steam and stories",
+      "issue": "cultural",
+      "icon": "lucide:train-front",
+      "tagline": "Keep Seymour’s railway history alive.",
+      "summary": "Volunteers have run the Seymour Railway Heritage Centre since 1983, restoring old trains behind Seymour station. Capture a volunteer’s story, or help the centre reach younger visitors.",
+      "partner": {
+        "name": "Seymour Railway Heritage Centre",
+        "about": "A volunteer, not-for-profit group set up in 1983 to restore and preserve railway rolling stock. It invites people to join its volunteer team.",
+        "url": "https://srhc.org.au/volunteering/"
+      },
+      "ideas": [
+        "Interview a volunteer and make a short video or audio story.",
+        "Make a kid-friendly visitor guide or scavenger hunt for an open day.",
+        "Run a social media post series for the centre’s next event (with their OK)."
+      ],
+      "evidence": [
+        "The finished story, guide or posts",
+        "Interview questions and notes",
+        "Feedback from the centre"
+      ],
+      "safety": "Only go into the depot with a centre volunteer. Get written permission before you record or share anyone’s story.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "sey-taungurung",
+      "site": "seymour",
+      "title": "Caring for Country",
+      "issue": "cultural",
+      "icon": "lucide:leaf",
+      "tagline": "Learn from Taungurung Traditional Owners, the right way.",
+      "summary": "The Taungurung Land and Waters Council looks after cultural heritage and Country for the Taungurung people across central Victoria. With their guidance, help share a caring-for-Country message in your school or town.",
+      "partner": {
+        "name": "Taungurung Land and Waters Council",
+        "about": "The Registered Aboriginal Party for the Taungurung people. It protects Taungurung cultural heritage and works on land and water management. Its office is in Broadford.",
+        "url": "https://www.aboriginalheritagecouncil.vic.gov.au/taungurung-land-waters-council-aboriginal-corporation",
+        "note": "Only with the organisation’s agreement and guidance. Ask your school’s Koorie Engagement Support Officer to help make the first contact, and follow the organisation’s cultural protocols."
+      },
+      "ideas": [
+        "Ask how your class could help with a caring-for-Country activity, and do what they suggest.",
+        "With their guidance, make a display about caring for local waterways for your school.",
+        "Help plan a NAIDOC Week or Reconciliation Week activity at school, with the council’s input."
+      ],
+      "evidence": [
+        "Notes from your conversations (what you learned)",
+        "Photos of the activity or display",
+        "Feedback from the council or your KESO"
+      ],
+      "safety": "Cultural knowledge belongs to its people. Don’t publish stories, language or images without permission.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "sey-salvos-meal",
+      "site": "seymour",
+      "title": "Community meal crew",
+      "issue": "social",
+      "icon": "lucide:utensils",
+      "tagline": "Help put on a Friday meal for anyone who needs one.",
+      "summary": "The Salvation Army in Seymour runs a Friday community meal and a community garden, and welcomes volunteers. Help with the meal or the garden, or raise awareness of what’s on offer.",
+      "partner": {
+        "name": "The Salvation Army Seymour Corps",
+        "about": "Based in Victoria Street, Seymour. It offers emergency relief and food parcels, a Friday community meal and a community garden, and welcomes volunteers.",
+        "url": "https://www.salvationarmy.org.au/locations/victoria/v183/seymour-corps/"
+      },
+      "ideas": [
+        "Volunteer at the Friday meal for a few weeks: set up, serve, clean up.",
+        "Grow seedlings at school for the community garden.",
+        "Make a poster or flyer about the meal for places young people go."
+      ],
+      "evidence": [
+        "Hours log",
+        "Photos of the garden or setup (no guests’ faces)",
+        "Feedback from the Salvos"
+      ],
+      "safety": "Follow food-handling rules. Protect guests’ privacy.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "sey-youth-voice",
+      "site": "seymour",
+      "title": "Youth voice for Seymour",
+      "issue": "economic",
+      "icon": "lucide:megaphone",
+      "tagline": "Ask young people what Seymour needs, and tell the people who can act.",
+      "summary": "The Seymour We Want is a local advocacy group listed by Mitchell Shire Council. Survey young people about what would make Seymour better for them, then present your findings.",
+      "partner": {
+        "name": "The Seymour We Want",
+        "about": "A local community advocacy group listed in Mitchell Shire Council’s community directory.",
+        "url": "https://www.mitchellshire.vic.gov.au/community/community-directory/seymour-we-want"
+      },
+      "ideas": [
+        "Write and run a short survey of young people (jobs, transport, things to do).",
+        "Turn the results into charts and three clear ideas.",
+        "Present to the group, or send them a short report."
+      ],
+      "evidence": [
+        "Your survey and results",
+        "Charts",
+        "Your presentation or report",
+        "Their response"
+      ],
+      "safety": "Keep survey answers anonymous. Ask permission before surveying at school.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "wod-plantathon",
+      "site": "wodonga",
+      "title": "Plantathon crew",
+      "issue": "environmental",
+      "icon": "lucide:sprout",
+      "tagline": "Plant for wildlife with Wodonga’s Landcare network.",
+      "summary": "Wodonga Urban Landcare Network coordinates the Plantathon, a planting event for 12 to 25 year olds supported by Wodonga Council. Take part, help organise, or run a planting project with a local Landcare group.",
+      "partner": {
+        "name": "Wodonga Urban Landcare Network",
+        "about": "A volunteer network of local Landcare groups in Wodonga, set up in 2012. It coordinates the youth Plantathon with support from Wodonga Council and its FReeZA group.",
+        "url": "https://www.landcarevic.org.au/groups/north-east/baranduda-landcare-group/wodonga-urban-landcare-network/",
+        "more": [
+          {
+            "label": "Youth Leading Wodonga Plantathon",
+            "url": "https://www.miragenews.com/youth-leading-wodonga-plantathon-1091710/"
+          }
+        ]
+      },
+      "ideas": [
+        "Bring a team to the Plantathon and record how many plants you put in.",
+        "Help promote the Plantathon to young people at your school.",
+        "With a Landcare group, plan a small planting or nest-box project near school."
+      ],
+      "evidence": [
+        "Photos",
+        "Number of plants or nest boxes",
+        "Promo material you made",
+        "Feedback from the network"
+      ],
+      "safety": "Wear gloves, a hat and sunscreen. Use tools as shown.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "wod-foodshare",
+      "site": "wodonga",
+      "title": "Food rescue",
+      "issue": "social",
+      "icon": "lucide:package",
+      "tagline": "Stop good food going to waste, and get it to people who need it.",
+      "summary": "Albury Wodonga Regional FoodShare rescues food and gets it to people across north-east Victoria and southern NSW. Its Get Involved page covers volunteering, food donations and fundraising.",
+      "partner": {
+        "name": "Albury Wodonga Regional FoodShare",
+        "about": "A food rescue and relief network with its office in Stead Street, Wodonga. It welcomes volunteers, food donations and fundraising.",
+        "url": "https://foodshare.org.au/get-involved/"
+      },
+      "ideas": [
+        "Run a school food drive or fundraiser for FoodShare.",
+        "Volunteer for sorting shifts (check age rules).",
+        "Make a short video about food waste and FoodShare for your school."
+      ],
+      "evidence": [
+        "Amount raised or collected",
+        "Hours log",
+        "Photos",
+        "Feedback from FoodShare"
+      ],
+      "safety": "Follow FoodShare’s safety and lifting rules.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "wod-mungabareena",
+      "site": "wodonga",
+      "title": "Culture and community",
+      "issue": "cultural",
+      "icon": "lucide:hand-heart",
+      "tagline": "Support a local Aboriginal community organisation, on its terms.",
+      "summary": "Mungabareena Aboriginal Corporation in Wodonga runs health, family and cultural programs. With their agreement and guidance, help with something they need, such as a NAIDOC Week event.",
+      "partner": {
+        "name": "Mungabareena Aboriginal Corporation",
+        "about": "An Aboriginal community organisation in Hovell Street, Wodonga, offering health, family support and cultural programs.",
+        "url": "https://www.healthdirect.gov.au/australian-health-services/20029763/mungabareena-aboriginal-corporation/services/wodonga-3690-21-hovell-street",
+        "note": "Only with the organisation’s agreement and guidance. Ask your school’s Koorie Engagement Support Officer to help make the first contact, and follow the organisation’s cultural protocols."
+      },
+      "ideas": [
+        "Ask how your class could help with an upcoming event, and do what they suggest.",
+        "Help plan a NAIDOC Week or Reconciliation Week activity at school, with their input.",
+        "Make something they ask for, such as signs, a display or a short video."
+      ],
+      "evidence": [
+        "Notes from your conversations",
+        "Photos of what you helped with",
+        "Feedback from Mungabareena or your KESO"
+      ],
+      "safety": "Don’t publish cultural stories, language or images without permission.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "wod-transition",
+      "site": "wodonga",
+      "title": "Living lighter",
+      "issue": "environmental",
+      "icon": "lucide:recycle",
+      "tagline": "Help your community waste less.",
+      "summary": "Transition Towns Albury-Wodonga is a community group working on sustainability, listed on the Victorian Landcare Gateway. Work with them on a waste, energy or local-food awareness project.",
+      "partner": {
+        "name": "Transition Towns Albury-Wodonga",
+        "about": "A local sustainability group listed on the Victorian Landcare Gateway.",
+        "url": "https://www.landcarevic.org.au/groups/north-east/baranduda-landcare-group/transition-towns-albury-wodonga-ttaw/"
+      },
+      "ideas": [
+        "Do a waste audit of your school canteen or classroom bins, then run a campaign.",
+        "Run a swap day (clothes, books, plants).",
+        "Make an info post about one easy way to cut waste in Wodonga."
+      ],
+      "evidence": [
+        "Audit results before and after",
+        "Photos",
+        "Campaign material",
+        "Feedback"
+      ],
+      "safety": "Wear gloves for bin audits. Don’t handle sharp or dirty items.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "wod-headspace",
+      "site": "wodonga",
+      "title": "Mind your mates",
+      "issue": "social",
+      "icon": "lucide:heart-pulse",
+      "tagline": "Run a youth mental health awareness activity.",
+      "summary": "headspace Albury Wodonga supports young people aged 12 to 25 with their mental health. Use their information to plan and run a wellbeing activity for students at your school.",
+      "partner": {
+        "name": "headspace Albury Wodonga",
+        "about": "The local headspace centre: free or low-cost mental health support for young people aged 12 to 25.",
+        "url": "https://headspace.org.au/headspace-centres/albury-wodonga/"
+      },
+      "ideas": [
+        "Run a wellbeing lunchtime activity, using headspace resources.",
+        "Make a poster series about where to get help locally.",
+        "Invite headspace to talk to your class, and organise the session."
+      ],
+      "evidence": [
+        "Your plan and materials",
+        "Photos",
+        "A quick feedback survey from students"
+      ],
+      "safety": "Keep it general: don’t ask people to share personal mental health stories. Always include where to get help.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "wod-freeza",
+      "site": "wodonga",
+      "title": "Youth event team",
+      "issue": "cultural",
+      "icon": "lucide:music",
+      "tagline": "Help put on an event for young people.",
+      "summary": "FReeZA is a Victorian Government program where young people plan drug- and alcohol-free events. Wodonga Council’s FReeZA group has supported youth events like the Plantathon. Join or help with an event.",
+      "partner": {
+        "name": "Wodonga Council youth team (FReeZA)",
+        "about": "Wodonga Council supports a FReeZA group of young people who plan youth events.",
+        "url": "https://www.miragenews.com/youth-leading-wodonga-plantathon-1091710/"
+      },
+      "ideas": [
+        "Ask the council youth team how you can help with the next event.",
+        "Plan a small event at school (music, art, sport) and run it.",
+        "Promote a council youth event to students."
+      ],
+      "evidence": [
+        "Event plan",
+        "Photos",
+        "Attendance numbers",
+        "Feedback"
+      ],
+      "safety": "Events need adult supervision and a risk plan.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-riverconnect",
+      "site": "shepparton",
+      "title": "River rescue",
+      "issue": "environmental",
+      "icon": "lucide:waves",
+      "tagline": "Clean up the Goulburn and Broken rivers with RiverConnect.",
+      "summary": "RiverConnect is a Greater Shepparton City Council program, jointly funded by the Goulburn Broken CMA. It brings together Traditional Owners, schools, volunteers and environment groups to care for the rivers. Help with a clean-up or a river project.",
+      "partner": {
+        "name": "RiverConnect (Greater Shepparton City Council) and Shepparton Mooroopna Urban Landcare Group",
+        "about": "RiverConnect and the Urban Landcare group run river clean-ups, including Clean Up Australia Day at places like Gemmills Wetland and Reedy Swamp.",
+        "url": "https://riverconnect.com.au/community/projects",
+        "more": [
+          {
+            "label": "RiverConnect and the community ‘fishing for rubbish’",
+            "url": "https://greatershepparton.com.au/whats-happening/news/news-article/!/456/post/riverconnect-and-the-local-community-went-fishing-for-rubbish-on-the-weekend"
+          }
+        ]
+      },
+      "ideas": [
+        "Join a clean-up and tally the rubbish types.",
+        "Make a short video about the rivers for younger students.",
+        "Help at a RiverConnect event, such as a guided wetland walk."
+      ],
+      "evidence": [
+        "Photos",
+        "Rubbish tally",
+        "Video or materials",
+        "Feedback from RiverConnect"
+      ],
+      "safety": "Stay out of the water unless a supervised activity says otherwise. Gloves and closed shoes.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-foodshare",
+      "site": "shepparton",
+      "title": "FoodShare crew",
+      "issue": "economic",
+      "icon": "lucide:package-open",
+      "tagline": "Gain work skills while helping feed your community.",
+      "summary": "Shepparton FoodShare runs mainly on volunteers, who it says gain pre-employment and vocational skills. Volunteer, or run a drive or campaign for FoodShare.",
+      "partner": {
+        "name": "Shepparton FoodShare",
+        "about": "A food relief organisation that relies mostly on volunteers. It says its volunteers gain pre-employment skills, and asks physically fit volunteers for 3 to 15 hours a week.",
+        "url": "https://www.sheppartonfoodshare.org.au/about"
+      },
+      "ideas": [
+        "Volunteer for regular shifts and log the skills you use.",
+        "Run a food drive at school.",
+        "Make a short guide for young volunteers: what to expect on your first shift."
+      ],
+      "evidence": [
+        "Hours log",
+        "Skills you used",
+        "Photos",
+        "Feedback from FoodShare"
+      ],
+      "safety": "Follow their lifting and food safety rules.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-sam",
+      "site": "shepparton",
+      "title": "Art for everyone",
+      "issue": "cultural",
+      "icon": "lucide:palette",
+      "tagline": "Help more young people discover SAM and Kaiela Arts.",
+      "summary": "Shepparton Art Museum opened its new building in 2021. It also houses Kaiela Arts, Shepparton’s Aboriginal community arts centre. Work with SAM on getting young people through the door.",
+      "partner": {
+        "name": "Shepparton Art Museum (SAM)",
+        "about": "The city’s art museum, in a building that also houses Kaiela Arts and the visitor centre. It is run by the non-profit Shepparton Art Museum Ltd.",
+        "url": "https://sheppartonartmuseum.com.au/about/about-sam/history/"
+      },
+      "ideas": [
+        "Make a ‘first visit’ guide or video for teenagers.",
+        "Plan a class or youth visit, and run it.",
+        "Ask SAM what help they need with a youth event."
+      ],
+      "evidence": [
+        "Guide or video",
+        "Photos (check SAM’s photo rules)",
+        "Feedback"
+      ],
+      "safety": "Follow museum rules about photos and artworks.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-ethnic-council",
+      "site": "shepparton",
+      "title": "Welcome to Shepparton",
+      "issue": "social",
+      "icon": "lucide:globe",
+      "tagline": "Help new arrivals feel at home.",
+      "summary": "The Ethnic Council of Shepparton and District supports migrants and refugees, and runs social cohesion and youth programs. Work with them on an activity that brings people together.",
+      "partner": {
+        "name": "Ethnic Council of Shepparton and District",
+        "about": "Supports new arrivals with settlement services, community programs and social cohesion work, including events for Refugee Week.",
+        "url": "https://ethniccouncilshepparton.com.au/"
+      },
+      "ideas": [
+        "Help plan a Refugee Week or Harmony Week activity at school.",
+        "Make a simple welcome guide for young people new to Shepparton.",
+        "Run a shared lunch or sports activity that mixes groups."
+      ],
+      "evidence": [
+        "Plan",
+        "Photos",
+        "Guide",
+        "Feedback"
+      ],
+      "safety": "Ask permission before photographing anyone. Use plain language and check translations with the council.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-rumbalara",
+      "site": "shepparton",
+      "title": "Rumbalara connections",
+      "issue": "cultural",
+      "icon": "lucide:hand-heart",
+      "tagline": "Support an Aboriginal community-controlled organisation, on its terms.",
+      "summary": "Rumbalara Aboriginal Co-operative in Mooroopna runs health, Elders, family and community services. With their agreement and guidance, help with something they need.",
+      "partner": {
+        "name": "Rumbalara Aboriginal Co-operative",
+        "about": "An Aboriginal community-controlled organisation based in Rumbalara Road, Mooroopna, with health, aged care and family services.",
+        "url": "https://rumbalara.org.au/about",
+        "note": "Only with the organisation’s agreement and guidance. Ask your school’s Koorie Engagement Support Officer to help make the first contact, and follow the organisation’s cultural protocols."
+      },
+      "ideas": [
+        "Ask how your class could help with an upcoming event.",
+        "Help plan a NAIDOC Week activity at school with their input.",
+        "Make something they ask for, such as signs or a display."
+      ],
+      "evidence": [
+        "Notes from your conversations",
+        "Photos",
+        "Feedback from Rumbalara or your KESO"
+      ],
+      "safety": "Don’t publish cultural stories, language or images without permission.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "shep-community-lunch",
+      "site": "shepparton",
+      "title": "Community lunch",
+      "issue": "social",
+      "icon": "lucide:soup",
+      "tagline": "Help a neighbourhood house bring people together over food.",
+      "summary": "St Andrews Road Neighbourhood House runs a volunteer-led community lunch, supported by a Greater Shepparton Foundation grant. Help with the lunch, or run a similar activity.",
+      "partner": {
+        "name": "St Andrews Road Neighbourhood House",
+        "about": "A neighbourhood house whose volunteer-led community lunch was funded by the Greater Shepparton Foundation.",
+        "url": "https://www.greatershepparton.foundation/post/strengthening-local-impact-through-community-led-projects"
+      },
+      "ideas": [
+        "Volunteer at the lunch: cook, set up, serve.",
+        "Plan a menu on a budget and cost it.",
+        "Make a flyer to invite more people."
+      ],
+      "evidence": [
+        "Hours log",
+        "Budget",
+        "Photos (no guests’ faces)",
+        "Feedback"
+      ],
+      "safety": "Food-handling rules. Protect guests’ privacy.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "ben-migrant-camp",
+      "site": "benalla",
+      "title": "Migrant camp stories",
+      "issue": "cultural",
+      "icon": "lucide:book-open-text",
+      "tagline": "Collect the stories of Benalla’s migrant camp.",
+      "summary": "About 60,000 European migrants passed through the Benalla Migrant Camp between 1949 and 1967. Since 2012, the volunteers of Benalla Migrant Camp Inc have been gathering their photos and stories.",
+      "partner": {
+        "name": "Benalla Migrant Camp Inc",
+        "about": "A volunteer community project that began in 2012 to gather the photos and stories of families from the former Benalla Migrant Camp. The site is now on the Victorian Heritage Register.",
+        "url": "https://www.benallamigrantcamp.com.au/aboutus"
+      },
+      "ideas": [
+        "Interview someone with a link to the camp, with the group’s help, and make a short story.",
+        "Make a guide to the camp site for young visitors.",
+        "Help digitise or caption photos, if the group needs it."
+      ],
+      "evidence": [
+        "The story or guide",
+        "Interview notes and permission form",
+        "Feedback from the group"
+      ],
+      "safety": "Get written permission before recording or sharing anyone’s story or photos.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "ben-street-art",
+      "site": "benalla",
+      "title": "Street art town",
+      "issue": "economic",
+      "icon": "lucide:spray-can",
+      "tagline": "Show visitors Benalla’s walls, and help the festival.",
+      "summary": "Benalla’s Wall to Wall street art festival started in 2015 and was brought back by Benalla Rural City Council in 2024. Make a walking tour, help at the festival, or find out what it means for local business.",
+      "partner": {
+        "name": "Benalla Street Art Festival (Benalla Rural City Council)",
+        "about": "The Wall to Wall street art festival began in 2015, paused during COVID-19, and was revived by the council and Visit Victoria in 2024.",
+        "url": "https://www.benallastreetart.com/aboutus"
+      },
+      "ideas": [
+        "Make a teen-friendly street art walking tour (map or video).",
+        "Survey local shops about the festival’s effect on business.",
+        "Volunteer at the next festival (check dates and age rules)."
+      ],
+      "evidence": [
+        "Tour or survey results",
+        "Photos",
+        "Feedback"
+      ],
+      "safety": "Stay on footpaths. Don’t photograph people without asking.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "ben-gardens",
+      "site": "benalla",
+      "title": "Gardens crew",
+      "issue": "environmental",
+      "icon": "lucide:flower-2",
+      "tagline": "Help look after the Benalla Botanical Gardens.",
+      "summary": "The Friends of the Benalla Botanical Gardens and Riverine Parkland have helped care for the gardens since 1988. In rose season, volunteers deadhead more than 1,000 roses.",
+      "partner": {
+        "name": "Friends of the Benalla Botanical Gardens and Riverine Parkland",
+        "about": "A volunteer group formed in 1988 that helps Benalla Rural City care for the heritage-listed gardens.",
+        "url": "https://www.benallaservices.com.au/service/286"
+      },
+      "ideas": [
+        "Join working bees and log what you do.",
+        "Make a self-guided garden trail for families.",
+        "Help with a planting along the riverine parkland."
+      ],
+      "evidence": [
+        "Hours log",
+        "Photos",
+        "Trail or materials",
+        "Feedback"
+      ],
+      "safety": "Gloves, hat, sunscreen. Use tools as shown.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "ben-bsfg",
+      "site": "benalla",
+      "title": "Sustainable Benalla",
+      "issue": "environmental",
+      "icon": "lucide:sun",
+      "tagline": "Take local climate action.",
+      "summary": "Benalla Sustainable Future Group was set up in 2010 by locals concerned about climate change. Its action groups include Renewable Energy Benalla and the Benalla Food Cooperative. Work with them on an energy, waste or local-food project.",
+      "partner": {
+        "name": "Benalla Sustainable Future Group",
+        "about": "A local group founded in 2010, focused on climate change, with action groups on renewable energy and local food.",
+        "url": "https://www.bsfg.org.au/about-us.html"
+      },
+      "ideas": [
+        "Do an energy or waste audit of a school space, then run a campaign.",
+        "Make a short video about local renewable energy.",
+        "Help at one of their events."
+      ],
+      "evidence": [
+        "Audit before and after",
+        "Campaign material",
+        "Photos",
+        "Feedback"
+      ],
+      "safety": "Don’t touch electrical equipment. Gloves for bin audits.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "ben-winton",
+      "site": "benalla",
+      "title": "Wetlands rangers",
+      "issue": "environmental",
+      "icon": "lucide:bird",
+      "tagline": "Help people discover Winton Wetlands.",
+      "summary": "Winton Wetlands is a large wetland reserve near Benalla. Find out what help it needs, then plan a project with its team.",
+      "partner": {
+        "name": "Winton Wetlands",
+        "about": "A large wetland reserve near Benalla managed by the Winton Wetlands Committee of Management. Its website lists ways to get involved.",
+        "url": "https://www.wintonwetlands.org.au/"
+      },
+      "ideas": [
+        "Make a guide or video for young visitors.",
+        "Help at a volunteer day.",
+        "Run a bird or plant count with their rangers and share the results."
+      ],
+      "evidence": [
+        "Photos",
+        "Counts or survey results",
+        "Guide or video",
+        "Feedback"
+      ],
+      "safety": "Stay on tracks. Tell an adult where you are. Hat, water and sunscreen.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "ben-waminda",
+      "site": "benalla",
+      "title": "After-school helpers",
+      "issue": "social",
+      "icon": "lucide:smile",
+      "tagline": "Run activities for younger kids at Waminda.",
+      "summary": "Waminda Community House runs Wednesdays@Waminda, an after-school program for 7 to 17 year olds, plus a community garden and other activities. Help with the program or the garden.",
+      "partner": {
+        "name": "Waminda Community House",
+        "about": "A neighbourhood house in Ballintine Street, Benalla, with an after-school program, a community garden, classes and support groups.",
+        "url": "https://www.benalla.vic.gov.au/Recreation/Venues-Facilities-and-Parks/Waminda-Neighbourhood-House"
+      },
+      "ideas": [
+        "Plan and run an activity for the after-school program (sport, art, cooking).",
+        "Help in the community garden.",
+        "Make a poster or video to promote the program."
+      ],
+      "evidence": [
+        "Activity plan",
+        "Photos (with permission)",
+        "Feedback from Waminda"
+      ],
+      "safety": "Working with children: you’ll need supervision and may need a Working with Children Check if you’re 18.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "any-clean-up",
+      "site": "any",
+      "title": "Clean Up Australia Day",
+      "issue": "environmental",
+      "icon": "lucide:trash-2",
+      "tagline": "Register a clean-up site and run it.",
+      "summary": "Clean Up Australia lets anyone register a clean-up site near them. Pick a spot, register it, get people along, and record what you collect.",
+      "partner": {
+        "name": "Clean Up Australia",
+        "about": "A national organisation that supports community clean-ups.",
+        "url": "https://www.cleanup.org.au/"
+      },
+      "ideas": [
+        "Register a site near school and run a clean-up.",
+        "Sort and tally what you find.",
+        "Share the results with your council."
+      ],
+      "evidence": [
+        "Registration",
+        "Photos",
+        "Tally",
+        "Number of people"
+      ],
+      "safety": "Gloves, closed shoes. Never touch needles or broken glass.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "any-wellbeing",
+      "site": "any",
+      "title": "Wellbeing week",
+      "issue": "social",
+      "icon": "lucide:heart",
+      "tagline": "Plan and run a health and wellbeing activity at school.",
+      "summary": "Work with your school wellbeing team to plan an activity that helps students feel better: movement, sleep, food, connection or help-seeking.",
+      "partner": {
+        "name": "Your school wellbeing team",
+        "about": "Ask your teacher who leads wellbeing at your school."
+      },
+      "ideas": [
+        "Run a lunchtime activity series.",
+        "Make a ‘where to get help’ poster set.",
+        "Run a short survey before and after to check the effect."
+      ],
+      "evidence": [
+        "Plan",
+        "Photos",
+        "Survey results"
+      ],
+      "safety": "Keep it general and include where to get help.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    },
+    {
+      "id": "any-fundraiser",
+      "site": "any",
+      "title": "Raise it for a local cause",
+      "issue": "economic",
+      "icon": "lucide:piggy-bank",
+      "tagline": "Run a fundraiser for a local charity.",
+      "summary": "Choose a local charity, set a target, plan a fundraiser, and hand over what you raise. Track every dollar.",
+      "partner": {
+        "name": "A local charity you choose",
+        "about": "Check it’s a registered charity on the ACNC Charity Register.",
+        "url": "https://www.acnc.gov.au/charity/charities"
+      },
+      "ideas": [
+        "Run a barbecue, raffle or sale.",
+        "Do a sponsored challenge.",
+        "Run an online appeal with school approval."
+      ],
+      "evidence": [
+        "Budget and takings",
+        "Receipt from the charity",
+        "Photos"
+      ],
+      "safety": "Follow school rules for handling money. Two people count cash together.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2"
+      ]
+    },
+    {
+      "id": "any-mentoring",
+      "site": "any",
+      "title": "Buddy up",
+      "issue": "social",
+      "icon": "lucide:users",
+      "tagline": "Mentor younger students.",
+      "summary": "Plan and run a buddy or mentoring program with a local primary school or younger year level: reading, sport or transition support.",
+      "partner": {
+        "name": "A local primary school or younger year level",
+        "about": "Your teacher can help arrange this."
+      },
+      "ideas": [
+        "Run weekly reading buddies.",
+        "Run a sports clinic.",
+        "Help with a Year 6 to 7 transition day."
+      ],
+      "evidence": [
+        "Session plans",
+        "Attendance",
+        "Feedback from teachers"
+      ],
+      "safety": "Always supervised by a teacher. Follow child safety rules.",
+      "tracks": [
+        "pds4",
+        "pds3",
+        "pds2",
+        "pds1"
+      ]
+    }
+  ]
+}

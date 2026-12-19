@@ -3,14 +3,14 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { html, icon, raw, ROOT_DIR } from '../html.js';
 import { LEVELS, levelInfo } from '../levels.js';
-import { getSetting } from '../db.js';
+import { getSetting, db } from '../db.js';
 import { PROGRAMS, familyOf } from '../programs.js';
 
 
 const NAV = {
-  student: [['/map', 'Map', 'lucide:map'], ['/reads', 'Reading Room', 'lucide:book-open-text'], ['/badges', 'Badges', 'lucide:award'], ['/my-curriculum', 'My Curriculum', 'lucide:graduation-cap']],
-  teacher: [['/teacher', 'Dashboard', 'lucide:layout-dashboard'], ['/teacher/students', 'Students', 'lucide:users'], ['/teacher/skills', 'Mini courses', 'lucide:library'], ['/teacher/curriculum', 'Curriculum map', 'lucide:network']],
-  admin: [['/teacher', 'Dashboard', 'lucide:layout-dashboard'], ['/teacher/students', 'Students', 'lucide:graduation-cap'], ['/teacher/skills', 'Mini courses', 'lucide:library'], ['/teacher/curriculum', 'Curriculum map', 'lucide:network'], ['/admin', 'Accounts', 'lucide:user-cog']],
+  student: [['/map', 'Map', 'lucide:map'], ['/projects', 'Project', 'lucide:map-pin'], ['/reads', 'Reading Room', 'lucide:book-open-text'], ['/badges', 'Badges', 'lucide:award'], ['/my-curriculum', 'My Curriculum', 'lucide:graduation-cap']],
+  teacher: [['/teacher', 'Dashboard', 'lucide:layout-dashboard'], ['/teacher/students', 'Students', 'lucide:users'], ['/teacher/skills', 'Mini courses', 'lucide:library'], ['/teacher/projects', 'Projects', 'lucide:map-pin'], ['/teacher/curriculum', 'Curriculum map', 'lucide:network']],
+  admin: [['/teacher', 'Dashboard', 'lucide:layout-dashboard'], ['/teacher/students', 'Students', 'lucide:graduation-cap'], ['/teacher/skills', 'Mini courses', 'lucide:library'], ['/teacher/projects', 'Projects', 'lucide:map-pin'], ['/teacher/curriculum', 'Curriculum map', 'lucide:network'], ['/admin', 'Accounts', 'lucide:user-cog']],
 };
 
 // A fingerprint of the CSS and JS, added to their URLs so browsers fetch fresh copies
@@ -49,7 +49,9 @@ export function logo() {
 export function page(req, { title, body, active = '', theme = null, wide = false, program = null }) {
   const u = req.user;
   const prog = (u?.role === 'student' ? u.program : program) || 'f10';
-  const nav = u ? NAV[u.role] : [];
+  // Students only see "Project" once their teacher has offered one to their class (or they've joined one).
+  const hasProjects = (x) => !!(db.prepare('SELECT 1 FROM project_offers WHERE class_id = ?').get(x.class_id ?? -1) || db.prepare('SELECT 1 FROM project_members WHERE user_id = ?').get(x.id));
+  const nav = u ? NAV[u.role].filter(([href]) => href !== '/projects' || hasProjects(u)) : [];
   const style = theme ? `--zone:${theme.color};--zone-ink:${theme.ink}` : '';
   return html`${head(title, ['/css/shared.css', '/css/app.css'])}
 <body class="role-${u?.role || 'guest'} prog-${prog} fam-${familyOf(prog)}" style="${style}" data-voice="${getSetting('voice_gender') || 'any'}" ${u?.role === 'student' ? raw(`data-rl="${u.reading_level}"`) : ''}>
